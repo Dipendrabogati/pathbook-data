@@ -39,7 +39,7 @@ All app-level configuration lives in Remote Config instead of Firestore `app_set
 
 ## Adding or Updating Portals or Notices
 1. Edit `notices.json`:
-   - **`portals`** — evergreen official links: `id`, `organization`, `title`, `summary`, `category` (`portal | application | result | syllabus | admit_card | textbook`), `goalIds` (list from app `goals.json` or `all`), optional `openMode` (`in_app | external`, default `in_app`), `url` (`https://...`).
+   - **`portals`** — evergreen official links: `id`, `organization`, `title`, `summary`, `category` (`portal | application | result | syllabus | admit_card | textbook`), `goalIds` (list from app `goals.json` or `all`), optional `actionLabel` (short button text such as `Apply Online` or `Check SEE Result`), optional `openMode` (`in_app | external`, default `in_app`), `url` (`https://...`).
    - **`notices`** — announcements & deadlines: `id`, `title`, `summary`, `type` (`vacancy | deadline | exam_date | result | syllabus | update`), `goalIds`, `date` (`YYYY-MM-DD`), optional `deadline` (`YYYY-MM-DD`), optional `pinned` (`true | false`), optional `openMode` (`in_app | external`, default `in_app`), `url` (`https://...`).
    - **`goalIds`** allowed values: `psc`, `driving`, `after-see`, `health-licence`, `technical-psc`, `engineering`, `medical`, `tsc`, `security`, `banking`, `all`.
 2. Validate locally:

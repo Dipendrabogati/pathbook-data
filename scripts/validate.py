@@ -153,6 +153,8 @@ def main() -> None:
             )
 
         validate_goal_ids(item.get("goalIds"), label)
+        if "actionLabel" in item and item["actionLabel"] is not None:
+            validate_non_empty_str(item, "actionLabel", label)
         if "openMode" in item and item["openMode"] is not None:
             mode = validate_non_empty_str(item, "openMode", label)
             if mode not in ALLOWED_OPEN_MODES:
