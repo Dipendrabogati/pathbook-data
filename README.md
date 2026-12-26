@@ -1,0 +1,53 @@
+# Pathbook — Static Exam Notices, Portals & Data Feed
+
+Public, zero-cost static JSON repository powering **Pathbook**'s competitive exam notices, official portal links, online application links, results, syllabus links, and future downloadable study packs.
+
+Hosted on **GitHub Pages** so reads cost **\$0 Firestore reads** (cached on-device for 12 hours).
+
+## One-Time GitHub Setup
+1. Create a **public** GitHub repository named `pathbook-exam-data`.
+2. Push this local repo to GitHub:
+   ```bash
+   git remote add origin https://github.com/dipendrabogati1776-cloud/pathbook-exam-data.git
+   git push -u origin main
+   ```
+3. Open **GitHub → Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+4. Confirm the workflow **Validate and Deploy to GitHub Pages** succeeds.
+5. Copy the live URL:
+   ```
+   https://dipendrabogati1776-cloud.github.io/pathbook-exam-data/notices.json
+   ```
+   *(When `pathbook.com.np` is active, you can optionally attach a custom subdomain such as `data.pathbook.com.np`.)*
+6. Paste that URL into **Firebase Console → Remote Config → `exam_feed_url`** → **Publish changes**.
+
+## Firebase Remote Config Parameters (Free Tier)
+All app-level configuration lives in Remote Config instead of Firestore `app_settings/app_update` so startup checks use **\$0 Firestore reads**:
+
+| Parameter Key | Type | Default | Purpose |
+| --- | --- | --- | --- |
+| `exam_feed_url` | String | `""` | Public HTTPS URL to this repo's `notices.json` |
+| `android_build_number` | Number | `0` | Latest Android build number for update prompt |
+| `ios_build_number` | Number | `0` | Latest iOS build number for update prompt |
+| `is_force` | Boolean | `false` | `true` forces users below latest build to update |
+| `update_title` | String | `Update Available` | Title shown on update screen |
+| `update_features` | JSON | `[]` | JSON array of "What's New" bullet strings |
+| `android_latest_version` | String | `""` | Latest Android display version (e.g. `1.0.7`) |
+| `ios_latest_version` | String | `""` | Latest iOS display version (e.g. `1.0.7`) |
+| `rewarded_ad_show_count` | Number | `3` | Rewarded ad cadence counter |
+| `notes_version` | Number | `0` | Copy your current Firestore `notes_version` here before releasing |
+
+> Keep the old Firestore `app_settings/app_update` document until older installed app builds have updated. New builds read from Remote Config only.
+
+## Adding or Updating Portals or Notices
+1. Edit `notices.json`:
+   - **`portals`** — evergreen official links: `id`, `organization`, `title`, `summary`, `category` (`portal | application | result | syllabus | admit_card | textbook`), `goalIds` (list from app `goals.json` or `all`), `url` (`https://...`).
+   - **`notices`** — announcements & deadlines: `id`, `title`, `summary`, `type` (`vacancy | deadline | exam_date | result | syllabus | update`), `goalIds`, `date` (`YYYY-MM-DD`), optional `deadline` (`YYYY-MM-DD`), optional `pinned` (`true | false`), `url` (`https://...`).
+   - **`goalIds`** allowed values: `psc`, `driving`, `after-see`, `health-licence`, `technical-psc`, `engineering`, `medical`, `tsc`, `security`, `banking`, `all`.
+2. Validate locally:
+   ```bash
+   python3 scripts/validate.py
+   ```
+3. Commit and push to `main` — GitHub Actions validates and automatically redeploys within ~30 seconds.
+
+## Disclaimer
+Pathbook is an independent educational app and is not affiliated with, endorsed by, or authorized by the Government of Nepal, Lok Sewa Aayog (PSC), DoTM, CDC, CTEVT, TSC, Nepal Police, MEC, NHPC, NNC, IOE, or any government entity. Only link to official websites.

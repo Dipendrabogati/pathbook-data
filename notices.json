@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "portals": [
+    {
+      "id": "psc_official",
+      "organization": "Public Service Commission (Lok Sewa Aayog)",
+      "title": "Official Portal & Notices",
+      "summary": "Check Lok Sewa (Kharidar, Nayab Subba, Section Officer & Technical) vacancies, syllabi, exam routines, and results.",
+      "category": "portal",
+      "goalIds": ["psc", "technical-psc"],
+      "url": "https://psc.gov.np"
+    },
+    {
+      "id": "dotm_official",
+      "organization": "Department of Transport Management (DoTM)",
+      "title": "Driving Licence Official Portal",
+      "summary": "Official driving licence written exam (Likhit) information, question banks, and department notices.",
+      "category": "portal",
+      "goalIds": ["driving"],
+      "url": "https://www.dotm.gov.np"
+    },
+    {
+      "id": "cdc_official",
+      "organization": "Curriculum Development Centre (CDC)",
+      "title": "Curriculum & Syllabus Portal",
+      "summary": "Official SEE and Grade 9–10 curricula, specifications, and academic notices.",
+      "category": "syllabus",
+      "goalIds": ["after-see"],
+      "url": "https://moecdc.gov.np"
+    },
+    {
+      "id": "cdc_digital_library",
+      "organization": "Curriculum Development Centre (CDC)",
+      "title": "Digital Textbook Library",
+      "summary": "Access public school textbooks published by CDC Nepal.",
+      "category": "textbook",
+      "goalIds": ["after-see"],
+      "url": "https://lib.moecdc.gov.np"
+    },
+    {
+      "id": "ctevt_official",
+      "organization": "CTEVT",
+      "title": "Diploma & Technical Education Portal",
+      "summary": "Official diploma and pre-diploma admission notices, forms, and curricula.",
+      "category": "portal",
+      "goalIds": ["after-see", "technical-psc"],
+      "url": "https://www.ctevt.org.np"
+    },
+    {
+      "id": "tsc_official",
+      "organization": "Teachers Service Commission (TSC)",
+      "title": "Teaching Licence & Recruitment Portal",
+      "summary": "Official TSC teaching licence notices, online updates, syllabi, and exam results.",
+      "category": "portal",
+      "goalIds": ["tsc"],
+      "url": "https://tsc.gov.np"
+    },
+    {
+      "id": "nepal_police_official",
+      "organization": "Nepal Police",
+      "title": "Recruitment & Official Notices",
+      "summary": "Official Nepal Police vacancy announcements, syllabi, and selection notices.",
+      "category": "portal",
+      "goalIds": ["security"],
+      "url": "https://www.nepalpolice.gov.np"
+    },
+    {
+      "id": "mec_official",
+      "organization": "Medical Education Commission (MEC)",
+      "title": "MECEE-BL Official Portal",
+      "summary": "Official medical entrance (MBBS, BDS, BSc Nursing) notices, syllabi, and results.",
+      "category": "portal",
+      "goalIds": ["medical"],
+      "url": "https://www.mec.gov.np"
+    },
+    {
+      "id": "nhpc_official",
+      "organization": "Nepal Health Professional Council (NHPC)",
+      "title": "Health Licensing Exam Portal",
+      "summary": "Official Health Assistant and allied health licensing notices, syllabi, and results.",
+      "category": "portal",
+      "goalIds": ["health-licence"],
+      "url": "https://nhpc.gov.np"
+    },
+    {
+      "id": "nnc_official",
+      "organization": "Nepal Nursing Council (NNC)",
+      "title": "Nursing Licensing Exam Portal",
+      "summary": "Official PCL Nursing licensure examination guidelines, notices, and results.",
+      "category": "portal",
+      "goalIds": ["health-licence"],
+      "url": "https://nnc.org.np"
+    },
+    {
+      "id": "ioe_entrance_official",
+      "organization": "Institute of Engineering, TU (IOE)",
+      "title": "BE / BArch Entrance Portal",
+      "summary": "Official IOE entrance application portal, admission notices, syllabus, and results.",
+      "category": "application",
+      "goalIds": ["engineering"],
+      "url": "https://entrance.ioe.edu.np"
+    },
+    {
+      "id": "law_commission_official",
+      "organization": "Nepal Law Commission",
+      "title": "Constitution & Public Acts",
+      "summary": "Official Constitution of Nepal 2072 and public acts referenced in competitive exam prep.",
+      "category": "syllabus",
+      "goalIds": ["psc", "technical-psc", "security"],
+      "url": "https://www.lawcommission.gov.np"
+    },
+    {
+      "id": "nso_official",
+      "organization": "National Statistics Office (NSO)",
+      "title": "Census & Demographic Data",
+      "summary": "Official Nepal census and demographic reports referenced in GK preparation.",
+      "category": "syllabus",
+      "goalIds": ["psc", "banking"],
+      "url": "https://www.nsonepal.gov.np"
+    },
+    {
+      "id": "mof_official",
+      "organization": "Ministry of Finance",
+      "title": "Economic Survey & Budget",
+      "summary": "Official Economic Survey and annual budget publications referenced in GK and banking exams.",
+      "category": "syllabus",
+      "goalIds": ["psc", "banking"],
+      "url": "https://mof.gov.np"
+    }
+  ],
+  "notices": [
+    {
+      "id": "psc_official_notices_guide",
+      "title": "Lok Sewa (PSC): Check Official Vacancies & Results",
+      "summary": "Always confirm vacancy dates, application deadlines, admit cards, and final results directly on the official PSC website.",
+      "type": "update",
+      "goalIds": ["psc", "technical-psc"],
+      "date": "2026-12-26",
+      "pinned": true,
+      "url": "https://psc.gov.np"
+    },
+    {
+      "id": "dotm_official_notices_guide",
+      "title": "DoTM: Official Driving Licence Updates",
+      "summary": "Verify written exam (Likhit) updates, categories, and official question banks directly on the DoTM website.",
+      "type": "update",
+      "goalIds": ["driving"],
+      "date": "2026-12-26",
+      "url": "https://www.dotm.gov.np"
+    },
+    {
+      "id": "tsc_official_notices_guide",
+      "title": "TSC: Teaching Licence Notices & Syllabi",
+      "summary": "Check official Teachers Service Commission announcements, exam schedules, and syllabus updates before applying.",
+      "type": "update",
+      "goalIds": ["tsc"],
+      "date": "2026-12-26",
+      "url": "https://tsc.gov.np"
+    },
+    {
+      "id": "mec_official_notices_guide",
+      "title": "MEC: MECEE-BL Entrance Notices",
+      "summary": "Confirm medical entrance eligibility, form dates, fees, and matching results on the official MEC portal.",
+      "type": "update",
+      "goalIds": ["medical"],
+      "date": "2026-12-26",
+      "url": "https://www.mec.gov.np"
+    },
+    {
+      "id": "ioe_official_entrance_guide",
+      "title": "IOE: BE / BArch Entrance Updates",
+      "summary": "Open the official IOE entrance portal for form submission notices, exam dates, and admission guidelines.",
+      "type": "update",
+      "goalIds": ["engineering"],
+      "date": "2026-12-26",
+      "url": "https://entrance.ioe.edu.np"
+    },
+    {
+      "id": "nhpc_official_guide",
+      "title": "NHPC: Health Licensing Exam Updates",
+      "summary": "Check official Health Assistant and allied health licensure exam notices and syllabi directly on NHPC.",
+      "type": "update",
+      "goalIds": ["health-licence"],
+      "date": "2026-12-26",
+      "url": "https://nhpc.gov.np"
+    },
+    {
+      "id": "nnc_official_guide",
+      "title": "NNC: Nursing Licensing Exam Updates",
+      "summary": "Check official PCL Nursing licensure schedules, registration dates, and results directly on NNC.",
+      "type": "update",
+      "goalIds": ["health-licence"],
+      "date": "2026-12-26",
+      "url": "https://nnc.org.np"
+    },
+    {
+      "id": "nepal_police_official_guide",
+      "title": "Nepal Police: Recruitment Notices & Syllabi",
+      "summary": "Verify Police Constable and officer recruitment announcements and official requirements on Nepal Police.",
+      "type": "update",
+      "goalIds": ["security"],
+      "date": "2026-12-26",
+      "url": "https://www.nepalpolice.gov.np"
+    },
+    {
+      "id": "cdc_official_syllabus_guide",
+      "title": "CDC: SEE / Grade 9–10 Curricula & Notices",
+      "summary": "Verify current curricula, specification grids, and textbooks directly on the official CDC portal.",
+      "type": "syllabus",
+      "goalIds": ["after-see"],
+      "date": "2026-12-26",
+      "url": "https://moecdc.gov.np"
+    }
+  ],
+  "packs": []
+}
