@@ -5,20 +5,19 @@ Public, zero-cost static JSON repository powering **Pathbook**'s competitive exa
 Hosted on **GitHub Pages** so reads cost **\$0 Firestore reads** (cached on-device for 12 hours).
 
 ## One-Time GitHub Setup
-1. Create a **public** GitHub repository named `pathbook-exam-data`.
-2. Push this local repo to GitHub:
+1. Push this local repo to GitHub (`https://github.com/Dipendrabogati/pathbook-data`):
    ```bash
-   git remote add origin https://github.com/dipendrabogati1776-cloud/pathbook-exam-data.git
+   git remote add origin https://github.com/Dipendrabogati/pathbook-data.git
    git push -u origin main
    ```
-3. Open **GitHub → Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-4. Confirm the workflow **Validate and Deploy to GitHub Pages** succeeds.
-5. Copy the live URL:
+2. Open **GitHub → Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+3. Confirm the workflow **Validate and Deploy to GitHub Pages** succeeds.
+4. Copy the live URL:
    ```
-   https://dipendrabogati1776-cloud.github.io/pathbook-exam-data/notices.json
+   https://dipendrabogati.github.io/pathbook-data/notices.json
    ```
    *(When `pathbook.com.np` is active, you can optionally attach a custom subdomain such as `data.pathbook.com.np`.)*
-6. Paste that URL into **Firebase Console → Remote Config → `exam_feed_url`** → **Publish changes**.
+5. Paste that URL into **Firebase Console → Remote Config → `exam_feed_url`** → **Publish changes**.
 
 ## Firebase Remote Config Parameters (Free Tier)
 All app-level configuration lives in Remote Config instead of Firestore `app_settings/app_update` so startup checks use **\$0 Firestore reads**:
