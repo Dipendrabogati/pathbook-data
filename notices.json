@@ -5,11 +5,47 @@
     {
       "id": "psc_official",
       "organization": "Public Service Commission (Lok Sewa Aayog)",
-      "title": "Official Portal & Notices",
-      "summary": "Check Lok Sewa (Kharidar, Nayab Subba, Section Officer & Technical) vacancies, syllabi, exam routines, and results.",
+      "title": "Official Portal, Results & Notices",
+      "summary": "Check Lok Sewa (Kharidar, Nayab Subba, Section Officer & Technical) vacancies, syllabi, exam routines, and written results.",
       "category": "portal",
       "goalIds": ["psc", "technical-psc"],
       "url": "https://psc.gov.np"
+    },
+    {
+      "id": "psc_online_application",
+      "organization": "Public Service Commission (Lok Sewa Aayog)",
+      "title": "Online Application & Admit Card Portal",
+      "summary": "Create your PSC profile, submit online vacancy forms, and download admit cards.",
+      "category": "application",
+      "goalIds": ["psc", "technical-psc"],
+      "url": "https://psconline1.psc.gov.np"
+    },
+    {
+      "id": "see_result_ntc",
+      "organization": "Nepal Telecom (NTC)",
+      "title": "Check SEE Result Online",
+      "summary": "Check official SEE exam results directly using your symbol number (and date of birth when requested).",
+      "category": "result",
+      "goalIds": ["after-see"],
+      "url": "https://see.ntc.net.np"
+    },
+    {
+      "id": "see_oce_official",
+      "organization": "Office of the Controller of Examinations (SEE)",
+      "title": "SEE Notices & Official Results",
+      "summary": "Official SEE exam schedules, notices, and result updates.",
+      "category": "result",
+      "goalIds": ["after-see"],
+      "url": "https://www.see.gov.np"
+    },
+    {
+      "id": "neb_official_results",
+      "organization": "National Examination Board (NEB)",
+      "title": "Official Portal & Results",
+      "summary": "Official NEB Grade 10/11/12 notices, exam routines, and published results.",
+      "category": "result",
+      "goalIds": ["after-see"],
+      "url": "https://neb.gov.np"
     },
     {
       "id": "dotm_official",
@@ -50,11 +86,29 @@
     {
       "id": "tsc_official",
       "organization": "Teachers Service Commission (TSC)",
-      "title": "Teaching Licence & Recruitment Portal",
-      "summary": "Official TSC teaching licence notices, online updates, syllabi, and exam results.",
+      "title": "Official Notices, Syllabi & Results",
+      "summary": "Official TSC teaching licence notices, syllabi, and exam results.",
       "category": "portal",
       "goalIds": ["tsc"],
       "url": "https://tsc.gov.np"
+    },
+    {
+      "id": "tsc_online_application",
+      "organization": "Teachers Service Commission (TSC)",
+      "title": "Online Vacancy Application Portal",
+      "summary": "Create candidate profiles and submit online TSC recruitment applications.",
+      "category": "application",
+      "goalIds": ["tsc"],
+      "url": "https://online.tsc.gov.np"
+    },
+    {
+      "id": "tsc_license_portal",
+      "organization": "Teachers Service Commission (TSC)",
+      "title": "Teaching Licence Online Portal",
+      "summary": "Submit teaching licence applications and track licence status online.",
+      "category": "application",
+      "goalIds": ["tsc"],
+      "url": "https://license.tsc.gov.np"
     },
     {
       "id": "nepal_police_official",
@@ -64,6 +118,33 @@
       "category": "portal",
       "goalIds": ["security"],
       "url": "https://www.nepalpolice.gov.np"
+    },
+    {
+      "id": "nepal_police_careers",
+      "organization": "Nepal Police",
+      "title": "Online Recruitment Portal (ORMS)",
+      "summary": "Apply online for Nepal Police Inspector, ASI, Constable, and technical vacancies.",
+      "category": "application",
+      "goalIds": ["security"],
+      "url": "https://careers.nepalpolice.gov.np"
+    },
+    {
+      "id": "nrb_official",
+      "organization": "Nepal Rastra Bank (NRB)",
+      "title": "Official Website & Career Notices",
+      "summary": "Official central bank notices, exam syllabi, and recruitment updates.",
+      "category": "portal",
+      "goalIds": ["banking"],
+      "url": "https://www.nrb.org.np"
+    },
+    {
+      "id": "nrb_jobs_portal",
+      "organization": "Nepal Rastra Bank (NRB)",
+      "title": "Online Job Application Portal",
+      "summary": "Register and apply online for NRB Assistant and Assistant Director vacancies.",
+      "category": "application",
+      "goalIds": ["banking"],
+      "url": "https://jobs.nrb.org.np"
     },
     {
       "id": "mec_official",
@@ -211,6 +292,24 @@
       "goalIds": ["after-see"],
       "date": "2026-12-26",
       "url": "https://moecdc.gov.np"
+    },
+    {
+      "id": "see_result_check_guide",
+      "title": "SEE Results: Check via Official NTC Portal",
+      "summary": "When SEE results are published, open see.ntc.net.np inside the app to check your result by symbol number.",
+      "type": "result",
+      "goalIds": ["after-see"],
+      "date": "2026-12-26",
+      "url": "https://see.ntc.net.np"
+    },
+    {
+      "id": "nrb_careers_guide",
+      "title": "NRB Banking: Online Applications & Updates",
+      "summary": "Check Nepal Rastra Bank open vacancies and submit applications on the official jobs portal.",
+      "type": "update",
+      "goalIds": ["banking"],
+      "date": "2026-12-26",
+      "url": "https://jobs.nrb.org.np"
     }
   ],
   "packs": []

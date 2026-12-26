@@ -42,6 +42,7 @@ ALLOWED_NOTICE_TYPES = {
     "syllabus",
     "update",
 }
+ALLOWED_OPEN_MODES = {"in_app", "external"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ISO_TIMESTAMP_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$")
 
@@ -152,6 +153,12 @@ def main() -> None:
             )
 
         validate_goal_ids(item.get("goalIds"), label)
+        if "openMode" in item and item["openMode"] is not None:
+            mode = validate_non_empty_str(item, "openMode", label)
+            if mode not in ALLOWED_OPEN_MODES:
+                fail(
+                    f"{label}.openMode must be one of {sorted(ALLOWED_OPEN_MODES)}, got {mode!r}"
+                )
         validate_https_url(validate_non_empty_str(item, "url", label), label)
 
     # Validate notices
@@ -198,6 +205,13 @@ def main() -> None:
 
         if "pinned" in item and not isinstance(item["pinned"], bool):
             fail(f"{label}.pinned must be a boolean")
+
+        if "openMode" in item and item["openMode"] is not None:
+            mode = validate_non_empty_str(item, "openMode", label)
+            if mode not in ALLOWED_OPEN_MODES:
+                fail(
+                    f"{label}.openMode must be one of {sorted(ALLOWED_OPEN_MODES)}, got {mode!r}"
+                )
 
         validate_https_url(validate_non_empty_str(item, "url", label), label)
 
