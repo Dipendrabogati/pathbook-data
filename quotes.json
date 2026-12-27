@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:15:00Z",
+  "updatedAt": "2026-12-27T14:40:00Z",
   "categories": [
     {
       "id": "inspirational",
@@ -94,9 +94,9 @@
       "id": "inspirational-003",
       "category": "inspirational",
       "en": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
-      "byEn": "Winston Churchill",
+      "byEn": "Unknown (often attributed to Churchill)",
       "ne": "सफलता अन्तिम होइन, असफलता घातक होइन: निरन्तरता दिने साहस नै महत्त्वपूर्ण हुन्छ।",
-      "byNe": "विन्स्टन चर्चिल"
+      "byNe": "अज्ञात (चर्चिलसँग जोडिने भनाइ)"
     },
     {
       "id": "inspirational-004",
@@ -159,9 +159,9 @@
       "id": "inspirational-011",
       "category": "inspirational",
       "en": "Quality is not an act, it is a habit.",
-      "byEn": "Aristotle",
+      "byEn": "Will Durant (paraphrasing Aristotle)",
       "ne": "गुणस्तर कुनै कार्य होइन, यो एउटा बानी हो।",
-      "byNe": "अरिस्टोटल"
+      "byNe": "विल ड्युरान्ट (अरस्तुको विचारको सार)"
     },
     {
       "id": "inspirational-012",
@@ -239,7 +239,7 @@
     {
       "id": "political-001",
       "category": "political",
-      "en": "Democracy is the government of the people, by the people, for the people.",
+      "en": "Democracy is government of the people, by the people, for the people.",
       "byEn": "Abraham Lincoln",
       "ne": "प्रजातन्त्र जनताको, जनताद्वारा, जनताका लागि शासन हो।",
       "byNe": "अब्राहम लिङ्कन",
@@ -395,10 +395,9 @@
       "id": "political-019",
       "category": "political",
       "en": "Be the change that you wish to see in the world.",
-      "byEn": "Mahatma Gandhi",
+      "byEn": "Arleen Lorrance (paraphrasing Gandhi)",
       "ne": "तपाईं संसारमा देख्न चाहेको परिवर्तन आफैं बन्नुहोस्।",
-      "byNe": "महात्मा गान्धी",
-      "bioId": "mahatma-gandhi"
+      "byNe": "अर्लिन लोरेन्स (गान्धीको विचारको सार)"
     },
     {
       "id": "political-020",
@@ -413,9 +412,9 @@
       "id": "science-001",
       "category": "science",
       "en": "Two things are infinite: the universe and human stupidity; and I'm not sure about the universe.",
-      "byEn": "Albert Einstein",
+      "byEn": "Attributed to Albert Einstein (unverified)",
       "ne": "दुईवटा कुराहरू अनन्त छन्: ब्रह्माण्ड र मानव मूर्खता; र म ब्रह्माण्डको बारेमा निश्चित छैन।",
-      "byNe": "अल्बर्ट आइन्स्टाइन",
+      "byNe": "अल्बर्ट आइन्स्टाइन (अप्रमाणित श्रेय)",
       "bioId": "albert-einstein"
     },
     {
@@ -614,9 +613,9 @@
       "id": "philosophical-007",
       "category": "philosophical",
       "en": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
-      "byEn": "Aristotle",
+      "byEn": "Will Durant (summarizing Aristotle)",
       "ne": "हामी जे बारम्बार गर्छौं त्यही हौं। उत्कृष्टता कुनै कार्य होइन, बानी हो।",
-      "byNe": "अरिस्टोटल"
+      "byNe": "विल ड्युरान्ट (अरस्तुको दर्शनको सार)"
     },
     {
       "id": "philosophical-008",
@@ -630,10 +629,9 @@
       "id": "philosophical-009",
       "category": "philosophical",
       "en": "The mind is everything. What you think you become.",
-      "byEn": "Buddha",
+      "byEn": "Dhammapada (popular paraphrase)",
       "ne": "मन नै सबै कुरा हो। तपाईं जे सोच्नुहुन्छ, त्यही बन्नुहुन्छ।",
-      "byNe": "गौतम बुद्ध",
-      "bioId": "gautama-buddha"
+      "byNe": "धम्मपदको लोकप्रिय भावानुवाद"
     },
     {
       "id": "philosophical-010",
@@ -668,21 +666,12 @@
       "byNe": "एपिक्टेटस"
     },
     {
-      "id": "philosophical-014",
-      "category": "philosophical",
-      "en": "The only thing I know is that I know nothing.",
-      "byEn": "Socrates",
-      "ne": "मलाई थाहा भएको एकमात्र कुरा भनेको म केही पनि जान्दिन भन्ने हो।",
-      "byNe": "सुकरात",
-      "bioId": "socrates"
-    },
-    {
       "id": "philosophical-015",
       "category": "philosophical",
       "en": "Time is a created thing. To say 'I don't have time' is to say 'I don't want to.'",
-      "byEn": "Lao Tzu",
+      "byEn": "Elisabeth Elliot",
       "ne": "समय बनाइएको कुरा हो। 'मसँग समय छैन' भन्नु भनेको 'म गर्न चाहन्न' भन्नु हो।",
-      "byNe": "लाओ त्सु"
+      "byNe": "एलिजाबेथ इलियट"
     },
     {
       "id": "philosophical-016",
@@ -741,15 +730,6 @@
       "byNe": "गोर्खा सैनिकहरू"
     },
     {
-      "id": "historical-003",
-      "category": "historical",
-      "en": "Nepal is a yam between two boulders.",
-      "byEn": "Prithvi Narayan Shah",
-      "ne": "नेपाल दुई ढुङ्गा बीचको तरुल हो।",
-      "byNe": "पृथ्वीनारायण शाह",
-      "bioId": "prithvi-narayan-shah"
-    },
-    {
       "id": "historical-004",
       "category": "historical",
       "en": "Divide and rule.",
@@ -772,14 +752,6 @@
       "byEn": "Subhas Chandra Bose",
       "ne": "मलाई रगत देऊ, म तिमीलाई स्वतन्त्रता दिन्छु!",
       "byNe": "सुभाषचन्द्र बोस"
-    },
-    {
-      "id": "historical-007",
-      "category": "historical",
-      "en": "Freedom is my birthright, and I shall have it!",
-      "byEn": "Bal Gangadhar Tilak",
-      "ne": "स्वतन्त्रता मेरो जन्मसिद्ध अधिकार हो, र म यसलाई प्राप्त गर्नेछु!",
-      "byNe": "बाल गंगाधर तिलक"
     },
     {
       "id": "historical-008",
@@ -817,9 +789,9 @@
       "id": "historical-012",
       "category": "historical",
       "en": "History is written by the victors.",
-      "byEn": "Winston Churchill",
+      "byEn": "Unknown (often attributed to Churchill)",
       "ne": "इतिहास विजेताहरूले लेख्छन्।",
-      "byNe": "विन्स्टन चर्चिल"
+      "byNe": "अज्ञात (चर्चिलसँग जोडिने भनाइ)"
     },
     {
       "id": "historical-013",
@@ -850,17 +822,17 @@
       "id": "historical-016",
       "category": "historical",
       "en": "The harder the conflict, the greater the triumph.",
-      "byEn": "George Washington",
+      "byEn": "Thomas Paine",
       "ne": "जति कठिन संघर्ष हुन्छ, त्यति ठूलो विजय हुन्छ।",
-      "byNe": "जर्ज वासिङ्टन"
+      "byNe": "थोमस पेन"
     },
     {
       "id": "historical-017",
       "category": "historical",
       "en": "Unity is strength.",
-      "byEn": "John Dickinson",
+      "byEn": "Aesop / Traditional Proverb",
       "ne": "एकता नै शक्ति हो।",
-      "byNe": "जोन डिकिन्सन"
+      "byNe": "इसप / परम्परागत उक्ति"
     },
     {
       "id": "historical-018",
@@ -887,15 +859,6 @@
       "byNe": "राष्ट्रिय लोकतान्त्रिक नारा"
     },
     {
-      "id": "literature-001",
-      "category": "literature",
-      "en": "Manis Thulo Dil le Hunchha, Jaat le Hudaina.",
-      "byEn": "Laxmi Prasad Devkota",
-      "ne": "मानिस ठूलो दिलले हुन्छ, जातले हुँदैन।",
-      "byNe": "लक्ष्मीप्रसाद देवकोटा",
-      "bioId": "laxmi-prasad-devkota"
-    },
-    {
       "id": "literature-002",
       "category": "literature",
       "en": "To be, or not to be, that is the question.",
@@ -903,15 +866,6 @@
       "ne": "हुनु वा नहुनु, त्यो नै प्रश्न हो।",
       "byNe": "विलियम शेक्सपियर",
       "bioId": "william-shakespeare"
-    },
-    {
-      "id": "literature-003",
-      "category": "literature",
-      "en": "Where the mind is without fear and the head is held high.",
-      "byEn": "Rabindranath Tagore",
-      "ne": "जहाँ मन डरविहीन हुन्छ र टाउको उच्च राखिन्छ।",
-      "byNe": "रविन्द्रनाथ टैगोर",
-      "bioId": "rabindranath-tagore"
     },
     {
       "id": "literature-004",
@@ -966,9 +920,9 @@
       "id": "literature-010",
       "category": "literature",
       "en": "There is no friend as loyal as a book.",
-      "byEn": "Ernest Hemingway",
+      "byEn": "Unknown (often attributed to Hemingway)",
       "ne": "पुस्तकजस्तो विश्वासिलो मित्र अरू कोही हुँदैन।",
-      "byNe": "अर्नेस्ट हेमिङ्वे"
+      "byNe": "अज्ञात (हेमिङ्वेसँग जोडिने भनाइ)"
     },
     {
       "id": "literature-011",
@@ -1282,15 +1236,6 @@
       "byNe": "सिसरो"
     },
     {
-      "id": "governance_law-007",
-      "category": "governance_law",
-      "en": "Democracy is government of the people, by the people, for the people.",
-      "byEn": "Abraham Lincoln",
-      "ne": "लोकतन्त्र जनताको, जनताद्वारा र जनताका लागि शासन हो।",
-      "byNe": "अब्राहम लिङ्कन",
-      "bioId": "abraham-lincoln"
-    },
-    {
       "id": "governance_law-008",
       "category": "governance_law",
       "en": "Good governance requires accountability, transparency, and respect for the rule of law.",
@@ -1462,15 +1407,6 @@
       "bioId": "sanduk-ruit"
     },
     {
-      "id": "political-021",
-      "category": "political",
-      "en": "When we think of Nepal's development, keep the face of the poorest farmer in mind.",
-      "byEn": "Bishweshwar Prasad (BP) Koirala",
-      "ne": "नेपालको विकासको योजना बनाउँदा सधैं एउटा गरिब किसानको मुहारलाई अगाडि राखेर सोच्नुपर्छ।",
-      "byNe": "विश्वेश्वरप्रसाद कोइराला (बीपी कोइराला)",
-      "bioId": "bp-koirala"
-    },
-    {
       "id": "political-022",
       "category": "political",
       "en": "In politics I am a socialist; in literature I am an anarchist.",
@@ -1561,15 +1497,6 @@
       "bioId": "mahatma-gandhi"
     },
     {
-      "id": "political-024",
-      "category": "political",
-      "en": "Courage is not the absence of fear, but the triumph over it.",
-      "byEn": "Nelson Mandela",
-      "ne": "साहस भनेको डर नहुनु होइन, बरु डरमाथि विजय पाउनु हो।",
-      "byNe": "नेल्सन मण्डेला",
-      "bioId": "nelson-mandela"
-    },
-    {
       "id": "science-022",
       "category": "science",
       "en": "Innovation does not belong only to rich countries; ordinary people can solve extraordinary problems.",
@@ -1655,7 +1582,7 @@
       "category": "literature",
       "en": "I did not eat anything, I did not drink—what did I gain in this world?",
       "byEn": "Lekhnath Paudyal",
-      "ne": "मैले खाइनँ, मैले लााइनँ, बरु के पाएँ?",
+      "ne": "मैले खाइनँ, मैले लाइनँ, बरु के पाएँ?",
       "byNe": "लेखनाथ पौड्याल",
       "bioId": "lekhnath-paudyal"
     },
@@ -1820,15 +1747,6 @@
       "ne": "शब्दले भन्न नसक्ने भाव जब स्वरमा बग्छ, तब साँचो गीत जन्मन्छ।",
       "byNe": "नारायण गोपाल",
       "bioId": "narayan-gopal"
-    },
-    {
-      "id": "inspirational-024",
-      "category": "inspirational",
-      "en": "It is not the mountain we conquer, but ourselves — and we did it together as a team.",
-      "byEn": "Tenzing Norgay Sherpa",
-      "ne": "हामी एक टोलीका रूपमा सँगै सगरमाथाको चुचुरोमा पुगेका हौं।",
-      "byNe": "तेन्जिङ नोर्गे शेर्पा",
-      "bioId": "tenzing-norgay"
     },
     {
       "id": "inspirational-025",

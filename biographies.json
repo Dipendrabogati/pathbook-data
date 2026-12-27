@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:00:00Z",
+  "updatedAt": "2026-12-27T14:40:00Z",
   "categories": [
     {
       "id": "scientist",
@@ -446,7 +446,7 @@
           },
           {
             "label": "निधन",
-            "value": "वि.सं. १९२५ वैशाख २३ (५३ वर्ष)"
+            "value": "वि.सं. १९२५ असोज (२३ अप्रिल १८६८ ई., ५३ वर्ष)"
           },
           {
             "label": "उपाधि",
@@ -492,7 +492,7 @@
           },
           {
             "heading": "मरणोपरान्त पहिचान र अमिट विरासत",
-            "body": "वि.सं. १९२५ वैशाख २३ गते ५३ वर्षको उमेरमा भानुभक्तको निधन भयो। दुःखको कुरा, उहाँको जीवनकालमा रामायण छापिन पाएको थिएन। पछि वि.सं. १९४० को दशकमा युवा साहित्यकार मोतीराम भट्टले उहाँका पाण्डुलिपिहरू खोजेर प्रकाशन गर्नुभयो, जीवनी लेख्नुभयो र उहाँलाई 'आदिकवि' को सम्मानका साथ नेपाली साहित्यको उच्च आसनमा प्रतिष्ठित गराउनुभयो।\n\nआज प्रत्येक वर्ष असार २९ गते नेपालभर र विश्वभरका नेपालीभाषी समुदायले भव्यताका साथ 'भानुजयन्ती' मनाउँछन्। काठमाडौं, तनहुँ, दार्जिलिङ, सिक्किमलगायत अनेक स्थानमा उहाँका सालिकहरूले नेपाली भाषाप्रतिको उहाँको अमूल्य योगदानको स्मरण गराइरहन्छन्।"
+            "body": "वि.सं. १९२५ असोजमा (अङ्ग्रेजी स्रोतअनुसार २३ अप्रिल १८६८) ५३ वर्षको उमेरमा भानुभक्तको निधन भयो। दुःखको कुरा, उहाँको जीवनकालमा रामायण छापिन पाएको थिएन। पछि वि.सं. १९४० को दशकमा युवा साहित्यकार मोतीराम भट्टले उहाँका पाण्डुलिपिहरू खोजेर प्रकाशन गर्नुभयो, जीवनी लेख्नुभयो र उहाँलाई 'आदिकवि' को सम्मानका साथ नेपाली साहित्यको उच्च आसनमा प्रतिष्ठित गराउनुभयो।\n\nआज प्रत्येक वर्ष असार २९ गते नेपालभर र विश्वभरका नेपालीभाषी समुदायले भव्यताका साथ 'भानुजयन्ती' मनाउँछन्। काठमाडौं, तनहुँ, दार्जिलिङ, सिक्किमलगायत अनेक स्थानमा उहाँका सालिकहरूले नेपाली भाषाप्रतिको उहाँको अमूल्य योगदानको स्मरण गराइरहन्छन्।"
           }
         ],
         "timeline": [
@@ -522,7 +522,7 @@
           },
           {
             "year": "वि.सं. १९२५ (१८६८)",
-            "event": "वैशाख २३ गते ५३ वर्षको उमेरमा निधन।"
+            "event": "असोजमा (अङ्ग्रेजी स्रोतअनुसार २३ अप्रिल १८६८) ५३ वर्षको उमेरमा निधन।"
           },
           {
             "year": "वि.सं. १९४४ (१८८७)",
@@ -4728,7 +4728,7 @@
           "लालित्य"
         ],
         "quotes": [
-          "मैले खाइनँ, मैले लााइनँ, बरु के पाएँ?"
+          "मैले खाइनँ, मैले लाइनँ, बरु के पाएँ?"
         ]
       }
     },
@@ -5059,7 +5059,7 @@
       "category": "literature",
       "region": "nepal",
       "born": "1937-04-12",
-      "died": "1993-04-18",
+      "died": "1993-04-17",
       "lifespan": "1937 – 1993",
       "lifespanNp": "वि.सं. १९९४ – २०५०",
       "imageUrl": null,
@@ -5089,7 +5089,7 @@
           },
           {
             "label": "Died",
-            "value": "18 April 1993 (Kathmandu, age 56)"
+            "value": "17 April 1993 (Baisakh 5, 2050 BS, age 56)"
           },
           {
             "label": "Birth Name",
@@ -5133,7 +5133,7 @@
           },
           {
             "year": "1993",
-            "event": "Passed away on 18 April in Kathmandu."
+            "event": "Passed away on 17 April (Baisakh 5, 2050 BS) in Kathmandu."
           }
         ],
         "notableWorks": [
@@ -5555,7 +5555,7 @@
           },
           {
             "label": "Landmark Built",
-            "value": "Dharahara (Bhimsen Stambha, 1832)"
+            "value": "Dharahara (first tower 1824–25; main tower 1832)"
           },
           {
             "label": "Key Event",
@@ -5632,7 +5632,7 @@
           },
           {
             "label": "ऐतिहासिक निर्माण",
-            "value": "धरहरा (भीमसेन स्तम्भ)"
+            "value": "धरहरा (प्रथम स्तम्भ सन् १८२४–२५; मुख्य धरहरा सन् १८३२)"
           },
           {
             "label": "सम्मान",
@@ -5885,7 +5885,7 @@
         "quickFacts": [
           {
             "label": "Born",
-            "value": "27 June 1952 (Taplejung, Nepal)"
+            "value": "27 June 1952 (Asar 14, 2009 BS; some sources cite 1951)"
           },
           {
             "label": "Died",
@@ -6524,7 +6524,7 @@
           },
           {
             "heading": "Confronting the Rana State and Ultimate Protest",
-            "body": "In 1936, Yogmaya walked to Kathmandu to personally demand social reform and 'Satya Dharma' from Rana Prime Minister Juddha Shamsher. When authorities broke their promises, on 14 July 1941 (Asar 31, 1998 BS), Yogmaya and sixty-seven devoted followers drowned themselves in the rushing Arun River in a dramatic, haunting protest against unchecked injustice. Today, Nepal honors her memory through the Yogmaya Ayurvedic University and growing recognition as a feminist pioneer."
+            "body": "In 1936, Yogmaya walked to Kathmandu to personally demand social reform and 'Satya Dharma' from Rana Prime Minister Juddha Shamsher. When authorities broke their promises, on 14 July 1941 (Asar 31, 1998 BS), Yogmaya and 67–68 devoted followers drowned themselves in the rushing Arun River in a dramatic, haunting protest against unchecked injustice. Today, Nepal honors her memory through the Yogmaya Ayurvedic University and growing recognition as a feminist pioneer."
           },
           {
             "heading": "Poetic Protest and Modern Recognition",
@@ -6579,7 +6579,7 @@
         "sections": [
           {
             "heading": "विद्रोही चेतना र अरुण जलसमाधि",
-            "body": "बाल्यकालमै विधवा भएर सामाजिक अन्याय भोगेकी योगमायाले काठमाडौं पुगेर राणा प्रधानमन्त्री जुद्धशमशेरसमक्ष सुधारको माग राख्नुभयो। शासकहरूले वाचा पूरा नगरेपछि वि.सं. १९९८ असार ३१ गते ६७ जना अनुयायीसहित उहाँले अरुण नदीमा जलसमाधि लिई अन्यायविरुद्ध ऐतिहासिक विरोध गर्नुभयो।"
+            "body": "बाल्यकालमै विधवा भएर सामाजिक अन्याय भोगेकी योगमायाले काठमाडौं पुगेर राणा प्रधानमन्त्री जुद्धशमशेरसमक्ष सुधारको माग राख्नुभयो। शासकहरूले वाचा पूरा नगरेपछि वि.सं. १९९८ असार ३१ गते ६७–६८ जना अनुयायीसहित उहाँले अरुण नदीमा जलसमाधि लिई अन्यायविरुद्ध ऐतिहासिक विरोध गर्नुभयो।"
           },
           {
             "heading": "सर्वार्थ योगवाणी र सामाजिक चेतना",
@@ -8992,7 +8992,7 @@
         "quickFacts": [
           {
             "label": "Born",
-            "value": "25 December 1936 (Tukuche, Mustang)"
+            "value": "Poush 12, 1992 BS (sources vary: 1935–1937)"
           },
           {
             "label": "Died",
@@ -9113,7 +9113,7 @@
       "id": "jhamak-ghimire",
       "category": "literature",
       "region": "nepal",
-      "born": "1980-07-10",
+      "born": "1980-07-04",
       "died": null,
       "lifespan": "1980 – Present",
       "lifespanNp": "वि.सं. २०३७ – वर्तमान",
@@ -9139,7 +9139,7 @@
         "quickFacts": [
           {
             "label": "Born",
-            "value": "10 July 1980 (Dhankuta, Nepal)"
+            "value": "4 July 1980 (Asar 21, 2037 BS, Dhankuta)"
           },
           {
             "label": "Nationality",
@@ -9200,7 +9200,7 @@
         "quickFacts": [
           {
             "label": "जन्म",
-            "value": "वि.सं. २०३७ असार २६ (धनकुटा)"
+            "value": "वि.सं. २०३७ असार २१ (४ जुलाई १९८०, धनकुटा)"
           },
           {
             "label": "राष्ट्रियता",
