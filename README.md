@@ -25,6 +25,7 @@ All app-level configuration lives in Remote Config instead of Firestore `app_set
 | Parameter Key | Type | Default | Purpose |
 | --- | --- | --- | --- |
 | `exam_feed_url` | String | `""` | Public HTTPS URL to this repo's `notices.json` |
+| `biography_feed_url` | String | `""` | Public HTTPS URL to this repo's `biographies.json` |
 | `android_build_number` | Number | `0` | Latest Android build number for update prompt |
 | `ios_build_number` | Number | `0` | Latest iOS build number for update prompt |
 | `is_force` | Boolean | `false` | `true` forces users below latest build to update |
@@ -47,6 +48,17 @@ All app-level configuration lives in Remote Config instead of Firestore `app_set
    python3 scripts/validate.py
    ```
 3. Commit and push to `main` — GitHub Actions validates and automatically redeploys within ~30 seconds.
+
+
+## Biographies Feed (`biographies.json`)
+Single categorized bilingual (English + Nepali) JSON feed powering Pathbook's Biographies section:
+```
+https://dipendrabogati.github.io/pathbook-data/biographies.json
+```
+Paste that URL into **Firebase Console → Remote Config → `biography_feed_url`** → **Publish changes**.
+- Categories live in the root `categories` array (`scientist`, `literature`, `politician`, `history_reformer`, `arts_sports` — add more anytime).
+- Each entry in `biographies` has `id`, `category`, `region` (`nepal` | `world`), `lifespan`, `lifespanNp`, optional `imageUrl` (HTTPS Public Domain / CC-licensed only) + `imageCredit`, `searchTerms`, `sources`, and full bilingual `en` / `ne` objects (`name`, `tagline`, `birthPlace`, `summary`, `quickFacts`, `sections`, `timeline`, `notableWorks`, `quotes`).
+- Validate locally with `python3 scripts/validate_biographies.py`.
 
 ## Disclaimer
 Pathbook is an independent educational app and is not affiliated with, endorsed by, or authorized by the Government of Nepal, Lok Sewa Aayog (PSC), DoTM, CDC, CTEVT, TSC, Nepal Police, MEC, NHPC, NNC, IOE, or any government entity. Only link to official websites.
