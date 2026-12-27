@@ -26,6 +26,7 @@ All app-level configuration lives in Remote Config instead of Firestore `app_set
 | --- | --- | --- | --- |
 | `exam_feed_url` | String | `""` | Public HTTPS URL to this repo's `notices.json` |
 | `biography_feed_url` | String | `""` | Public HTTPS URL to this repo's `biographies.json` |
+| `quotes_feed_url` | String | `""` | Public HTTPS URL to this repo's `quotes.json` |
 | `android_build_number` | Number | `0` | Latest Android build number for update prompt |
 | `ios_build_number` | Number | `0` | Latest iOS build number for update prompt |
 | `is_force` | Boolean | `false` | `true` forces users below latest build to update |
@@ -59,6 +60,15 @@ Paste that URL into **Firebase Console → Remote Config → `biography_feed_url
 - Categories live in the root `categories` array (`scientist`, `literature`, `politician`, `history_reformer`, `arts_sports` — add more anytime).
 - Each entry in `biographies` has `id`, `category`, `region` (`nepal` | `world`), `lifespan`, `lifespanNp`, optional `imageUrl` (HTTPS Public Domain / CC-licensed only) + `imageCredit`, `searchTerms`, `sources`, and full bilingual `en` / `ne` objects (`name`, `tagline`, `birthPlace`, `summary`, `quickFacts`, `sections`, `timeline`, `notableWorks`, `quotes`).
 - Validate locally with `python3 scripts/validate_biographies.py`.
+
+
+## Quotes & Statements Feed (`quotes.json`)
+Unified bilingual (English + Nepali) quotes and statements across 10 exam-ready categories (`inspirational`, `political`, `economics`, `science`, `education`, `governance_law`, `diplomacy_peace`, `philosophical`, `historical`, `literature`), with optional `bioId` cross-linking directly into `biographies.json`:
+```
+https://dipendrabogati.github.io/pathbook-data/quotes.json
+```
+Paste that URL into **Firebase Console → Remote Config → `quotes_feed_url`** → **Publish changes**.
+- Validate locally with `python3 scripts/validate_quotes.py` (checks schema, duplicate IDs, and verifies every `bioId` exists in `biographies.json`).
 
 ## Disclaimer
 Pathbook is an independent educational app and is not affiliated with, endorsed by, or authorized by the Government of Nepal, Lok Sewa Aayog (PSC), DoTM, CDC, CTEVT, TSC, Nepal Police, MEC, NHPC, NNC, IOE, or any government entity. Only link to official websites.

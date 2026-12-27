@@ -1,0 +1,2041 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T14:15:00Z",
+  "categories": [
+    {
+      "id": "inspirational",
+      "titleEn": "Inspirational",
+      "titleNp": "प्रेरणादायी",
+      "icon": "auto_awesome",
+      "color": "#673AB7"
+    },
+    {
+      "id": "political",
+      "titleEn": "Politics",
+      "titleNp": "राजनीति",
+      "icon": "account_balance",
+      "color": "#DC2626"
+    },
+    {
+      "id": "economics",
+      "titleEn": "Economics",
+      "titleNp": "अर्थशास्त्र",
+      "icon": "trending_up",
+      "color": "#059669"
+    },
+    {
+      "id": "science",
+      "titleEn": "Science",
+      "titleNp": "विज्ञान",
+      "icon": "science",
+      "color": "#0F766E"
+    },
+    {
+      "id": "education",
+      "titleEn": "Education",
+      "titleNp": "शिक्षा",
+      "icon": "school",
+      "color": "#0284C7"
+    },
+    {
+      "id": "governance_law",
+      "titleEn": "Law & Governance",
+      "titleNp": "कानून र सुशासन",
+      "icon": "gavel",
+      "color": "#1D4ED8"
+    },
+    {
+      "id": "diplomacy_peace",
+      "titleEn": "Peace & Diplomacy",
+      "titleNp": "शान्ति र कूटनीति",
+      "icon": "handshake",
+      "color": "#0D9488"
+    },
+    {
+      "id": "philosophical",
+      "titleEn": "Philosophy",
+      "titleNp": "दर्शन",
+      "icon": "psychology",
+      "color": "#4338CA"
+    },
+    {
+      "id": "historical",
+      "titleEn": "History",
+      "titleNp": "इतिहास",
+      "icon": "history_edu",
+      "color": "#B45309"
+    },
+    {
+      "id": "literature",
+      "titleEn": "Literature",
+      "titleNp": "साहित्य",
+      "icon": "menu_book",
+      "color": "#7C3AED"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "inspirational-001",
+      "category": "inspirational",
+      "en": "The only limit to our realization of tomorrow will be our doubts of today.",
+      "byEn": "Franklin D. Roosevelt",
+      "ne": "हाम्रो भोलिको बोधको एकमात्र सीमा आजका हाम्रा शङ्काहरू हुनेछन्।",
+      "byNe": "फ्र्याङ्कलिन डी. रुजबेल्ट"
+    },
+    {
+      "id": "inspirational-002",
+      "category": "inspirational",
+      "en": "You only live once, but if you do it right, once is enough.",
+      "byEn": "Mae West",
+      "ne": "तपाईं एक पटक मात्र बाँच्नुहुन्छ, तर यदि तपाईंले यसलाई सही तरिकाले गर्नुभयो भने, एक पटक नै पर्याप्त छ।",
+      "byNe": "मे वेस्ट"
+    },
+    {
+      "id": "inspirational-003",
+      "category": "inspirational",
+      "en": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+      "byEn": "Winston Churchill",
+      "ne": "सफलता अन्तिम होइन, असफलता घातक होइन: निरन्तरता दिने साहस नै महत्त्वपूर्ण हुन्छ।",
+      "byNe": "विन्स्टन चर्चिल"
+    },
+    {
+      "id": "inspirational-004",
+      "category": "inspirational",
+      "en": "Believe you can and you're halfway there.",
+      "byEn": "Theodore Roosevelt",
+      "ne": "यदि तपाईंले विश्वास गर्नुभयो भने तपाईं आधा बाटो पार गरिसक्नुहुन्छ।",
+      "byNe": "थियोडोर रुजवेल्ट"
+    },
+    {
+      "id": "inspirational-005",
+      "category": "inspirational",
+      "en": "Do what you can, with what you have, where you are.",
+      "byEn": "Theodore Roosevelt",
+      "ne": "जहाँ हुनुहुन्छ, जे छ त्यसैबाट जे गर्न सक्नुहुन्छ त्यही गर्नुहोस्।",
+      "byNe": "थियोडोर रुजवेल्ट"
+    },
+    {
+      "id": "inspirational-006",
+      "category": "inspirational",
+      "en": "Hardships often prepare ordinary people for an extraordinary destiny.",
+      "byEn": "C.S. Lewis",
+      "ne": "कठिनाइहरूले सामान्य मानिसलाई असाधारण भविष्यका लागि तयार पार्छन्।",
+      "byNe": "सी. एस. लुइस"
+    },
+    {
+      "id": "inspirational-007",
+      "category": "inspirational",
+      "en": "Don’t watch the clock; do what it does. Keep going.",
+      "byEn": "Sam Levenson",
+      "ne": "घडीलाई नहेर; उसले जे गर्छ त्यही गर — अगाडि बढिरह।",
+      "byNe": "स्याम लेभेन्सन"
+    },
+    {
+      "id": "inspirational-008",
+      "category": "inspirational",
+      "en": "Everything you’ve ever wanted is on the other side of fear.",
+      "byEn": "George Addair",
+      "ne": "तपाईंले चाहनुभएको सबै कुरा डरको अर्को छेउमा हुन्छ।",
+      "byNe": "जर्ज एड्डेयर"
+    },
+    {
+      "id": "inspirational-009",
+      "category": "inspirational",
+      "en": "It always seems impossible until it’s done.",
+      "byEn": "Nelson Mandela",
+      "ne": "कुनै काम सम्पन्न नभएसम्म असम्भव जस्तो लाग्छ।",
+      "byNe": "नेल्सन मन्डेला",
+      "bioId": "nelson-mandela"
+    },
+    {
+      "id": "inspirational-010",
+      "category": "inspirational",
+      "en": "Act as if what you do makes a difference. It does.",
+      "byEn": "William James",
+      "ne": "तपाईंले गर्ने कामले फरक पार्छ जस्तो व्यवहार गर्नुहोस् — किनकि यसले पार्छ।",
+      "byNe": "विलियम जेम्स"
+    },
+    {
+      "id": "inspirational-011",
+      "category": "inspirational",
+      "en": "Quality is not an act, it is a habit.",
+      "byEn": "Aristotle",
+      "ne": "गुणस्तर कुनै कार्य होइन, यो एउटा बानी हो।",
+      "byNe": "अरिस्टोटल"
+    },
+    {
+      "id": "inspirational-012",
+      "category": "inspirational",
+      "en": "Small steps every day lead to big results.",
+      "byEn": "Unknown",
+      "ne": "प्रत्येक दिनका साना कदमहरूले ठूलो परिणाम ल्याउँछन्।",
+      "byNe": "अज्ञात"
+    },
+    {
+      "id": "inspirational-013",
+      "category": "inspirational",
+      "en": "Push yourself, because no one else is going to do it for you.",
+      "byEn": "Unknown",
+      "ne": "आफैलाई अघि बढाउनुहोस्, किनकि अरू कसैले तपाईंको लागि गर्ने छैन।",
+      "byNe": "अज्ञात"
+    },
+    {
+      "id": "inspirational-014",
+      "category": "inspirational",
+      "en": "Dream big and dare to fail.",
+      "byEn": "Norman Vaughan",
+      "ne": "ठूलो सपना देख्नुहोस् र असफल हुन साहस गर्नुहोस्।",
+      "byNe": "नर्मन भोन"
+    },
+    {
+      "id": "inspirational-015",
+      "category": "inspirational",
+      "en": "Your limitation—it’s only your imagination.",
+      "byEn": "Unknown",
+      "ne": "तपाईंको सीमा केवल तपाईंको कल्पना मात्र हो।",
+      "byNe": "अज्ञात"
+    },
+    {
+      "id": "inspirational-016",
+      "category": "inspirational",
+      "en": "Discipline is the bridge between goals and accomplishment.",
+      "byEn": "Jim Rohn",
+      "ne": "अनुशासन लक्ष्य र उपलब्धिबीचको पुल हो।",
+      "byNe": "जिम रोहन"
+    },
+    {
+      "id": "inspirational-017",
+      "category": "inspirational",
+      "en": "Start where you are. Use what you have. Do what you can.",
+      "byEn": "Arthur Ashe",
+      "ne": "जहाँ हुनुहुन्छ त्यहीँबाट सुरु गर्नुहोस्। जे छ त्यसै प्रयोग गर्नुहोस्। जे गर्न सक्नुहुन्छ त्यही गर्नुहोस्।",
+      "byNe": "आर्थर एश"
+    },
+    {
+      "id": "inspirational-018",
+      "category": "inspirational",
+      "en": "Great things never come from comfort zones.",
+      "byEn": "Unknown",
+      "ne": "ठूला उपलब्धिहरू आराम क्षेत्रबाट कहिल्यै आउँदैनन्।",
+      "byNe": "अज्ञात"
+    },
+    {
+      "id": "inspirational-019",
+      "category": "inspirational",
+      "en": "The future depends on what you do today.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "भविष्य तपाईंले आज के गर्नुहुन्छ भन्नेमा निर्भर हुन्छ।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "inspirational-020",
+      "category": "inspirational",
+      "en": "Opportunities don't happen. You create them.",
+      "byEn": "Chris Grosser",
+      "ne": "अवसरहरू आफैं आउँदैनन्, तपाईंले तिनलाई सिर्जना गर्नुहुन्छ।",
+      "byNe": "क्रिस ग्रोसर"
+    },
+    {
+      "id": "political-001",
+      "category": "political",
+      "en": "Democracy is the government of the people, by the people, for the people.",
+      "byEn": "Abraham Lincoln",
+      "ne": "प्रजातन्त्र जनताको, जनताद्वारा, जनताका लागि शासन हो।",
+      "byNe": "अब्राहम लिङ्कन",
+      "bioId": "abraham-lincoln"
+    },
+    {
+      "id": "political-002",
+      "category": "political",
+      "en": "Injustice anywhere is a threat to justice everywhere.",
+      "byEn": "Martin Luther King Jr.",
+      "ne": "जुनसुकै ठाउँमा हुने अन्याय जतातै न्यायको लागि खतरा हो।",
+      "byNe": "मार्टिन लुथर किंग जुनियर",
+      "bioId": "martin-luther-king-jr"
+    },
+    {
+      "id": "political-003",
+      "category": "political",
+      "en": "Give me liberty, or give me death!",
+      "byEn": "Patrick Henry",
+      "ne": "मलाई स्वतन्त्रता देउ, वा मलाई मृत्यु देउ!",
+      "byNe": "प्याट्रिक हेनरी"
+    },
+    {
+      "id": "political-004",
+      "category": "political",
+      "en": "The ballot is stronger than the bullet.",
+      "byEn": "Abraham Lincoln",
+      "ne": "मतपत्र गोलीभन्दा शक्तिशाली हुन्छ।",
+      "byNe": "अब्राहम लिङ्कन",
+      "bioId": "abraham-lincoln"
+    },
+    {
+      "id": "political-005",
+      "category": "political",
+      "en": "Freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed.",
+      "byEn": "Martin Luther King Jr.",
+      "ne": "स्वतन्त्रता उत्पीडकले आफैं दिँदैन; यसलाई उत्पीडितहरूले माग्नुपर्छ।",
+      "byNe": "मार्टिन लुथर किंग जुनियर",
+      "bioId": "martin-luther-king-jr"
+    },
+    {
+      "id": "political-006",
+      "category": "political",
+      "en": "A government of laws, not of men.",
+      "byEn": "John Adams",
+      "ne": "मानिसहरूको होइन, कानूनहरूको शासन।",
+      "byNe": "जोन एडम्स"
+    },
+    {
+      "id": "political-007",
+      "category": "political",
+      "en": "Power tends to corrupt, and absolute power corrupts absolutely.",
+      "byEn": "Lord Acton",
+      "ne": "शक्ति भ्रष्ट बनाउने गर्छ, र पूर्ण शक्ति पूर्ण रूपमा भ्रष्ट बनाउँछ।",
+      "byNe": "लर्ड एक्टन"
+    },
+    {
+      "id": "political-008",
+      "category": "political",
+      "en": "The price of freedom is eternal vigilance.",
+      "byEn": "Thomas Jefferson",
+      "ne": "स्वतन्त्रताको मूल्य सदैव सतर्कता हो।",
+      "byNe": "थोमस जेफरसन"
+    },
+    {
+      "id": "political-009",
+      "category": "political",
+      "en": "Those who deny freedom to others deserve it not for themselves.",
+      "byEn": "Abraham Lincoln",
+      "ne": "जो अरूलाई स्वतन्त्रता दिदैनन्, उनीहरू आफैं त्यसका योग्य हुँदैनन्।",
+      "byNe": "अब्राहम लिङ्कन",
+      "bioId": "abraham-lincoln"
+    },
+    {
+      "id": "political-010",
+      "category": "political",
+      "en": "Liberty, when it begins to take root, is a plant of rapid growth.",
+      "byEn": "George Washington",
+      "ne": "स्वतन्त्रता जब जरा गाड्न थाल्छ, त्यो छिटो बढ्ने बिरुवा जस्तै हुन्छ।",
+      "byNe": "जर्ज वासिङ्टन"
+    },
+    {
+      "id": "political-011",
+      "category": "political",
+      "en": "Justice delayed is justice denied.",
+      "byEn": "William E. Gladstone",
+      "ne": "ढिलो गरिएको न्याय, न्याय नदिएको बराबर हो।",
+      "byNe": "विलियम ई. ग्लाडस्टोन"
+    },
+    {
+      "id": "political-012",
+      "category": "political",
+      "en": "An eye for an eye only ends up making the whole world blind.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "आँखाको सट्टा आँखा लिँदा अन्ततः सारा संसार अन्धो हुन्छ।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "political-013",
+      "category": "political",
+      "en": "The best way to find yourself is to lose yourself in the service of others.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "आफ्नो पहिचान पत्ता लगाउने सबैभन्दा राम्रो उपाय अरूको सेवामा आफूलाई समर्पित गर्नु हो।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "political-014",
+      "category": "political",
+      "en": "Democracy cannot succeed unless those who express their choice are prepared to choose wisely.",
+      "byEn": "Franklin D. Roosevelt",
+      "ne": "लोकतन्त्र तबसम्म सफल हुँदैन जबसम्म मत दिनेहरू बुद्धिमानीपूर्वक निर्णय गर्न तयार हुँदैनन्।",
+      "byNe": "फ्र्याङ्कलिन डी. रुजबेल्ट"
+    },
+    {
+      "id": "political-015",
+      "category": "political",
+      "en": "Silence becomes cowardice when occasion demands speaking out the whole truth.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "जब सत्य बोल्नुपर्ने बेला मौन बसिन्छ, त्यो कायरता हुन्छ।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "political-016",
+      "category": "political",
+      "en": "The spirit of democracy is not a mechanical thing to be adjusted by abolition of forms.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "लोकतन्त्रको आत्मा कुनै यान्त्रिक कुरा होइन जसलाई केवल संरचना हटाएर मिलाउन सकिन्छ।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "political-017",
+      "category": "political",
+      "en": "Rights are not given, they are taken.",
+      "byEn": "B. R. Ambedkar",
+      "ne": "अधिकार दिइँदैन, लिनुपर्छ।",
+      "byNe": "भीमराव अम्बेडकर",
+      "bioId": "br-ambedkar"
+    },
+    {
+      "id": "political-018",
+      "category": "political",
+      "en": "Cultivation of mind should be the ultimate aim of human existence.",
+      "byEn": "B. R. Ambedkar",
+      "ne": "मानसिक विकास नै मानव जीवनको अन्तिम लक्ष्य हुनुपर्छ।",
+      "byNe": "भीमराव अम्बेडकर",
+      "bioId": "br-ambedkar"
+    },
+    {
+      "id": "political-019",
+      "category": "political",
+      "en": "Be the change that you wish to see in the world.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "तपाईं संसारमा देख्न चाहेको परिवर्तन आफैं बन्नुहोस्।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "political-020",
+      "category": "political",
+      "en": "Education is the most powerful weapon which you can use to change the world.",
+      "byEn": "Nelson Mandela",
+      "ne": "शिक्षा संसार परिवर्तन गर्न प्रयोग गर्न सकिने सबैभन्दा शक्तिशाली हतियार हो।",
+      "byNe": "नेल्सन मन्डेला",
+      "bioId": "nelson-mandela"
+    },
+    {
+      "id": "science-001",
+      "category": "science",
+      "en": "Two things are infinite: the universe and human stupidity; and I'm not sure about the universe.",
+      "byEn": "Albert Einstein",
+      "ne": "दुईवटा कुराहरू अनन्त छन्: ब्रह्माण्ड र मानव मूर्खता; र म ब्रह्माण्डको बारेमा निश्चित छैन।",
+      "byNe": "अल्बर्ट आइन्स्टाइन",
+      "bioId": "albert-einstein"
+    },
+    {
+      "id": "science-002",
+      "category": "science",
+      "en": "Science is a way of thinking much more than it is a body of knowledge.",
+      "byEn": "Carl Sagan",
+      "ne": "विज्ञान ज्ञानको शरीर भन्दा धेरै सोच्ने एउटा तरिका हो।",
+      "byNe": "कार्ल सागन"
+    },
+    {
+      "id": "science-003",
+      "category": "science",
+      "en": "Imagination is more important than knowledge.",
+      "byEn": "Albert Einstein",
+      "ne": "कल्पना ज्ञान भन्दा महत्वपूर्ण छ।",
+      "byNe": "अल्बर्ट आइन्स्टाइन",
+      "bioId": "albert-einstein"
+    },
+    {
+      "id": "science-004",
+      "category": "science",
+      "en": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
+      "byEn": "Albert Einstein",
+      "ne": "महत्त्वपूर्ण कुरा प्रश्न सोध्न नरोकिनु हो। जिज्ञासाको आफ्नै अस्तित्वको कारण हुन्छ।",
+      "byNe": "अल्बर्ट आइन्स्टाइन",
+      "bioId": "albert-einstein"
+    },
+    {
+      "id": "science-005",
+      "category": "science",
+      "en": "Somewhere, something incredible is waiting to be known.",
+      "byEn": "Carl Sagan",
+      "ne": "कतै न कतै, कुनै अद्भुत कुरा पत्ता लाग्न बाँकी छ।",
+      "byNe": "कार्ल सागन"
+    },
+    {
+      "id": "science-006",
+      "category": "science",
+      "en": "If I have seen further it is by standing on the shoulders of Giants.",
+      "byEn": "Isaac Newton",
+      "ne": "यदि मैले टाढा देख्न सकेको छु भने, त्यो महान व्यक्तिहरूको काँधमा उभिएर हो।",
+      "byNe": "आइज्याक न्यूटन",
+      "bioId": "isaac-newton"
+    },
+    {
+      "id": "science-007",
+      "category": "science",
+      "en": "Nothing in life is to be feared, it is only to be understood.",
+      "byEn": "Marie Curie",
+      "ne": "जीवनमा कुनै पनि कुरा डराउनुपर्ने होइन, यसलाई बुझ्नुपर्ने मात्र हो।",
+      "byNe": "मेरी क्युरी",
+      "bioId": "marie-curie"
+    },
+    {
+      "id": "science-008",
+      "category": "science",
+      "en": "Research is what I'm doing when I don't know what I'm doing.",
+      "byEn": "Wernher von Braun",
+      "ne": "म के गर्दैछु भन्ने थाहा नभएको बेला म अनुसन्धान गरिरहेको हुन्छु।",
+      "byNe": "वेर्नर भोन ब्राउन"
+    },
+    {
+      "id": "science-009",
+      "category": "science",
+      "en": "Equipped with his five senses, man explores the universe around him and calls the adventure Science.",
+      "byEn": "Edwin Hubble",
+      "ne": "मानिसले आफ्ना पाँच इन्द्रियहरू प्रयोग गरेर ब्रह्माण्डको अन्वेषण गर्छ र यस साहसिक यात्रालाई विज्ञान भन्छ।",
+      "byNe": "एडविन हबल"
+    },
+    {
+      "id": "science-010",
+      "category": "science",
+      "en": "Science knows no country, because knowledge belongs to humanity.",
+      "byEn": "Louis Pasteur",
+      "ne": "विज्ञानको कुनै देश हुँदैन, किनकि ज्ञान सम्पूर्ण मानवताको हो।",
+      "byNe": "लुई पास्चर"
+    },
+    {
+      "id": "science-011",
+      "category": "science",
+      "en": "The good thing about science is that it’s true whether or not you believe in it.",
+      "byEn": "Neil deGrasse Tyson",
+      "ne": "विज्ञानको राम्रो कुरा यो हो कि तपाईंले विश्वास गर्नुभयो वा नगर्नुभयो, यो सत्य नै हुन्छ।",
+      "byNe": "नील डिग्रास टाइसन"
+    },
+    {
+      "id": "science-012",
+      "category": "science",
+      "en": "We are made of star stuff.",
+      "byEn": "Carl Sagan",
+      "ne": "हामी ताराहरूबाट बनेका हौँ।",
+      "byNe": "कार्ल सागन"
+    },
+    {
+      "id": "science-013",
+      "category": "science",
+      "en": "An experiment is a question which science poses to Nature.",
+      "byEn": "Max Planck",
+      "ne": "प्रयोग भनेको प्रकृतिलाई विज्ञानले सोध्ने प्रश्न हो।",
+      "byNe": "म्याक्स प्लाङ्क"
+    },
+    {
+      "id": "science-014",
+      "category": "science",
+      "en": "The science of today is the technology of tomorrow.",
+      "byEn": "Edward Teller",
+      "ne": "आजको विज्ञान भोलिको प्रविधि हो।",
+      "byNe": "एडवर्ड टेलर"
+    },
+    {
+      "id": "science-015",
+      "category": "science",
+      "en": "The greatest enemy of knowledge is not ignorance, it is the illusion of knowledge.",
+      "byEn": "Stephen Hawking",
+      "ne": "ज्ञानको सबैभन्दा ठूलो शत्रु अज्ञान होइन, ज्ञान भएको भ्रम हो।",
+      "byNe": "स्टीफन हकिङ",
+      "bioId": "stephen-hawking"
+    },
+    {
+      "id": "science-016",
+      "category": "science",
+      "en": "Look up at the stars and not down at your feet.",
+      "byEn": "Stephen Hawking",
+      "ne": "आफ्ना खुट्टातिर होइन, आकाशका ताराहरूतिर हेर।",
+      "byNe": "स्टीफन हकिङ",
+      "bioId": "stephen-hawking"
+    },
+    {
+      "id": "science-017",
+      "category": "science",
+      "en": "Some people say, give the people what they want. I say, give them what they never dreamed was possible.",
+      "byEn": "Robert Ballard",
+      "ne": "केही मानिस भन्छन्, मानिसहरूलाई उनीहरूले चाहेको कुरा देऊ। म भन्छु, उनीहरूले सम्भव होला भन्ने सपना पनि नदेखेको कुरा देऊ।",
+      "byNe": "रोबर्ट बैलार्ड"
+    },
+    {
+      "id": "science-018",
+      "category": "science",
+      "en": "Science and everyday life cannot and should not be separated.",
+      "byEn": "Rosalind Franklin",
+      "ne": "विज्ञान र दैनिक जीवनलाई अलग गर्न सकिँदैन र गर्नु पनि हुँदैन।",
+      "byNe": "रोजालिन्ड फ्राङ्कलिन"
+    },
+    {
+      "id": "philosophical-001",
+      "category": "philosophical",
+      "en": "I think, therefore I am.",
+      "byEn": "René Descartes",
+      "ne": "म सोच्छु, त्यसैले म हुँ।",
+      "byNe": "रेने डेकार्ट"
+    },
+    {
+      "id": "philosophical-002",
+      "category": "philosophical",
+      "en": "The unexamined life is not worth living.",
+      "byEn": "Socrates",
+      "ne": "नपरीक्षण गरिएको जीवन बाँच्न लायक छैन।",
+      "byNe": "सुकरात",
+      "bioId": "socrates"
+    },
+    {
+      "id": "philosophical-003",
+      "category": "philosophical",
+      "en": "He who has a why to live for can bear almost any how.",
+      "byEn": "Friedrich Nietzsche",
+      "ne": "जसको बाँच्नको लागि केहि उद्देश्य (किन) छ भने उसले जुनसुकै परिस्थिति (कसरी) सह्न सक्छ।",
+      "byNe": "फ्रेडरिक नित्से"
+    },
+    {
+      "id": "philosophical-004",
+      "category": "philosophical",
+      "en": "Happiness depends upon ourselves.",
+      "byEn": "Aristotle",
+      "ne": "खुशी हाम्रो आफ्नै हातमा निर्भर हुन्छ।",
+      "byNe": "अरिस्टोटल"
+    },
+    {
+      "id": "philosophical-005",
+      "category": "philosophical",
+      "en": "Man is condemned to be free.",
+      "byEn": "Jean-Paul Sartre",
+      "ne": "मानिस स्वतन्त्र हुन बाध्य छ।",
+      "byNe": "जाँ-पल सार्त्र"
+    },
+    {
+      "id": "philosophical-006",
+      "category": "philosophical",
+      "en": "The only true wisdom is in knowing you know nothing.",
+      "byEn": "Socrates",
+      "ne": "साँचो ज्ञान भनेको आफू केही पनि जान्दैन भन्ने थाहा पाउनु हो।",
+      "byNe": "सुकरात",
+      "bioId": "socrates"
+    },
+    {
+      "id": "philosophical-007",
+      "category": "philosophical",
+      "en": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "byEn": "Aristotle",
+      "ne": "हामी जे बारम्बार गर्छौं त्यही हौं। उत्कृष्टता कुनै कार्य होइन, बानी हो।",
+      "byNe": "अरिस्टोटल"
+    },
+    {
+      "id": "philosophical-008",
+      "category": "philosophical",
+      "en": "No man's knowledge here can go beyond his experience.",
+      "byEn": "John Locke",
+      "ne": "कसैको ज्ञान उसको अनुभवभन्दा अगाडि जान सक्दैन।",
+      "byNe": "जोन लक"
+    },
+    {
+      "id": "philosophical-009",
+      "category": "philosophical",
+      "en": "The mind is everything. What you think you become.",
+      "byEn": "Buddha",
+      "ne": "मन नै सबै कुरा हो। तपाईं जे सोच्नुहुन्छ, त्यही बन्नुहुन्छ।",
+      "byNe": "गौतम बुद्ध",
+      "bioId": "gautama-buddha"
+    },
+    {
+      "id": "philosophical-010",
+      "category": "philosophical",
+      "en": "He who opens a school door, closes a prison.",
+      "byEn": "Victor Hugo",
+      "ne": "जसले विद्यालयको ढोका खोल्छ, उसले जेलको ढोका बन्द गर्छ।",
+      "byNe": "भिक्टर ह्यूगो"
+    },
+    {
+      "id": "philosophical-011",
+      "category": "philosophical",
+      "en": "Life must be understood backward. But it must be lived forward.",
+      "byEn": "Søren Kierkegaard",
+      "ne": "जीवनलाई पछाडि फर्केर बुझ्नुपर्छ, तर अगाडि बढेर बाँच्नुपर्छ।",
+      "byNe": "सोरेन कियर्केगार्ड"
+    },
+    {
+      "id": "philosophical-012",
+      "category": "philosophical",
+      "en": "Freedom is secured not by the fulfilling of men's desires, but by the removal of desire.",
+      "byEn": "Epictetus",
+      "ne": "स्वतन्त्रता इच्छाहरू पूरा गरेर होइन, इच्छाहरू हटाएर प्राप्त हुन्छ।",
+      "byNe": "एपिक्टेटस"
+    },
+    {
+      "id": "philosophical-013",
+      "category": "philosophical",
+      "en": "It is not what happens to you, but how you react to it that matters.",
+      "byEn": "Epictetus",
+      "ne": "तपाईंलाई के हुन्छ भन्ने होइन, तपाईं त्यसमा कसरी प्रतिक्रिया दिनुहुन्छ भन्ने महत्त्वपूर्ण हुन्छ।",
+      "byNe": "एपिक्टेटस"
+    },
+    {
+      "id": "philosophical-014",
+      "category": "philosophical",
+      "en": "The only thing I know is that I know nothing.",
+      "byEn": "Socrates",
+      "ne": "मलाई थाहा भएको एकमात्र कुरा भनेको म केही पनि जान्दिन भन्ने हो।",
+      "byNe": "सुकरात",
+      "bioId": "socrates"
+    },
+    {
+      "id": "philosophical-015",
+      "category": "philosophical",
+      "en": "Time is a created thing. To say 'I don't have time' is to say 'I don't want to.'",
+      "byEn": "Lao Tzu",
+      "ne": "समय बनाइएको कुरा हो। 'मसँग समय छैन' भन्नु भनेको 'म गर्न चाहन्न' भन्नु हो।",
+      "byNe": "लाओ त्सु"
+    },
+    {
+      "id": "philosophical-016",
+      "category": "philosophical",
+      "en": "Knowing yourself is the beginning of all wisdom.",
+      "byEn": "Aristotle",
+      "ne": "आफूलाई चिन्नु सबै ज्ञानको सुरुवात हो।",
+      "byNe": "अरिस्टोटल"
+    },
+    {
+      "id": "philosophical-017",
+      "category": "philosophical",
+      "en": "To live is to suffer, to survive is to find some meaning in the suffering.",
+      "byEn": "Friedrich Nietzsche",
+      "ne": "बाँच्नु भनेको दुःख भोग्नु हो, र त्यसमा अर्थ खोज्नु नै जीवन हो।",
+      "byNe": "फ्रेडरिक नित्से"
+    },
+    {
+      "id": "philosophical-018",
+      "category": "philosophical",
+      "en": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+      "byEn": "Marcus Aurelius",
+      "ne": "तपाईंको मनमाथि तपाईंको नियन्त्रण हुन्छ—बाहिरी घटनामाथि होइन। यसलाई बुझ्नुभयो भने तपाईं बल पाउनुहुन्छ।",
+      "byNe": "मार्कस ऑरेलियस"
+    },
+    {
+      "id": "philosophical-019",
+      "category": "philosophical",
+      "en": "The journey of a thousand miles begins with one step.",
+      "byEn": "Lao Tzu",
+      "ne": "हजार माइलको यात्रा एक कदमबाट सुरु हुन्छ।",
+      "byNe": "लाओ त्सु"
+    },
+    {
+      "id": "philosophical-020",
+      "category": "philosophical",
+      "en": "No man ever steps in the same river twice.",
+      "byEn": "Heraclitus",
+      "ne": "कुनै मानिस एउटै नदीमा दुई पटक पाइला टेक्दैन।",
+      "byNe": "हेराक्लाइटस"
+    },
+    {
+      "id": "historical-001",
+      "category": "historical",
+      "en": "Janani Janmabhumishcha Swargadapi Gariyasi",
+      "byEn": "Valmiki (Used by Gorkha Kingdom)",
+      "ne": "जननी जन्मभूमिश्च स्वर्गादपि गरीयसी",
+      "byNe": "वाल्मीकि (गोर्खा राज्य द्वारा प्रयोग गरिएको)"
+    },
+    {
+      "id": "historical-002",
+      "category": "historical",
+      "en": "Ayo Gorkhali!",
+      "byEn": "Gorkha Soldiers",
+      "ne": "आयो गोर्खाली!",
+      "byNe": "गोर्खा सैनिकहरू"
+    },
+    {
+      "id": "historical-003",
+      "category": "historical",
+      "en": "Nepal is a yam between two boulders.",
+      "byEn": "Prithvi Narayan Shah",
+      "ne": "नेपाल दुई ढुङ्गा बीचको तरुल हो।",
+      "byNe": "पृथ्वीनारायण शाह",
+      "bioId": "prithvi-narayan-shah"
+    },
+    {
+      "id": "historical-004",
+      "category": "historical",
+      "en": "Divide and rule.",
+      "byEn": "British Colonial Policy",
+      "ne": "फुटाउ र शासन गर।",
+      "byNe": "ब्रिटिश उपनिवेश नीति"
+    },
+    {
+      "id": "historical-005",
+      "category": "historical",
+      "en": "I came, I saw, I conquered.",
+      "byEn": "Julius Caesar",
+      "ne": "म आएँ, मैले देखें, मैले जितें।",
+      "byNe": "जुलियस सिजर"
+    },
+    {
+      "id": "historical-006",
+      "category": "historical",
+      "en": "Give me blood, and I will give you freedom!",
+      "byEn": "Subhas Chandra Bose",
+      "ne": "मलाई रगत देऊ, म तिमीलाई स्वतन्त्रता दिन्छु!",
+      "byNe": "सुभाषचन्द्र बोस"
+    },
+    {
+      "id": "historical-007",
+      "category": "historical",
+      "en": "Freedom is my birthright, and I shall have it!",
+      "byEn": "Bal Gangadhar Tilak",
+      "ne": "स्वतन्त्रता मेरो जन्मसिद्ध अधिकार हो, र म यसलाई प्राप्त गर्नेछु!",
+      "byNe": "बाल गंगाधर तिलक"
+    },
+    {
+      "id": "historical-008",
+      "category": "historical",
+      "en": "The die is cast.",
+      "byEn": "Julius Caesar",
+      "ne": "पासा फ्यालिसकिएको छ।",
+      "byNe": "जुलियस सिजर"
+    },
+    {
+      "id": "historical-009",
+      "category": "historical",
+      "en": "War is the continuation of politics by other means.",
+      "byEn": "Carl von Clausewitz",
+      "ne": "युद्ध राजनीति जारी राख्ने अर्को माध्यम हो।",
+      "byNe": "कार्ल भोन क्लाउजविट्ज"
+    },
+    {
+      "id": "historical-010",
+      "category": "historical",
+      "en": "To be prepared for war is one of the most effective means of preserving peace.",
+      "byEn": "George Washington",
+      "ne": "युद्धका लागि तयार हुनु शान्ति कायम राख्ने प्रभावकारी उपाय हो।",
+      "byNe": "जर्ज वासिङ्टन"
+    },
+    {
+      "id": "historical-011",
+      "category": "historical",
+      "en": "Those who cannot remember the past are condemned to repeat it.",
+      "byEn": "George Santayana",
+      "ne": "जसले इतिहास सम्झँदैनन्, उनीहरू यसलाई दोहोर्याउन बाध्य हुन्छन्।",
+      "byNe": "जर्ज सान्तायाना"
+    },
+    {
+      "id": "historical-012",
+      "category": "historical",
+      "en": "History is written by the victors.",
+      "byEn": "Winston Churchill",
+      "ne": "इतिहास विजेताहरूले लेख्छन्।",
+      "byNe": "विन्स्टन चर्चिल"
+    },
+    {
+      "id": "historical-013",
+      "category": "historical",
+      "en": "In war, there are no unwounded soldiers.",
+      "byEn": "José Narosky",
+      "ne": "युद्धमा कुनै पनि सैनिक पूर्ण रूपमा अघातित हुँदैन।",
+      "byNe": "जोसे नारोस्की"
+    },
+    {
+      "id": "historical-014",
+      "category": "historical",
+      "en": "Bravery is not the absence of fear, but the triumph over it.",
+      "byEn": "Nelson Mandela",
+      "ne": "साहस भनेको डरको अभाव होइन, त्यसलाई जित्नु हो।",
+      "byNe": "नेल्सन मन्डेला",
+      "bioId": "nelson-mandela"
+    },
+    {
+      "id": "historical-015",
+      "category": "historical",
+      "en": "Let us learn from history, not live in it.",
+      "byEn": "Unknown",
+      "ne": "इतिहासबाट सिकौँ, त्यसमै बाँच्छौँ होइन।",
+      "byNe": "अज्ञात"
+    },
+    {
+      "id": "historical-016",
+      "category": "historical",
+      "en": "The harder the conflict, the greater the triumph.",
+      "byEn": "George Washington",
+      "ne": "जति कठिन संघर्ष हुन्छ, त्यति ठूलो विजय हुन्छ।",
+      "byNe": "जर्ज वासिङ्टन"
+    },
+    {
+      "id": "historical-017",
+      "category": "historical",
+      "en": "Unity is strength.",
+      "byEn": "John Dickinson",
+      "ne": "एकता नै शक्ति हो।",
+      "byNe": "जोन डिकिन्सन"
+    },
+    {
+      "id": "historical-018",
+      "category": "historical",
+      "en": "Courage is resistance to fear, mastery of fear—not absence of fear.",
+      "byEn": "Mark Twain",
+      "ne": "साहस भनेको डर नभएको होइन, डरमाथि नियन्त्रण गर्नु हो।",
+      "byNe": "मार्क ट्वेन"
+    },
+    {
+      "id": "historical-019",
+      "category": "historical",
+      "en": "Swaraj is my birthright and I shall have it.",
+      "byEn": "Bal Gangadhar Tilak",
+      "ne": "स्वराज मेरो जन्मसिद्ध अधिकार हो र म यसलाई प्राप्त गर्नेछु।",
+      "byNe": "बाल गंगाधर तिलक"
+    },
+    {
+      "id": "historical-020",
+      "category": "historical",
+      "en": "Jaya Nepal",
+      "byEn": "National Democratic Slogan",
+      "ne": "जय नेपाल",
+      "byNe": "राष्ट्रिय लोकतान्त्रिक नारा"
+    },
+    {
+      "id": "literature-001",
+      "category": "literature",
+      "en": "Manis Thulo Dil le Hunchha, Jaat le Hudaina.",
+      "byEn": "Laxmi Prasad Devkota",
+      "ne": "मानिस ठूलो दिलले हुन्छ, जातले हुँदैन।",
+      "byNe": "लक्ष्मीप्रसाद देवकोटा",
+      "bioId": "laxmi-prasad-devkota"
+    },
+    {
+      "id": "literature-002",
+      "category": "literature",
+      "en": "To be, or not to be, that is the question.",
+      "byEn": "William Shakespeare",
+      "ne": "हुनु वा नहुनु, त्यो नै प्रश्न हो।",
+      "byNe": "विलियम शेक्सपियर",
+      "bioId": "william-shakespeare"
+    },
+    {
+      "id": "literature-003",
+      "category": "literature",
+      "en": "Where the mind is without fear and the head is held high.",
+      "byEn": "Rabindranath Tagore",
+      "ne": "जहाँ मन डरविहीन हुन्छ र टाउको उच्च राखिन्छ।",
+      "byNe": "रविन्द्रनाथ टैगोर",
+      "bioId": "rabindranath-tagore"
+    },
+    {
+      "id": "literature-004",
+      "category": "literature",
+      "en": "The pen is mightier than the sword.",
+      "byEn": "Edward Bulwer-Lytton",
+      "ne": "कलम तरवारभन्दा शक्तिशाली हुन्छ।",
+      "byNe": "एडवर्ड बुल्वर-लिटन"
+    },
+    {
+      "id": "literature-005",
+      "category": "literature",
+      "en": "All the world’s a stage, and all the men and women merely players.",
+      "byEn": "William Shakespeare",
+      "ne": "सारा संसार एउटा रंगमञ्च हो, र सबै मानिसहरू केवल पात्रहरू हुन्।",
+      "byNe": "विलियम शेक्सपियर",
+      "bioId": "william-shakespeare"
+    },
+    {
+      "id": "literature-006",
+      "category": "literature",
+      "en": "Not all those who wander are lost.",
+      "byEn": "J.R.R. Tolkien",
+      "ne": "सबै भौँतारिनेहरू हराएका हुँदैनन्।",
+      "byNe": "जे.आर.आर. टोल्किन"
+    },
+    {
+      "id": "literature-007",
+      "category": "literature",
+      "en": "It was the best of times, it was the worst of times.",
+      "byEn": "Charles Dickens",
+      "ne": "यो सबैभन्दा राम्रो समय थियो, यो सबैभन्दा नराम्रो समय थियो।",
+      "byNe": "चार्ल्स डिकेन्स"
+    },
+    {
+      "id": "literature-008",
+      "category": "literature",
+      "en": "Some books leave us free and some books make us free.",
+      "byEn": "Ralph Waldo Emerson",
+      "ne": "केही पुस्तकहरूले हामीलाई स्वतन्त्र छोड्छन् र केहीले हामीलाई स्वतन्त्र बनाउँछन्।",
+      "byNe": "राल्फ वाल्डो एमर्सन"
+    },
+    {
+      "id": "literature-009",
+      "category": "literature",
+      "en": "A room without books is like a body without a soul.",
+      "byEn": "Marcus Tullius Cicero",
+      "ne": "पुस्तक बिना कोठा आत्मा बिना शरीर जस्तै हुन्छ।",
+      "byNe": "मार्कस टुलियस सिसेरो"
+    },
+    {
+      "id": "literature-010",
+      "category": "literature",
+      "en": "There is no friend as loyal as a book.",
+      "byEn": "Ernest Hemingway",
+      "ne": "पुस्तकजस्तो विश्वासिलो मित्र अरू कोही हुँदैन।",
+      "byNe": "अर्नेस्ट हेमिङ्वे"
+    },
+    {
+      "id": "literature-011",
+      "category": "literature",
+      "en": "Words are, of course, the most powerful drug used by mankind.",
+      "byEn": "Rudyard Kipling",
+      "ne": "शब्दहरू मानवले प्रयोग गर्ने सबैभन्दा शक्तिशाली औषधि हुन्।",
+      "byNe": "रुडयार्ड किप्लिङ"
+    },
+    {
+      "id": "literature-012",
+      "category": "literature",
+      "en": "Poetry is when an emotion has found its thought and the thought has found words.",
+      "byEn": "Robert Frost",
+      "ne": "कविता त्यो हो जब भावनाले विचार पाउँछ र विचारले शब्द पाउँछ।",
+      "byNe": "रोबर्ट फ्रस्ट"
+    },
+    {
+      "id": "literature-013",
+      "category": "literature",
+      "en": "If you don’t like to read, you haven’t found the right book.",
+      "byEn": "J.K. Rowling",
+      "ne": "यदि तपाईंलाई पढ्न मन पर्दैन भने, तपाईंले सही पुस्तक फेला पार्नुभएको छैन।",
+      "byNe": "जे.के. रोलिङ"
+    },
+    {
+      "id": "literature-014",
+      "category": "literature",
+      "en": "The only thing that you absolutely have to know, is the location of the library.",
+      "byEn": "Albert Einstein",
+      "ne": "तपाईंले अवश्य जान्नुपर्ने कुरा भनेको पुस्तकालयको स्थान हो।",
+      "byNe": "अल्बर्ट आइन्स्टाइन",
+      "bioId": "albert-einstein"
+    },
+    {
+      "id": "literature-015",
+      "category": "literature",
+      "en": "Books are a uniquely portable magic.",
+      "byEn": "Stephen King",
+      "ne": "पुस्तकहरू एउटा अद्वितीय बोक्न मिल्ने जादू हुन्।",
+      "byNe": "स्टीफन किङ"
+    },
+    {
+      "id": "literature-016",
+      "category": "literature",
+      "en": "We lose ourselves in books, we find ourselves there too.",
+      "byEn": "Unknown",
+      "ne": "हामी पुस्तकहरूमा हराउँछौं, र त्यहीँ आफैलाई भेट्छौं।",
+      "byNe": "अज्ञात"
+    },
+    {
+      "id": "literature-017",
+      "category": "literature",
+      "en": "A word after a word after a word is power.",
+      "byEn": "Margaret Atwood",
+      "ne": "शब्दपछि शब्दपछि शब्द नै शक्ति हो।",
+      "byNe": "मार्गरेट एटवुड"
+    },
+    {
+      "id": "literature-018",
+      "category": "literature",
+      "en": "Literature is the most agreeable way of ignoring life.",
+      "byEn": "Fernando Pessoa",
+      "ne": "साहित्य जीवनलाई बेवास्ता गर्ने सबैभन्दा रमाइलो तरिका हो।",
+      "byNe": "फर्नान्डो पेसोआ"
+    },
+    {
+      "id": "literature-019",
+      "category": "literature",
+      "en": "There is no greater agony than bearing an untold story inside you.",
+      "byEn": "Maya Angelou",
+      "ne": "आफ्नो भित्र नबोलेको कथा बोकेर हिँड्नुभन्दा ठूलो पीडा अरू हुँदैन।",
+      "byNe": "माया एन्जेलो"
+    },
+    {
+      "id": "literature-020",
+      "category": "literature",
+      "en": "A classic is a book that has never finished saying what it has to say.",
+      "byEn": "Italo Calvino",
+      "ne": "क्लासिक पुस्तक त्यो हो जसले भन्नुपर्ने कुरा कहिल्यै सकाएर भन्दैन।",
+      "byNe": "इटालो काल्भिनो"
+    },
+    {
+      "id": "economics-001",
+      "category": "economics",
+      "en": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+      "byEn": "Adam Smith",
+      "ne": "हामीले बेलुकाको खाना कसाई, मदिरा व्यापारी वा रोटी बनाउनेको दयाबाट होइन, बरु उनीहरूको आफ्नै स्वार्थको भावनाबाट प्राप्त गर्छौं।",
+      "byNe": "एडम स्मिथ"
+    },
+    {
+      "id": "economics-002",
+      "category": "economics",
+      "en": "An investment in knowledge pays the best interest.",
+      "byEn": "Benjamin Franklin",
+      "ne": "ज्ञानमा गरिएको लगानीले नै सबैभन्दा राम्रो प्रतिफल दिन्छ।",
+      "byNe": "बेन्जामिन फ्र्याङ्कलिन"
+    },
+    {
+      "id": "economics-003",
+      "category": "economics",
+      "en": "Poverty is not just a lack of money; it is not having the capability to realize one's full potential.",
+      "byEn": "Amartya Sen",
+      "ne": "गरिबी भनेको पैसाको अभावमात्र होइन; यो आफ्नो पूर्ण क्षमता विकास गर्ने अवसर नहुनु पनि हो।",
+      "byNe": "अमर्त्य सेन"
+    },
+    {
+      "id": "economics-004",
+      "category": "economics",
+      "en": "The first lesson of economics is scarcity: there is never enough of anything to fully satisfy all those who want it.",
+      "byEn": "Thomas Sowell",
+      "ne": "अर्थशास्त्रको पहिलो पाठ अभाव हो: चाहने सबैलाई पूर्ण सन्तुष्ट पार्ने गरी कुनै पनि वस्तु कहिल्यै पर्याप्त हुँदैन।",
+      "byNe": "थोमस सोवेल"
+    },
+    {
+      "id": "economics-005",
+      "category": "economics",
+      "en": "In the long run we are all dead.",
+      "byEn": "John Maynard Keynes",
+      "ne": "दीर्घकालमा त हामी सबै मरिसकेका हुन्छौं।",
+      "byNe": "जोन मेनार्ड केन्स"
+    },
+    {
+      "id": "economics-006",
+      "category": "economics",
+      "en": "Do not save what is left after spending, but spend what is left after saving.",
+      "byEn": "Warren Buffett",
+      "ne": "खर्च गरेर बचेको पैसा होइन, बचत गरेर बचेको पैसा मात्र खर्च गर।",
+      "byNe": "वारेन बफेट"
+    },
+    {
+      "id": "economics-007",
+      "category": "economics",
+      "en": "The curious task of economics is to demonstrate to men how little they really know about what they imagine they can design.",
+      "byEn": "Friedrich Hayek",
+      "ne": "मानिसले योजना बनाउन सक्छु भन्ने ठानेका विषयमा वास्तवमा उसलाई कति थोरै थाहा छ भनी देखाउनु नै अर्थशास्त्रको कार्य हो।",
+      "byNe": "फ्रेडरिक हायेक"
+    },
+    {
+      "id": "economics-008",
+      "category": "economics",
+      "en": "Inflation is taxation without legislation.",
+      "byEn": "Milton Friedman",
+      "ne": "मुद्रास्फीति भनेको कानूनबिना लगाइने कर हो।",
+      "byNe": "मिल्टन फ्राइडम्यान"
+    },
+    {
+      "id": "economics-009",
+      "category": "economics",
+      "en": "Price is what you pay. Value is what you get.",
+      "byEn": "Warren Buffett",
+      "ne": "मूल्य त्यो हो जो तिमी तिर्छौ; महत्व त्यो हो जो तिमी पाउँछौ।",
+      "byNe": "वारेन बफेट"
+    },
+    {
+      "id": "economics-010",
+      "category": "economics",
+      "en": "A nation's economy is built by the dignity and productivity of its working citizens.",
+      "byEn": "Muhammad Yunus",
+      "ne": "कुनै पनि राष्ट्रको अर्थतन्त्र त्यहाँका श्रमशील नागरिकको सम्मान र उत्पादकत्वबाट निर्माण हुन्छ।",
+      "byNe": "मुहम्मद युनुस"
+    },
+    {
+      "id": "economics-011",
+      "category": "economics",
+      "en": "The best way to predict the future is to create it.",
+      "byEn": "Peter Drucker",
+      "ne": "भविष्यको भविष्यवाणी गर्ने सबैभन्दा राम्रो तरिका त्यसलाई आफैं निर्माण गर्नु हो।",
+      "byNe": "पिटर ड्रकर"
+    },
+    {
+      "id": "economics-012",
+      "category": "economics",
+      "en": "When we plan Nepal's development, keep the face of the poorest farmer in mind.",
+      "byEn": "Bishweshwar Prasad Koirala",
+      "ne": "नेपालको विकासको योजना बनाउँदा सधैं एउटा गरिब किसानको मुहारलाई अगाडि राखेर सोच्नुपर्छ।",
+      "byNe": "विश्वेश्वरप्रसाद कोइराला",
+      "bioId": "bp-koirala"
+    },
+    {
+      "id": "education-001",
+      "category": "education",
+      "en": "One child, one teacher, one book, one pen can change the world.",
+      "byEn": "Malala Yousafzai",
+      "ne": "एउटा बच्चा, एउटा शिक्षक, एउटा किताब र एउटा कलमले संसार बदल्न सक्छ।",
+      "byNe": "मलाला युसुफजाई"
+    },
+    {
+      "id": "education-002",
+      "category": "education",
+      "en": "Education is the manifestation of the perfection already in man.",
+      "byEn": "Swami Vivekananda",
+      "ne": "शिक्षा भनेको मानिसभित्र पहिले नै रहेको पूर्णताको अभिव्यक्ति हो।",
+      "byNe": "स्वामी विवेकानन्द"
+    },
+    {
+      "id": "education-003",
+      "category": "education",
+      "en": "Education is not preparation for life; education is life itself.",
+      "byEn": "John Dewey",
+      "ne": "शिक्षा जीवनको तयारीमात्र होइन; शिक्षा स्वयं जीवन हो।",
+      "byNe": "जोन ड्युइ"
+    },
+    {
+      "id": "education-004",
+      "category": "education",
+      "en": "The roots of education are bitter, but the fruit is sweet.",
+      "byEn": "Aristotle",
+      "ne": "शिक्षाको जरा तितो हुन्छ, तर यसको फल अत्यन्त मीठो हुन्छ।",
+      "byNe": "अरस्तु"
+    },
+    {
+      "id": "education-005",
+      "category": "education",
+      "en": "Tell me and I forget, teach me and I may remember, involve me and I learn.",
+      "byEn": "Benjamin Franklin",
+      "ne": "मलाई भन र म बिर्सनेछु; मलाई सिकाऊ र म सम्झनेछु; मलाई सहभागी गराऊ र म सिक्नेछु।",
+      "byNe": "बेन्जामिन फ्र्याङ्कलिन"
+    },
+    {
+      "id": "education-006",
+      "category": "education",
+      "en": "Learning never exhausts the mind.",
+      "byEn": "Leonardo da Vinci",
+      "ne": "सिकाइले मनलाई कहिल्यै थकाउँदैन।",
+      "byNe": "लियोनार्दो दा भिन्ची",
+      "bioId": "leonardo-da-vinci"
+    },
+    {
+      "id": "education-007",
+      "category": "education",
+      "en": "The function of education is to teach one to think intensively and to think critically.",
+      "byEn": "Martin Luther King Jr.",
+      "ne": "शिक्षाको उद्देश्य मानिसलाई गहन र समालोचनात्मक रूपमा सोच्न सिकाउनु हो।",
+      "byNe": "मार्टिन लुथर किङ जुनियर",
+      "bioId": "martin-luther-king-jr"
+    },
+    {
+      "id": "education-008",
+      "category": "education",
+      "en": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "भोलि नै मर्नेझैँ बाँच; सधैं बाँचिरहनेझैँ सिक।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "education-009",
+      "category": "education",
+      "en": "A teacher affects eternity; he can never tell where his influence stops.",
+      "byEn": "Henry Adams",
+      "ne": "शिक्षकले अनन्तकालसम्म प्रभाव पार्दछन्; उनको प्रभाव कहाँ गएर रोकिन्छ भन्न सकिँदैन।",
+      "byNe": "हेनरी एडम्स"
+    },
+    {
+      "id": "education-010",
+      "category": "education",
+      "en": "Educate your daughters equally, avoid intoxication, and live in truth and nonviolence.",
+      "byEn": "Mahaguru Falgunanda",
+      "ne": "छोरालाई झैँ छोरीलाई पनि समान शिक्षा देऊ; सत्य र अहिंसाको बाटो हिँड।",
+      "byNe": "महागुरु फाल्गुनन्द",
+      "bioId": "falgunanda"
+    },
+    {
+      "id": "governance_law-001",
+      "category": "governance_law",
+      "en": "The law is reason, free from passion.",
+      "byEn": "Aristotle",
+      "ne": "कानून भनेको भावनाबाट मुक्त शुद्ध विवेक हो।",
+      "byNe": "अरस्तु"
+    },
+    {
+      "id": "governance_law-002",
+      "category": "governance_law",
+      "en": "Good people do not need laws to tell them to act responsibly, while bad people will find a way around the laws.",
+      "byEn": "Plato",
+      "ne": "असल मानिसलाई जिम्मेवार बन्न कानून चाहिँदैन, जबकि खराब मानिसले कानूनबाट उम्कने बाटो खोजिहाल्छन्।",
+      "byNe": "प्लेटो"
+    },
+    {
+      "id": "governance_law-003",
+      "category": "governance_law",
+      "en": "There is no crueler tyranny than that which is perpetuated under the shield of law and in the name of justice.",
+      "byEn": "Montesquieu",
+      "ne": "कानूनको आडमा र न्यायको नाममा गरिने अत्याचारभन्दा क्रूर अरू कुनै अत्याचार हुँदैन।",
+      "byNe": "मोन्टेस्क्यु"
+    },
+    {
+      "id": "governance_law-004",
+      "category": "governance_law",
+      "en": "Both the giver and taker of bribes are great enemies of the king.",
+      "byEn": "King Prithvi Narayan Shah",
+      "ne": "घूस लिन्या र दिन्या दुवै देशका महाशत्रु हुन्।",
+      "byNe": "पृथ्वीनारायण शाह",
+      "bioId": "prithvi-narayan-shah"
+    },
+    {
+      "id": "governance_law-005",
+      "category": "governance_law",
+      "en": "Where law ends, tyranny begins.",
+      "byEn": "John Locke",
+      "ne": "जहाँ कानूनको शासन समाप्त हुन्छ, त्यहाँबाट अत्याचार सुरु हुन्छ।",
+      "byNe": "जोन लक"
+    },
+    {
+      "id": "governance_law-006",
+      "category": "governance_law",
+      "en": "The safety of the people shall be the highest law.",
+      "byEn": "Cicero",
+      "ne": "जनताको सुरक्षा नै सर्वोच्च कानून हुनुपर्छ।",
+      "byNe": "सिसरो"
+    },
+    {
+      "id": "governance_law-007",
+      "category": "governance_law",
+      "en": "Democracy is government of the people, by the people, for the people.",
+      "byEn": "Abraham Lincoln",
+      "ne": "लोकतन्त्र जनताको, जनताद्वारा र जनताका लागि शासन हो।",
+      "byNe": "अब्राहम लिङ्कन",
+      "bioId": "abraham-lincoln"
+    },
+    {
+      "id": "governance_law-008",
+      "category": "governance_law",
+      "en": "Good governance requires accountability, transparency, and respect for the rule of law.",
+      "byEn": "Kofi Annan",
+      "ne": "सुशासनका लागि जवाफदेहिता, पारदर्शिता र विधिको शासनप्रतिको सम्मान आवश्यक हुन्छ।",
+      "byNe": "कोफी अन्नान"
+    },
+    {
+      "id": "governance_law-009",
+      "category": "governance_law",
+      "en": "Public office is a public trust.",
+      "byEn": "Thomas Jefferson",
+      "ne": "सार्वजनिक पद जनताको भरोसा र विश्वासको धरोहर हो।",
+      "byNe": "थोमस जेफरसन"
+    },
+    {
+      "id": "diplomacy_peace-001",
+      "category": "diplomacy_peace",
+      "en": "Peace cannot be kept by force; it can only be achieved by understanding.",
+      "byEn": "Albert Einstein",
+      "ne": "शान्ति बलद्वारा होइन, केवल समझदारीद्वारा कायम गर्न सकिन्छ।",
+      "byNe": "अल्बर्ट आइन्स्टाइन",
+      "bioId": "albert-einstein"
+    },
+    {
+      "id": "diplomacy_peace-002",
+      "category": "diplomacy_peace",
+      "en": "Hatred does not cease by hatred, but only by love; this is the eternal rule.",
+      "byEn": "Gautama Buddha",
+      "ne": "वैरभाव वैरभावले होइन, केवल प्रेम र करुणाले शान्त हुन्छ; यही शाश्वत नियम हो।",
+      "byNe": "गौतम बुद्ध",
+      "bioId": "gautama-buddha"
+    },
+    {
+      "id": "diplomacy_peace-003",
+      "category": "diplomacy_peace",
+      "en": "Diplomacy is the art of telling people to go away in such a way that they look forward to the trip.",
+      "byEn": "Winston Churchill",
+      "ne": "कूटनीति भनेको कठिन सत्यलाई पनि शिष्ट र सन्तुलित ढंगले प्रस्तुत गर्ने कला हो।",
+      "byNe": "विन्स्टन चर्चिल"
+    },
+    {
+      "id": "diplomacy_peace-004",
+      "category": "diplomacy_peace",
+      "en": "This kingdom is a yam between two boulders.",
+      "byEn": "King Prithvi Narayan Shah",
+      "ne": "यो राज्य दुई ढुंगाबीचको तरुलजस्तो रहेछ।",
+      "byNe": "पृथ्वीनारायण शाह",
+      "bioId": "prithvi-narayan-shah"
+    },
+    {
+      "id": "diplomacy_peace-005",
+      "category": "diplomacy_peace",
+      "en": "To jaw-jaw is always better than to war-war.",
+      "byEn": "Winston Churchill",
+      "ne": "युद्ध गर्नुभन्दा सधैं संवाद गर्नु उत्तम हुन्छ।",
+      "byNe": "विन्स्टन चर्चिल"
+    },
+    {
+      "id": "diplomacy_peace-006",
+      "category": "diplomacy_peace",
+      "en": "The supreme art of war is to subdue the enemy without fighting.",
+      "byEn": "Sun Tzu",
+      "ne": "युद्धको सर्वोत्तम कला बिना लडाइँ नै विजय प्राप्त गर्नु हो।",
+      "byNe": "सन जु"
+    },
+    {
+      "id": "diplomacy_peace-007",
+      "category": "diplomacy_peace",
+      "en": "Darkness cannot drive out darkness; only light can do that.",
+      "byEn": "Martin Luther King Jr.",
+      "ne": "अन्धकारलाई अन्धकारले हटाउन सक्दैन; केवल उज्यालोले मात्र सक्छ।",
+      "byNe": "मार्टिन लुथर किङ जुनियर",
+      "bioId": "martin-luther-king-jr"
+    },
+    {
+      "id": "diplomacy_peace-008",
+      "category": "diplomacy_peace",
+      "en": "If we want to reach real peace in this world, we should start educating children.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "संसारमा साँचो शान्ति स्थापना गर्न चाहन्छौं भने हामीले बालबालिकाको शिक्षाबाट सुरु गर्नुपर्छ।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "diplomacy_peace-009",
+      "category": "diplomacy_peace",
+      "en": "It is not enough to talk about peace. One must believe in it and work for it.",
+      "byEn": "Eleanor Roosevelt",
+      "ne": "शान्तिको कुरा गर्नुमात्र पर्याप्त हुँदैन; यसमा विश्वास गरी कार्यमा उतार्नु पर्छ।",
+      "byNe": "एलिनोर रुजवेल्ट"
+    },
+    {
+      "id": "diplomacy_peace-010",
+      "category": "diplomacy_peace",
+      "en": "Let us never negotiate out of fear. But let us never fear to negotiate.",
+      "byEn": "John F. Kennedy",
+      "ne": "डरका कारण कहिल्यै सम्झौता नगरौं, तर वार्ता गर्नबाट कहिल्यै नडराऔं।",
+      "byNe": "जोन एफ. केनेडी"
+    },
+    {
+      "id": "diplomacy_peace-011",
+      "category": "diplomacy_peace",
+      "en": "Inner peace is the foundation of world peace.",
+      "byEn": "Dalai Lama",
+      "ne": "आन्तरिक शान्ति नै विश्वशान्तिको आधार हो।",
+      "byNe": "दलाई लामा"
+    },
+    {
+      "id": "diplomacy_peace-012",
+      "category": "diplomacy_peace",
+      "en": "Peace is a daily, a weekly, a monthly process, gradually changing opinions and building trust.",
+      "byEn": "John F. Kennedy",
+      "ne": "शान्ति एक निरन्तर प्रक्रिया हो, जसले बिस्तारै सोच बदल्छ र विश्वास निर्माण गर्छ।",
+      "byNe": "जोन एफ. केनेडी"
+    },
+    {
+      "id": "literature-021",
+      "category": "literature",
+      "en": "A person is great by the heart, not by caste.",
+      "byEn": "Laxmi Prasad Devkota",
+      "ne": "मानिस ठूलो दिलले हुन्छ, जातले हुँदैन।",
+      "byNe": "लक्ष्मीप्रसाद देवकोटा",
+      "bioId": "laxmi-prasad-devkota"
+    },
+    {
+      "id": "literature-022",
+      "category": "literature",
+      "en": "What is the aim of life? To soar and touch the moon!",
+      "byEn": "Laxmi Prasad Devkota",
+      "ne": "उद्देश्य के लिनु? उडी छुनु चन्द्र एक!",
+      "byNe": "लक्ष्मीप्रसाद देवकोटा",
+      "bioId": "laxmi-prasad-devkota"
+    },
+    {
+      "id": "literature-023",
+      "category": "literature",
+      "en": "Wealth of the hand is dust; what good is gold?",
+      "byEn": "Laxmi Prasad Devkota",
+      "ne": "हातको मैला सुनको थैला, के गर्नु धनले?",
+      "byNe": "लक्ष्मीप्रसाद देवकोटा",
+      "bioId": "laxmi-prasad-devkota"
+    },
+    {
+      "id": "literature-024",
+      "category": "literature",
+      "en": "Though poor in wealth, the grass-cutter had a noble mind; how foolish am I, Bhanubhakta, despite my learning and wealth.",
+      "byEn": "Bhanubhakta Acharya",
+      "ne": "भर् जन्म घाँसतिर मन दिई धन कमायो, नाम् क्यै रहोस् पछि भनेर कुवा खनायो। घाँसी दरिद्र घरको तर बुद्धि कस्तो, म भानुभक्त धनी भैकन आज यस्तो!",
+      "byNe": "भानुभक्त आचार्य",
+      "bioId": "bhanubhakta-acharya"
+    },
+    {
+      "id": "science-019",
+      "category": "science",
+      "en": "Why should poor people have to accept second-class eye care when sight is a basic human right?",
+      "byEn": "Dr. Sanduk Ruit",
+      "ne": "दृष्टि हरेक मानिसको आधारभूत अधिकार हो; गरिब भएकै कारण कसैले कमसल उपचार सहनुपर्ने बाध्यता हुनुहुँदैन।",
+      "byNe": "डा. सन्दुक रुइत",
+      "bioId": "sanduk-ruit"
+    },
+    {
+      "id": "science-020",
+      "category": "science",
+      "en": "The moment the bandage comes off and a patient smiles—that reward is greater than any trophy.",
+      "byEn": "Dr. Sanduk Ruit",
+      "ne": "पट्टी खोल्दा बिरामीको अनुहारमा आउने मुस्कान नै मेरा लागि संसारको सबैभन्दा ठूलो पुरस्कार हो।",
+      "byNe": "डा. सन्दुक रुइत",
+      "bioId": "sanduk-ruit"
+    },
+    {
+      "id": "political-021",
+      "category": "political",
+      "en": "When we think of Nepal's development, keep the face of the poorest farmer in mind.",
+      "byEn": "Bishweshwar Prasad (BP) Koirala",
+      "ne": "नेपालको विकासको योजना बनाउँदा सधैं एउटा गरिब किसानको मुहारलाई अगाडि राखेर सोच्नुपर्छ।",
+      "byNe": "विश्वेश्वरप्रसाद कोइराला (बीपी कोइराला)",
+      "bioId": "bp-koirala"
+    },
+    {
+      "id": "political-022",
+      "category": "political",
+      "en": "In politics I am a socialist; in literature I am an anarchist.",
+      "byEn": "Bishweshwar Prasad (BP) Koirala",
+      "ne": "राजनीतिमा म समाजवादी हुँ, तर साहित्यमा अराजकतावादी।",
+      "byNe": "विश्वेश्वरप्रसाद कोइराला (बीपी कोइराला)",
+      "bioId": "bp-koirala"
+    },
+    {
+      "id": "historical-021",
+      "category": "historical",
+      "en": "My small pain did not earn this kingdom; it is a garden of four varnas and thirty-six castes.",
+      "byEn": "King Prithvi Narayan Shah",
+      "ne": "मेरा साना दुःखले आर्जेको मुलुक होइन; यो चार जात छत्तीस वर्णको साझा फूलबारी हो।",
+      "byNe": "पृथ्वीनारायण शाह",
+      "bioId": "prithvi-narayan-shah"
+    },
+    {
+      "id": "inspirational-021",
+      "category": "inspirational",
+      "en": "If men can reach the summit of Everest, why can't a Nepali woman stand there too?",
+      "byEn": "Pasang Lhamu Sherpa",
+      "ne": "पुरुषले सगरमाथा चुम्न सक्छन् भने नेपाली महिलाले किन सक्दैनन्?",
+      "byNe": "पासाङ ल्हामु शेर्पा",
+      "bioId": "pasang-lhamu-sherpa"
+    },
+    {
+      "id": "historical-022",
+      "category": "historical",
+      "en": "I want every child to know that they are precious, protected, and never for sale.",
+      "byEn": "Anuradha Koirala",
+      "ne": "हरेक बालबालिका अमूल्य छन् र तिनीहरूको सुरक्षा गर्नु समाजको परम कर्तव्य हो।",
+      "byNe": "अनुराधा कोइराला",
+      "bioId": "anuradha-koirala"
+    },
+    {
+      "id": "historical-023",
+      "category": "historical",
+      "en": "Maiti means a mother's home—a place where every girl is welcomed back without shame.",
+      "byEn": "Anuradha Koirala",
+      "ne": "माइती भनेको त्यस्तो घर हो जहाँ हरेक छोरीले बिना लाज र डर सुरक्षित आश्रय पाउँछिन्।",
+      "byNe": "अनुराधा कोइराला",
+      "bioId": "anuradha-koirala"
+    },
+    {
+      "id": "science-021",
+      "category": "science",
+      "en": "Be less curious about people and more curious about ideas.",
+      "byEn": "Marie Curie",
+      "ne": "मानिसहरूप्रति कम र विचारहरूप्रति बढी जिज्ञासु बन।",
+      "byNe": "मेरी क्युरी",
+      "bioId": "marie-curie"
+    },
+    {
+      "id": "literature-025",
+      "category": "literature",
+      "en": "To thine own self be true.",
+      "byEn": "William Shakespeare",
+      "ne": "सधैं आफूप्रति इमानदार बन।",
+      "byNe": "विलियम शेक्सपियर",
+      "bioId": "william-shakespeare"
+    },
+    {
+      "id": "literature-026",
+      "category": "literature",
+      "en": "Where the mind is without fear and the head is held high, into that heaven of freedom, let my country awake.",
+      "byEn": "Rabindranath Tagore",
+      "ne": "जहाँ मन भयमुक्त हुन्छ र शिर उच्च हुन्छ, त्यस्तो स्वतन्त्रताको स्वर्गमा मेरो देश जागृत होस्।",
+      "byNe": "रवीन्द्रनाथ ठाकुर (टैगोर)",
+      "bioId": "rabindranath-tagore"
+    },
+    {
+      "id": "literature-027",
+      "category": "literature",
+      "en": "You can't cross the sea merely by standing and staring at the water.",
+      "byEn": "Rabindranath Tagore",
+      "ne": "पानीको किनारमा उभिएर हेर्दैमा समुद्र पार गर्न सकिँदैन।",
+      "byNe": "रवीन्द्रनाथ ठाकुर (टैगोर)",
+      "bioId": "rabindranath-tagore"
+    },
+    {
+      "id": "political-023",
+      "category": "political",
+      "en": "In a gentle way, you can shake the world.",
+      "byEn": "Mahatma Gandhi",
+      "ne": "नम्र तरिकाले पनि तिमीले सारा संसारलाई हल्लाउन सक्छौ।",
+      "byNe": "महात्मा गान्धी",
+      "bioId": "mahatma-gandhi"
+    },
+    {
+      "id": "political-024",
+      "category": "political",
+      "en": "Courage is not the absence of fear, but the triumph over it.",
+      "byEn": "Nelson Mandela",
+      "ne": "साहस भनेको डर नहुनु होइन, बरु डरमाथि विजय पाउनु हो।",
+      "byNe": "नेल्सन मण्डेला",
+      "bioId": "nelson-mandela"
+    },
+    {
+      "id": "science-022",
+      "category": "science",
+      "en": "Innovation does not belong only to rich countries; ordinary people can solve extraordinary problems.",
+      "byEn": "Mahabir Pun",
+      "ne": "आविष्कार धनी देशहरूको मात्र पेवा होइन; सामान्य मानिसले पनि ठूला समस्या समाधान गर्न सक्छन्।",
+      "byNe": "महावीर पुन",
+      "bioId": "mahabir-pun"
+    },
+    {
+      "id": "science-023",
+      "category": "science",
+      "en": "Keep dreaming, start small, and keep working until the mountains move.",
+      "byEn": "Mahabir Pun",
+      "ne": "सपना देख्न नछोड, सानोबाट सुरु गर र निरन्तर लागिरह।",
+      "byNe": "महावीर पुन",
+      "bioId": "mahabir-pun"
+    },
+    {
+      "id": "science-024",
+      "category": "science",
+      "en": "Every Nepali deserves world-class brain and spine care inside their own country.",
+      "byEn": "Dr. Upendra Devkota",
+      "ne": "हरेक नेपालीले आफ्नै देशभित्र विश्वस्तरीय मस्तिष्क तथा स्नायु उपचार पाउनुपर्छ।",
+      "byNe": "डा. उपेन्द्र देवकोटा",
+      "bioId": "upendra-devkota"
+    },
+    {
+      "id": "science-025",
+      "category": "science",
+      "en": "True strength of a nation lies in mastering science and building with its own hands.",
+      "byEn": "Gehendra Shamsher",
+      "ne": "कुनै पनि राष्ट्रको वास्तविक शक्ति विज्ञान र स्वदेशी उत्पादनमा निहित हुन्छ।",
+      "byNe": "गेहेन्द्र शमशेर",
+      "bioId": "gehendra-shamsher"
+    },
+    {
+      "id": "science-026",
+      "category": "science",
+      "en": "To every action there is always opposed an equal reaction.",
+      "byEn": "Sir Isaac Newton",
+      "ne": "हरेक क्रियाको बराबर तर विपरीत प्रतिक्रिया हुन्छ।",
+      "byNe": "सर आइज्याक न्युटन",
+      "bioId": "isaac-newton"
+    },
+    {
+      "id": "science-027",
+      "category": "science",
+      "en": "It is not the strongest of the species that survives, nor the most intelligent, but the one most responsive to change.",
+      "byEn": "Charles Darwin",
+      "ne": "परिवर्तनसँग अनुकूलन हुन सक्ने जीव नै दीर्घकालसम्म अस्तित्वमा रहन्छ।",
+      "byNe": "चार्ल्स डार्विन",
+      "bioId": "charles-darwin"
+    },
+    {
+      "id": "science-028",
+      "category": "science",
+      "en": "The present is theirs; the future, for which I really worked, is mine.",
+      "byEn": "Nikola Tesla",
+      "ne": "वर्तमान उनीहरूको हो; तर मैले जुन भविष्यका लागि काम गरेको हुँ, त्यो भविष्य मेरो हो।",
+      "byNe": "निकोला टेस्ला",
+      "bioId": "nikola-tesla"
+    },
+    {
+      "id": "science-029",
+      "category": "science",
+      "en": "Dream is not that which you see while sleeping; it is something that does not let you sleep.",
+      "byEn": "Dr. A. P. J. Abdul Kalam",
+      "ne": "सपना त्यो होइन जो तिमी सुतेर देख्छौ; सपना त्यो हो जसले तिमीलाई सुत्न दिँदैन।",
+      "byNe": "डा. ए.पी.जे. अब्दुल कलाम",
+      "bioId": "apj-abdul-kalam"
+    },
+    {
+      "id": "science-030",
+      "category": "science",
+      "en": "If you want to shine like a sun, first burn like a sun.",
+      "byEn": "Dr. A. P. J. Abdul Kalam",
+      "ne": "यदि सूर्यजस्तै चम्किन चाहन्छौ भने पहिले सूर्यजस्तै बल्न सिक।",
+      "byNe": "डा. ए.पी.जे. अब्दुल कलाम",
+      "bioId": "apj-abdul-kalam"
+    },
+    {
+      "id": "literature-028",
+      "category": "literature",
+      "en": "I did not eat anything, I did not drink—what did I gain in this world?",
+      "byEn": "Lekhnath Paudyal",
+      "ne": "मैले खाइनँ, मैले लााइनँ, बरु के पाएँ?",
+      "byNe": "लेखनाथ पौड्याल",
+      "bioId": "lekhnath-paudyal"
+    },
+    {
+      "id": "literature-029",
+      "category": "literature",
+      "en": "A language lives when its youth sing, print, and cherish its poets.",
+      "byEn": "Motiram Bhatta",
+      "ne": "अचेलका युवकहरूको साधनाबाटै भाषा र साहित्य अमर बन्दछन्।",
+      "byNe": "मोतीराम भट्ट",
+      "bioId": "motiram-bhatta"
+    },
+    {
+      "id": "literature-030",
+      "category": "literature",
+      "en": "Every human being stands equal in dignity and soul.",
+      "byEn": "Balkrishna Sama",
+      "ne": "ज्ञान मर्दछ हाँसेर, रोई विज्ञान मर्दछ।",
+      "byNe": "बालकृष्ण सम",
+      "bioId": "balkrishna-sama"
+    },
+    {
+      "id": "literature-031",
+      "category": "literature",
+      "en": "Even when the body is confined to a bed, thought knows no walls.",
+      "byEn": "Parijat (Bishnu Kumari Waiba)",
+      "ne": "शरीर ओछ्यानमा बाँधिए पनि विचारलाई कुनै पर्खालले थुन्न सक्दैन।",
+      "byNe": "पारिजात (विष्णुकुमारी वाइबा)",
+      "bioId": "parijat"
+    },
+    {
+      "id": "literature-032",
+      "category": "literature",
+      "en": "Everyone thinks of changing the world, but no one thinks of changing himself.",
+      "byEn": "Leo Tolstoy",
+      "ne": "सारा संसार बदल्ने कुरा सबैले सोच्छन्, तर आफूलाई बदल्ने कुरा कसैले सोच्दैन।",
+      "byNe": "लियो टोल्स्टोय",
+      "bioId": "leo-tolstoy"
+    },
+    {
+      "id": "literature-033",
+      "category": "literature",
+      "en": "Where love meets nature, poetry becomes eternal.",
+      "byEn": "Kalidasa",
+      "ne": "प्रकृति र प्रेमको संगममा कविता अमर बन्दछ।",
+      "byNe": "कालिदास",
+      "bioId": "kalidasa"
+    },
+    {
+      "id": "political-025",
+      "category": "political",
+      "en": "Let the dignity and independence of Nepal remain unbroken.",
+      "byEn": "Bhimsen Thapa",
+      "ne": "नेपालको स्वाभिमान र स्वतन्त्रता कहिल्यै झुक्न नपाओस्।",
+      "byNe": "भीमसेन थापा",
+      "bioId": "bhimsen-thapa"
+    },
+    {
+      "id": "political-026",
+      "category": "political",
+      "en": "Democracy is won by sacrifice, and protected by honesty.",
+      "byEn": "Ganesh Man Singh",
+      "ne": "प्रजातन्त्र त्यागले प्राप्त हुन्छ र इमानदारीले जोगिन्छ।",
+      "byNe": "गणेशमान सिंह",
+      "bioId": "ganesh-man-singh"
+    },
+    {
+      "id": "political-027",
+      "category": "political",
+      "en": "In politics, ideas and popular mandate matter more than weapons.",
+      "byEn": "Madan Bhandari",
+      "ne": "राजनीतिमा विचार र जनताको अभिमत नै सबैभन्दा ठूलो शक्ति हो।",
+      "byNe": "मदन भण्डारी",
+      "bioId": "madan-bhandari"
+    },
+    {
+      "id": "political-028",
+      "category": "political",
+      "en": "I walk slowly, but I never walk backward.",
+      "byEn": "Abraham Lincoln",
+      "ne": "म बिस्तारै हिँड्छु, तर कहिल्यै पछि फर्किँदिनँ।",
+      "byNe": "अब्राहम लिङ्कन",
+      "bioId": "abraham-lincoln"
+    },
+    {
+      "id": "historical-024",
+      "category": "historical",
+      "en": "Peace comes from within. Do not seek it without.",
+      "byEn": "Gautama Buddha (Siddhartha Gautama)",
+      "ne": "शान्ति आफैंभित्रबाट आउँछ; बाहिर नखोज।",
+      "byNe": "गौतम बुद्ध (सिद्धार्थ गौतम)",
+      "bioId": "gautama-buddha"
+    },
+    {
+      "id": "historical-025",
+      "category": "historical",
+      "en": "Hatred does not cease by hatred, but only by love.",
+      "byEn": "Gautama Buddha (Siddhartha Gautama)",
+      "ne": "वैरभाव वैरभावले होइन, केवल प्रेम र करुणाले शान्त हुन्छ।",
+      "byNe": "गौतम बुद्ध (सिद्धार्थ गौतम)",
+      "bioId": "gautama-buddha"
+    },
+    {
+      "id": "historical-026",
+      "category": "historical",
+      "en": "When the rulers refuse justice, truth itself cries out from the rivers.",
+      "byEn": "Yogmaya Neupane",
+      "ne": "अन्यायका विरुद्ध आवाज उठाउनु नै साँचो धर्म हो।",
+      "byNe": "योगमाया न्यौपाने",
+      "bioId": "yogmaya-neupane"
+    },
+    {
+      "id": "historical-027",
+      "category": "historical",
+      "en": "I am the son of a tiger, not a scavenger who feeds on a dead carcass.",
+      "byEn": "Bada Kaji Amar Singh Thapa",
+      "ne": "म बाघको डमरु हुँ, सिनो खाने कुकुर होइन।",
+      "byNe": "बडाकाजी अमरसिंह थापा",
+      "bioId": "amar-singh-thapa"
+    },
+    {
+      "id": "historical-028",
+      "category": "historical",
+      "en": "Not all of us can do great things. But we can do small things with great love.",
+      "byEn": "Mother Teresa",
+      "ne": "हामी सबैले ठूला काम गर्न नसकौंला, तर साना काम ठूलो प्रेमका साथ गर्न सक्छौं।",
+      "byNe": "मदर टेरेसा",
+      "bioId": "mother-teresa"
+    },
+    {
+      "id": "historical-029",
+      "category": "historical",
+      "en": "I attribute my success to this: I never gave or took any excuse.",
+      "byEn": "Florence Nightingale",
+      "ne": "मैले कहिल्यै बहाना बनाइनँ र बहाना स्वीकार पनि गरिनँ।",
+      "byNe": "फ्लोरेन्स नाइटिङ्गेल",
+      "bioId": "florence-nightingale"
+    },
+    {
+      "id": "historical-030",
+      "category": "historical",
+      "en": "True wisdom comes to each of us when we realize how little we understand.",
+      "byEn": "Socrates",
+      "ne": "साँचो ज्ञान त्यो हो जब तिमी आफूलाई कति कम थाहा छ भनी बुझ्दछौ।",
+      "byNe": "सुकरात",
+      "bioId": "socrates"
+    },
+    {
+      "id": "inspirational-022",
+      "category": "inspirational",
+      "en": "Art speaks across borders and unites civilizations for centuries.",
+      "byEn": "Araniko",
+      "ne": "कलाले सिमाना पार गर्छ र युगौंयुगसम्म सभ्यतालाई जोड्छ।",
+      "byNe": "अरनिको",
+      "bioId": "araniko"
+    },
+    {
+      "id": "inspirational-023",
+      "category": "inspirational",
+      "en": "A true song is born when melody speaks what words alone cannot.",
+      "byEn": "Narayan Gopal",
+      "ne": "शब्दले भन्न नसक्ने भाव जब स्वरमा बग्छ, तब साँचो गीत जन्मन्छ।",
+      "byNe": "नारायण गोपाल",
+      "bioId": "narayan-gopal"
+    },
+    {
+      "id": "inspirational-024",
+      "category": "inspirational",
+      "en": "It is not the mountain we conquer, but ourselves — and we did it together as a team.",
+      "byEn": "Tenzing Norgay Sherpa",
+      "ne": "हामी एक टोलीका रूपमा सँगै सगरमाथाको चुचुरोमा पुगेका हौं।",
+      "byNe": "तेन्जिङ नोर्गे शेर्पा",
+      "bioId": "tenzing-norgay"
+    },
+    {
+      "id": "inspirational-025",
+      "category": "inspirational",
+      "en": "Simplicity is the ultimate sophistication.",
+      "byEn": "Leonardo da Vinci",
+      "ne": "सरलता नै सर्वोच्च परिष्कार हो।",
+      "byNe": "लियोनार्दो दा भिन्ची",
+      "bioId": "leonardo-da-vinci"
+    },
+    {
+      "id": "inspirational-026",
+      "category": "inspirational",
+      "en": "Float like a butterfly, sting like a bee.",
+      "byEn": "Muhammad Ali",
+      "ne": "पुतलीजस्तै उड, मौरीजस्तै डस।",
+      "byNe": "मुहम्मद अली",
+      "bioId": "muhammad-ali"
+    },
+    {
+      "id": "inspirational-027",
+      "category": "inspirational",
+      "en": "Service to others is the rent you pay for your room here on earth.",
+      "byEn": "Muhammad Ali",
+      "ne": "अरूको सेवा गर्नु नै यस धर्तीमा बाँच्नुको साँचो मूल्य हो।",
+      "byNe": "मुहम्मद अली",
+      "bioId": "muhammad-ali"
+    },
+    {
+      "id": "historical-031",
+      "category": "historical",
+      "en": "To surrender without honor is worse than dying in battle; we leave with our swords unbowed.",
+      "byEn": "Balbhadra Kunwar",
+      "ne": "स्वाभिमानबिनाको आत्मसमर्पणभन्दा वीरगति श्रेष्ठ हुन्छ।",
+      "byNe": "बलभद्र कुँवर",
+      "bioId": "balbhadra-kunwar"
+    },
+    {
+      "id": "historical-032",
+      "category": "historical",
+      "en": "Age is no barrier when the motherland calls for courage.",
+      "byEn": "Bhakti Thapa",
+      "ne": "मातृभूमिको रक्षाका लागि उमेर कहिल्यै बाधक हुँदैन।",
+      "byNe": "भक्ति थापा",
+      "bioId": "bhakti-thapa"
+    },
+    {
+      "id": "historical-033",
+      "category": "historical",
+      "en": "True wealth shines brightest when it lifts the burden of an entire community.",
+      "byEn": "Sankhadhar Sakhwa",
+      "ne": "साँचो सम्पत्ति त्यो हो जसले सम्पूर्ण समाजको दुःख र ऋण हटाउन मद्दत गर्छ।",
+      "byNe": "शंखधर साख्वाः",
+      "bioId": "sankhadhar-sakhwa"
+    },
+    {
+      "id": "historical-034",
+      "category": "historical",
+      "en": "Prosperity endures where wisdom, fair law, and harmony guide the throne.",
+      "byEn": "King Amshuvarma",
+      "ne": "ज्ञान, न्याय र धार्मिक सद्भाव नै समृद्ध राज्यका आधार हुन्।",
+      "byNe": "अंशुवर्मा",
+      "bioId": "amshuvarma"
+    },
+    {
+      "id": "historical-035",
+      "category": "historical",
+      "en": "Every human being belongs to one single family—humanity itself.",
+      "byEn": "Jay Prithvi Bahadur Singh",
+      "ne": "सारा मानव जाति एउटै परिवार हो—मानवता नै सबैभन्दा ठूलो धर्म हो।",
+      "byNe": "जयपृथ्वीबहादुर सिंह",
+      "bioId": "jay-prithvi-bahadur-singh"
+    },
+    {
+      "id": "literature-034",
+      "category": "literature",
+      "en": "Where will we Nepalis remain if Nepal itself does not exist?",
+      "byEn": "Madhav Prasad Ghimire",
+      "ne": "नेपाली हामी रहौंला कहाँ नेपालै नरहे!",
+      "byNe": "माधवप्रसाद घिमिरे",
+      "bioId": "madhav-prasad-ghimire"
+    },
+    {
+      "id": "literature-035",
+      "category": "literature",
+      "en": "We live in a land of endless rumors—yet still we rise and dream of dawn.",
+      "byEn": "Bhupi Sherchan",
+      "ne": "यो हल्लैहल्लाको देश हो।",
+      "byNe": "भूपी शेरचन",
+      "bioId": "bhupi-sherchan"
+    },
+    {
+      "id": "literature-036",
+      "category": "literature",
+      "en": "Life has both thorns and flowers; it is our courage that makes it bloom.",
+      "byEn": "Jhamak Ghimire",
+      "ne": "जीवन काँडामात्र होइन, साहस भए फूल बनेर फुल्छ।",
+      "byNe": "झमक घिमिरे",
+      "bioId": "jhamak-ghimire"
+    },
+    {
+      "id": "inspirational-028",
+      "category": "inspirational",
+      "en": "A nation remembers its soul through the songs that unite its people.",
+      "byEn": "Ambar Gurung",
+      "ne": "संगीतले नै राष्ट्रको आत्मा र एकतालाई जीवित राख्दछ।",
+      "byNe": "अम्बर गुरुङ",
+      "bioId": "ambar-gurung"
+    },
+    {
+      "id": "inspirational-029",
+      "category": "inspirational",
+      "en": "When a song comes from the heart, it never grows old.",
+      "byEn": "Tara Devi",
+      "ne": "हृदयबाट निस्किएको गीत कहिल्यै पुरानो हुँदैन।",
+      "byNe": "तारा देवी",
+      "bioId": "tara-devi"
+    },
+    {
+      "id": "inspirational-030",
+      "category": "inspirational",
+      "en": "Every step on Everest teaches humility; the mountain always decides.",
+      "byEn": "Kami Rita Sherpa",
+      "ne": "सगरमाथाको हरेक पाइलाले हामीलाई विनम्रता सिकाउँछ।",
+      "byNe": "कामी रिता शेर्पा",
+      "bioId": "kami-rita-sherpa"
+    },
+    {
+      "id": "inspirational-031",
+      "category": "inspirational",
+      "en": "Dream big—even on the steepest mountain trails, girls can fly.",
+      "byEn": "Mira Rai",
+      "ne": "कठिन पहाडी बाटोमा पनि ठूला सपना देख्यौं भने सफलता टाढा हुँदैन।",
+      "byNe": "मीरा राई",
+      "bioId": "mira-rai"
+    },
+    {
+      "id": "science-031",
+      "category": "science",
+      "en": "You cannot teach a man anything; you can only help him find it within himself.",
+      "byEn": "Galileo Galilei",
+      "ne": "अनि तैपनि पृथ्वी घुमिरहेकै छ।",
+      "byNe": "ग्यालिलियो ग्यालिली",
+      "bioId": "galileo-galilei"
+    },
+    {
+      "id": "science-032",
+      "category": "science",
+      "en": "Intelligence is the ability to adapt to change.",
+      "byEn": "Stephen Hawking",
+      "ne": "परिवर्तनसँग अनुकूलन हुन सक्ने क्षमता नै बुद्धिमत्ता हो।",
+      "byNe": "स्टिफन हकिङ",
+      "bioId": "stephen-hawking"
+    },
+    {
+      "id": "science-033",
+      "category": "science",
+      "en": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+      "byEn": "Thomas Alva Edison",
+      "ne": "प्रतिभा भनेको १ प्रतिशत प्रेरणा र ९९ प्रतिशत परिश्रम हो।",
+      "byNe": "थोमस अल्भा एडिसन",
+      "bioId": "thomas-edison"
+    },
+    {
+      "id": "science-034",
+      "category": "science",
+      "en": "I have not failed. I've just found 10,000 ways that won't work.",
+      "byEn": "Thomas Alva Edison",
+      "ne": "म असफल भएको होइन; मैले काम नगर्ने १०,००० तरिकाहरू पत्ता लगाएको हुँ।",
+      "byNe": "थोमस अल्भा एडिसन",
+      "bioId": "thomas-edison"
+    },
+    {
+      "id": "science-035",
+      "category": "science",
+      "en": "That brain of mine is something more than merely mortal; as time will show.",
+      "byEn": "Ada Lovelace",
+      "ne": "कम्प्युटरले संख्यामात्र होइन, नियमअनुसार संगीत र चित्रसमेत सिर्जना गर्न सक्नेछ।",
+      "byNe": "एडा लभलेस",
+      "bioId": "ada-lovelace"
+    },
+    {
+      "id": "science-036",
+      "category": "science",
+      "en": "Sometimes it is the people no one imagines anything of who do the things that no one can imagine.",
+      "byEn": "Alan Turing",
+      "ne": "कहिलेकाहीँ कसैले कल्पना नगरेको व्यक्तिले नै कसैले कल्पना गर्न नसक्ने काम गरेर देखाउँछ।",
+      "byNe": "एलन ट्युरिङ",
+      "bioId": "alan-turing"
+    },
+    {
+      "id": "inspirational-032",
+      "category": "inspirational",
+      "en": "It is not the mountain we conquer, but ourselves.",
+      "byEn": "Sir Edmund Hillary",
+      "ne": "हामी हिमाल होइन, आफैंलाई जित्छौं।",
+      "byNe": "सर एडमण्ड हिलारी",
+      "bioId": "edmund-hillary"
+    },
+    {
+      "id": "inspirational-033",
+      "category": "inspirational",
+      "en": "Success is no accident. It is hard work, perseverance, learning, and love of what you are doing.",
+      "byEn": "Pelé (Edson Arantes do Nascimento)",
+      "ne": "सफलता संयोग होइन; यो परिश्रम, लगन र आफ्नो कामप्रतिको प्रेमको परिणाम हो।",
+      "byNe": "पेले (एड्सन अरान्तेस डो नासिमेन्टो)",
+      "bioId": "pele"
+    }
+  ]
+}

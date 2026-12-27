@@ -32,6 +32,7 @@ jobs:
         run: |
           python3 scripts/validate.py
           python3 scripts/validate_biographies.py
+          python3 scripts/validate_quotes.py
 
   deploy:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
@@ -49,6 +50,7 @@ jobs:
           mkdir -p public/packs
           cp notices.json public/notices.json
           cp biographies.json public/biographies.json
+          cp quotes.json public/quotes.json
           if [ -d packs ]; then
             cp -r packs/. public/packs/
             find public/packs -name 'README.md' -delete
@@ -73,6 +75,7 @@ jobs:
                 <p>Public CDN manifest for official Nepal exam portals, notices, and optional study packs.</p>
                 <p><a href="./notices.json">View notices.json</a></p>
                 <p><a href="./biographies.json">View biographies.json</a></p>
+                <p><a href="./quotes.json">View quotes.json</a></p>
                 <small>Independent educational app — not affiliated with any government or exam organizer.</small>
               </div>
             </body>
