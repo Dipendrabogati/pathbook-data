@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T04:40:00Z",
+  "updatedAt": "2026-12-27T05:00:00Z",
   "categories": [
     {
       "id": "scientist",
@@ -7923,6 +7923,3129 @@
         "quotes": [
           "पुतलीजस्तै उड, मौरीजस्तै डस।",
           "अरूको सेवा गर्नु नै यस धर्तीमा बाँच्नुको साँचो मूल्य हो।"
+        ]
+      }
+    },
+    {
+      "id": "balbhadra-kunwar",
+      "category": "history_reformer",
+      "region": "nepal",
+      "born": "1789-01-30",
+      "died": "1823-03-13",
+      "lifespan": "1789 – 1823",
+      "lifespanNp": "वि.सं. १८४५ – १८७९",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "balbhadra kunwar",
+        "nalapani",
+        "khalanga fort",
+        "anglo nepalese war",
+        "national hero nepal",
+        "बलभद्र कुँवर",
+        "नालापानी",
+        "खलङ्गा",
+        "राष्ट्रिय विभूति"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Balbhadra_Kunwar"
+      ],
+      "en": {
+        "name": "Balbhadra Kunwar",
+        "tagline": "Hero of the Battle of Nalapani & National Hero of Nepal",
+        "birthPlace": "Bhanwarakot, Kavrepalanchok, Nepal",
+        "summary": "Captain Balbhadra Kunwar (1789–1823) is immortalized as a National Hero (Rashtriya Bibhuti) of Nepal for his extraordinary defense of Khalanga Fort at Nalapani during the opening battle of the Anglo-Nepalese War (1814–1816). With roughly 600 soldiers, women, and children, he held back over 3,500 heavily armed British troops equipped with artillery for more than a month.\n\nEven when the British cut off the fort's water supply, Balbhadra refused to surrender. Walking out of the ruined fort with just seventy survivors and raised swords, he won such deep admiration from his enemies that the British erected a memorial pillar inscribed to 'our gallant adversary, Bulbudder.'",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "30 January 1789 (Magh 1845 BS)"
+          },
+          {
+            "label": "Died",
+            "value": "13 March 1823 (Peshawar, age 34)"
+          },
+          {
+            "label": "Famous Battle",
+            "value": "Battle of Nalapani (Oct–Nov 1814)"
+          },
+          {
+            "label": "State Honor",
+            "value": "National Hero of Nepal"
+          },
+          {
+            "label": "Memorial",
+            "value": "British obelisk at Nalapani, Dehradun"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Early Life and Military Heritage",
+            "body": "Born into the respected Kunwar military family—grandson of Sardar Ramakrishna Kunwar, a trusted commander of King Prithvi Narayan Shah—Balbhadra absorbed discipline, strategy, and fierce loyalty to Nepal from childhood. Assigned to guard the western frontier around Dehradun, he fortified the hilltop garrison of Khalanga above Nalapani with mud and stone ramparts."
+          },
+          {
+            "heading": "The Legendary Siege of Nalapani (1814)",
+            "body": "In late October 1814, British General Rollo Gillespie marched on Nalapani expecting an easy victory. Instead, Gorkhali defenders—joined courageously by local women and children who rolled stones and repaired breaches—repulsed wave after wave of assaults. General Gillespie himself was killed leading a charge on the fort. When repeated attacks failed, British forces located and severed the fort's sole fresh water pipe."
+          },
+          {
+            "heading": "Defiant Exit and Immortal Tribute",
+            "body": "After surviving days without water and refusing British demands to capitulate, Balbhadra led his remaining seventy survivors straight out through the shattered gates on 30 November 1814, unsheathing their khukuris and walking freely toward the hills. Stunned by their courage, the British built a monument at Nalapani praising their brave opponent—making Balbhadra's name eternal in Nepali history."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1789",
+            "event": "Born in Bhanwarakot, Kavrepalanchok, Nepal."
+          },
+          {
+            "year": "1814",
+            "event": "Defended Khalanga Fort at Nalapani for over a month against vastly larger British forces."
+          },
+          {
+            "year": "1823",
+            "event": "Died fighting in the battle near Peshawar on 13 March."
+          }
+        ],
+        "notableWorks": [
+          "Heroic defense of Khalanga Fort, Nalapani (1814)",
+          "Symbol of Nepali bravery & National Hero (Rashtriya Bibhuti)"
+        ],
+        "quotes": [
+          "To surrender without honor is worse than dying in battle; we leave with our swords unbowed."
+        ]
+      },
+      "ne": {
+        "name": "बलभद्र कुँवर",
+        "tagline": "नालापानी युद्धका वीर नायक तथा नेपालका राष्ट्रिय विभूति",
+        "birthPlace": "भँवरकोट, काभ्रेपलाञ्चोक, नेपाल",
+        "summary": "कप्तान बलभद्र कुँवर (वि.सं. १८४५–१८७९) नेपाल–अंग्रेज युद्धको प्रथम ऐतिहासिक मोर्चा नालापानी (खलङ्गा) को रक्षार्थ देखाएको अद्भुत वीरताका कारण नेपालका राष्ट्रिय विभूति मानिनुहुन्छ। करिब ६०० सैनिक, महिला र बालबालिकासहित उहाँले साढे तीन हजारभन्दा बढी आधुनिक तोपधारी अंग्रेज सेनालाई एक महिनाभन्दा बढी रोक्नुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १८४५ माघ (काभ्रेपलाञ्चोक)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. १८७९ चैत (पेशावर, ३४ वर्ष)"
+          },
+          {
+            "label": "प्रसिद्ध युद्ध",
+            "value": "नालापानी युद्ध (सन् १८१४)"
+          },
+          {
+            "label": "सम्मान",
+            "value": "राष्ट्रिय विभूति"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "सैन्य परिवार र नालापानी किल्लाको तयारी",
+            "body": "पृथ्वीनारायण शाहका विश्वस्त सेनापति सरदार रामकृष्ण कुँवरका नाति बलभद्र बाल्यकालदेखि नै निडर र अनुशासित योद्धा हुनुहुन्थ्यो। पश्चिमी सिमानाको रक्षाका लागि उहाँले देहरादून नजिकको नालापानी डाँडामा खलङ्गा किल्ला सुदृढ पार्नुभएको थियो।"
+          },
+          {
+            "heading": "नालापानीको ऐतिहासिक घेराबन्दी",
+            "body": "अक्टोबर १८१४ मा ब्रिटिश सेनापति जनरल गिलेस्पीले आक्रमण गर्दा नेपाली महिला र बालबालिकासमेतले ढुंगा गुडाएर र किल्ला मर्मत गरेर वीरतापूर्वक लडे। सोही युद्धमा जनरल गिलेस्पी स्वयं मारिए। बलले जित्न नसकेपछि अंग्रेजहरूले किल्लाको खानेपानीको मुहान काटिदिए।"
+          },
+          {
+            "heading": "निडर बहिर्गमन र शत्रुको समेत सलाम",
+            "body": "पानीविना कैयौं दिन तड्पिँदा पनि आत्मसमर्पण अस्वीकार गर्दै बाँकी ७० योद्धासहित खुकुरी नचाउँदै किल्लाबाट बाहिर निस्कनुभएका बलभद्रको साहस देखेर अंग्रेजहरूले समेत 'वीर बलभद्र' को सम्मानमा स्मारक स्तम्भ खडा गरे।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १८४५ (१७८९)",
+            "event": "काभ्रेपलाञ्चोकको भँवरकोटमा जन्म।"
+          },
+          {
+            "year": "वि.सं. १८७१ (१८१४)",
+            "event": "नालापानी किल्लाको ऐतिहासिक रक्षा।"
+          },
+          {
+            "year": "वि.सं. १८७९ (१८२३)",
+            "event": "पेशावरको युद्धमा वीरगति।"
+          }
+        ],
+        "notableWorks": [
+          "नालापानी (खलङ्गा) युद्धको ऐतिहासिक नेतृत्व",
+          "अदम्य गोर्खाली वीरताको अमर पहिचान"
+        ],
+        "quotes": [
+          "स्वाभिमानबिनाको आत्मसमर्पणभन्दा वीरगति श्रेष्ठ हुन्छ।"
+        ]
+      }
+    },
+    {
+      "id": "bhakti-thapa",
+      "category": "history_reformer",
+      "region": "nepal",
+      "born": "1741-01-01",
+      "died": "1815-04-16",
+      "lifespan": "1741 – 1815",
+      "lifespanNp": "वि.सं. १७९८ – १८७२",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "bhakti thapa",
+        "deuthal",
+        "national hero nepal",
+        "anglo nepalese war",
+        "भक्ति थापा",
+        "देउथल",
+        "राष्ट्रिय विभूति"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bhakti_Thapa"
+      ],
+      "en": {
+        "name": "Bhakti Thapa",
+        "tagline": "Fearless 74-Year-Old Commander at Deuthal & National Hero of Nepal",
+        "birthPlace": "Lamjung, Nepal",
+        "summary": "Sardar Bhakti Thapa (1741–1815) is remembered as one of Nepal's most inspiring National Heroes for his astonishing charge during the Battle of Deuthal in April 1815. At the remarkable age of seventy-four, he led roughly 2,000 Gorkhali soldiers uphill directly against entrenched British cannons to save the strategic Malaun ridge—falling heroically on the battlefield and earning solemn military honors from British commander General Ochterlony.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "1741 (Lamjung, Nepal)"
+          },
+          {
+            "label": "Died",
+            "value": "16 April 1815 (Deuthal, age 74)"
+          },
+          {
+            "label": "Famous Battle",
+            "value": "Battle of Deuthal (1815)"
+          },
+          {
+            "label": "State Honor",
+            "value": "National Hero of Nepal (declared 2021)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Early Loyalty and Unification Service",
+            "body": "Originally serving the Kingdom of Lamjung, Bhakti Thapa was captured during Gorkha's unification campaign yet won such respect for his honesty and bravery that he was inducted into the Gorkhali army—eventually commanding vital western territories and rising to the rank of Sardar."
+          },
+          {
+            "heading": "The Charge at Deuthal (1815)",
+            "body": "When British forces captured the high peak of Deuthal overlooking Amar Singh Thapa's Malaun Fort in April 1815, Nepal's western front faced immediate collapse. Though seventy-four years old, Bhakti Thapa entrusted his young grandson to Amar Singh Thapa, tied on his white battle turban, and led a fearless uphill charge straight into cannon fire with a naked khukuri in hand."
+          },
+          {
+            "heading": "Martyrdom and National Hero Recognition",
+            "body": "Struck down by enemy fire on 16 April 1815, Bhakti Thapa's body was respectfully draped in a royal shawl by British General Ochterlony and returned to the Gorkhali camp with full military honors. In 2021 (2078 BS), the Government of Nepal formally declared him a National Hero (Rashtriya Bibhuti)."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1741",
+            "event": "Born in Lamjung District, western Nepal."
+          },
+          {
+            "year": "1815",
+            "event": "Led the heroic uphill charge at Deuthal at age 74; fell on 16 April."
+          },
+          {
+            "year": "2021",
+            "event": "Formally declared a National Hero (Rashtriya Bibhuti) of Nepal."
+          }
+        ],
+        "notableWorks": [
+          "Heroic leadership at the Battle of Deuthal (1815)",
+          "National Hero of Nepal"
+        ],
+        "quotes": [
+          "Age is no barrier when the motherland calls for courage."
+        ]
+      },
+      "ne": {
+        "name": "भक्ति थापा",
+        "tagline": "देउथल युद्धका ७४ वर्षीय अमर योद्धा तथा नेपालका राष्ट्रिय विभूति",
+        "birthPlace": "लमजुङ, नेपाल",
+        "summary": "सरदार भक्ति थापा (वि.सं. १७९८–१८७२) नेपाल–अंग्रेज युद्धमा ७४ वर्षको वृद्ध उमेरमा समेत हातमा तरबार र खुकुरी लिई देउथलको तोपखानमाथि धावा बोल्ने अनुपम देशभक्त र राष्ट्रिय विभूति हुनुहुन्छ। उहाँको अद्भुत बलिदानको सम्मान गर्दै ब्रिटिश सेनापति अक्टरलोनीले समेत दोसल्ला ओढाएर ससम्मान शव फिर्ता गरेका थिए।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १७९८ (लमजुङ)"
+          },
+          {
+            "label": "वीरगति",
+            "value": "वि.सं. १८७२ वैशाख ३ (देउथल, ७४ वर्ष)"
+          },
+          {
+            "label": "सम्मान",
+            "value": "राष्ट्रिय विभूति (वि.सं. २०७८)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "निष्ठावान सैन्य जीवन",
+            "body": "पहिले लमजुङ राज्यका वीर योद्धा रहेका भक्ति थापा नेपाल एकीकरणपछि गोर्खाली सेनामा समाहित भई इमानदारी र साहसका कारण सरदार पदमा पुग्नुभयो।"
+          },
+          {
+            "heading": "देउथलको ऐतिहासिक आक्रमण",
+            "body": "मलाउँ किल्लाको रक्षार्थ सन् १८१५ अप्रिल १६ मा उहाँले नातिलाई अमरसिंह थापाको जिम्मा लगाएर तोपको वर्षाबीच देउथल शिखरमाथि आक्रमण गर्नुभयो र मातृभूमिकै लागि वीरगति प्राप्त गर्नुभयो।"
+          },
+          {
+            "heading": "राष्ट्रिय विभूति सम्मान",
+            "body": "वि.सं. २०७८ सालमा नेपाल सरकारले उहाँलाई औपचारिक रूपमा राष्ट्रिय विभूति घोषणा गरी राष्ट्रको उच्च सम्मान अर्पण गर्‍यो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १७९८ (१७४१)",
+            "event": "लमजुङमा जन्म।"
+          },
+          {
+            "year": "वि.सं. १८७२ (१८१५)",
+            "event": "देउथल युद्धमा ७४ वर्षको उमेरमा वीरगति।"
+          },
+          {
+            "year": "वि.सं. २०७८ (२०२१)",
+            "event": "नेपाल सरकारद्वारा राष्ट्रिय विभूति घोषणा।"
+          }
+        ],
+        "notableWorks": [
+          "देउथल युद्धको ऐतिहासिक नेतृत्व",
+          "राष्ट्रिय विभूति सम्मान"
+        ],
+        "quotes": [
+          "मातृभूमिको रक्षाका लागि उमेर कहिल्यै बाधक हुँदैन।"
+        ]
+      }
+    },
+    {
+      "id": "sankhadhar-sakhwa",
+      "category": "history_reformer",
+      "region": "nepal",
+      "born": null,
+      "died": null,
+      "lifespan": "c. 9th Century CE",
+      "lifespanNp": "नवौं शताब्दी ई. (ने.सं. १ आरम्भ)",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "sankhadhar sakhwa",
+        "nepal sambat",
+        "national hero nepal",
+        "newar merchant",
+        "शंखधर साख्वा",
+        "नेपाल संवत्",
+        "राष्ट्रिय विभूति"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sankhadhar_Sakhwa"
+      ],
+      "en": {
+        "name": "Sankhadhar Sakhwa",
+        "tagline": "Generous Merchant Who Freed Citizens from Debt & Founded Nepal Sambat",
+        "birthPlace": "Kathmandu Valley, Nepal",
+        "summary": "Sankhadhar Sakhwa (9th century CE) was a legendary philanthropist and National Hero of Nepal who launched the indigenous lunar calendar known as Nepal Sambat on 20 October 879 CE. According to cherished historical tradition, he used his extraordinary fortune to pay off the crushing debts of every citizen in the Kathmandu Valley—ushering in a new era of freedom, dignity, and shared prosperity.",
+        "quickFacts": [
+          {
+            "label": "Era",
+            "value": "9th Century CE (879 CE)"
+          },
+          {
+            "label": "Calendar Founded",
+            "value": "Nepal Sambat (NS)"
+          },
+          {
+            "label": "State Honor",
+            "value": "National Hero of Nepal (1999)"
+          },
+          {
+            "label": "Celebration",
+            "value": "Mha Puja / Nepal Sambat New Year"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "The Legend of the Golden Sand",
+            "body": "Traditional chronicles recount that Sankhadhar Sakhwa noticed porters carrying black sand from the Vishnumati River toward Bhaktapur at an auspicious hour. Paying them to deposit the load at his house, he discovered the next morning that the sand had miraculously transformed into shimmering gold. Rather than hoard the treasure, he chose to share it with all suffering families."
+          },
+          {
+            "heading": "Erasing the Nation's Debts",
+            "body": "Seeking permission from King Raghavadeva, Sankhadhar walked through the city paying off the debts of every indebted commoner—freeing artisans, farmers, and laborers from poverty and bondage. To commemorate that historic day of liberation, a brand-new era—Nepal Sambat—began in 879 CE."
+          },
+          {
+            "heading": "National Recognition",
+            "body": "In 1999 (2056 BS), the Government of Nepal declared Sankhadhar Sakhwa a National Hero (Rashtriya Bibhuti). Today, Nepal Sambat is officially recognized as Nepal's national era and celebrated every autumn during Tihar with vibrant parades and Mha Puja."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "879 CE",
+            "event": "Cleared citizens' debts and inaugurated Nepal Sambat (20 October 879 CE)."
+          },
+          {
+            "year": "1999",
+            "event": "Declared a National Hero (Rashtriya Bibhuti) by the Government of Nepal."
+          }
+        ],
+        "notableWorks": [
+          "Inauguration of Nepal Sambat (879 CE)",
+          "Historic debt-relief philanthropy in the Kathmandu Valley"
+        ],
+        "quotes": [
+          "True wealth shines brightest when it lifts the burden of an entire community."
+        ]
+      },
+      "ne": {
+        "name": "शंखधर साख्वाः",
+        "tagline": "जनतालाई ऋणमुक्त गरी 'नेपाल संवत्' आरम्भ गर्ने महान् दाता र राष्ट्रिय विभूति",
+        "birthPlace": "काठमाडौं उपत्यका, नेपाल",
+        "summary": "शंखधर साख्वाः (नवौं शताब्दी) नेपालका महान् समाजसेवी, दाता र राष्ट्रिय विभूति हुनुहुन्छ। ऐतिहासिक परम्परा अनुसार उहाँले आफ्नो सम्पूर्ण धन खर्च गरेर काठमाडौं उपत्यकाका ऋणमा डुबेका सम्पूर्ण जनतालाई ऋणमुक्त गरी सन् ८७९ अक्टोबर २० का दिन नेपालकै मौलिक संवत् 'नेपाल संवत्' को सुरुवात गर्नुभएको थियो।",
+        "quickFacts": [
+          {
+            "label": "काल",
+            "value": "नवौं शताब्दी ई. (सन् ८७९)"
+          },
+          {
+            "label": "ऐतिहासिक देन",
+            "value": "नेपाल संवत्‌को स्थापना"
+          },
+          {
+            "label": "राष्ट्रिय सम्मान",
+            "value": "राष्ट्रिय विभूति (वि.सं. २०५६)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "सुनौलो बालुवाको ऐतिहासिक प्रसंग",
+            "body": "विष्णुमती नदीबाट भक्तपुर लगिँदै गरेको बालुवा शुभ साइतमा किनेर घरमा राख्दा भोलिपल्ट सुनमा परिणत भएको जनश्रुति छ। त्यति ठूलो सम्पत्ति निजी विलासितामा नखर्चेर उहाँले गरिब र ऋणी जनताको उद्धार गर्ने महान निर्णय गर्नुभयो।"
+          },
+          {
+            "heading": "जनताको ऋणमोचन र नेपाल संवत्‌को थालनी",
+            "body": "राजा राघवदेवको स्वीकृतिमा उपत्यकाभरका जनताको ऋण तिरेर उहाँले इतिहासकै अनुपम सामाजिक कल्याण गर्नुभयो र त्यही ऐतिहासिक दिनको सम्झनामा नेपाल संवत् सुरु गरियो।"
+          },
+          {
+            "heading": "आधुनिक नेपालमा सम्मान",
+            "body": "वि.सं. २०५६ मा नेपाल सरकारले उहाँलाई राष्ट्रिय विभूति घोषणा गर्‍यो। आज नेपाल संवत्‌लाई आधिकारिक राष्ट्रिय संवत्‌का रूपमा तिहार (म्हपूजा) मा भव्यताका साथ मनाइन्छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "सन् ८७९",
+            "event": "जनतालाई ऋणमुक्त गरी नेपाल संवत्‌को औपचारिक आरम्भ।"
+          },
+          {
+            "year": "वि.सं. २०५६ (१९९९)",
+            "event": "नेपाल सरकारद्वारा राष्ट्रिय विभूति घोषणा।"
+          }
+        ],
+        "notableWorks": [
+          "नेपाल संवत्‌को स्थापना",
+          "काठमाडौं उपत्यकाका जनताको ऋणमोचन"
+        ],
+        "quotes": [
+          "साँचो सम्पत्ति त्यो हो जसले सम्पूर्ण समाजको दुःख र ऋण हटाउन मद्दत गर्छ।"
+        ]
+      }
+    },
+    {
+      "id": "amshuvarma",
+      "category": "history_reformer",
+      "region": "nepal",
+      "born": null,
+      "died": "0621-01-01",
+      "lifespan": "c. 595 – 621 CE",
+      "lifespanNp": "सन् ५९५ – ६२१ (लिच्छवि काल)",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "amshuvarma",
+        "licchavi golden age",
+        "kailashkut bhawan",
+        "bhrikuti",
+        "national hero nepal",
+        "अंशुवर्मा",
+        "लिच्छवि काल",
+        "कैलाशकूट भवन"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amshuverma"
+      ],
+      "en": {
+        "name": "King Amshuvarma",
+        "tagline": "Visionary Licchavi Ruler of Nepal's Golden Age & Builder of Kailashkut Bhawan",
+        "birthPlace": "Kathmandu Valley, Nepal",
+        "summary": "Amshuvarma (reigned c. 605–621 CE) was a brilliant statesman, scholar, and ruler whose era marked the radiant height of Nepal's Licchavi Golden Age. Beginning as chief administrator under King Shivadeva I, he earned the sovereign title 'Maharajadhiraja,' constructed the awe-inspiring seven-story Kailashkut Palace, promoted trade, religious tolerance, and Sanskrit grammar, and strengthened diplomatic ties with both Tibet and India—honored today as a National Hero of Nepal.",
+        "quickFacts": [
+          {
+            "label": "Era",
+            "value": "c. 595 – 621 CE (Licchavi Dynasty)"
+          },
+          {
+            "label": "Palace Built",
+            "value": "Kailashkut Bhawan (7 stories)"
+          },
+          {
+            "label": "Title",
+            "value": "Maharajadhiraja / Pashupatipadānugṛhīta"
+          },
+          {
+            "label": "State Honor",
+            "value": "National Hero of Nepal"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Rise Through Merit and Golden Governance",
+            "body": "Amshuvarma rose from royal administrator to supreme ruler through remarkable wisdom and fairness. Minting coins inscribed with lions and winged horses, he regulated weights, lowered unfair taxes, irrigated fields, and patronized both Hindu temples and Buddhist monasteries equally."
+          },
+          {
+            "heading": "Kailashkut Palace and Diplomacy",
+            "body": "When the celebrated Chinese traveler Xuanzang visited the region, he marveled at accounts of Amshuvarma's towering seven-story Kailashkut Bhawan, inlaid with copper, gems, and intricate carvings. Through astute diplomacy with Tibet and northern India—traditionally linked to Princess Bhrikuti's marriage alliance—Nepal became a flourishing crossroads of trans-Himalayan trade and culture."
+          },
+          {
+            "heading": "Scholarship and Enduring Legacy",
+            "body": "Himself a learned author who composed a treatise on Sanskrit grammar (Shabdavidya), Amshuvarma proved that a nation thrives when learning, justice, art, and religious harmony flourish together. He remains honored as one of Nepal's foremost Rashtriya Bibhutis."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "c. 595 CE",
+            "event": "Emerged as key administrator and co-ruler in the Licchavi court."
+          },
+          {
+            "year": "c. 605 CE",
+            "event": "Assumed sovereign leadership and built Kailashkut Bhawan."
+          },
+          {
+            "year": "c. 621 CE",
+            "event": "End of his celebrated Golden Age reign."
+          }
+        ],
+        "notableWorks": [
+          "Kailashkut Bhawan palace",
+          "Licchavi coinage, trade & tax reforms",
+          "Shabdavidya (Sanskrit grammar treatise)",
+          "Religious harmony between Hinduism and Buddhism"
+        ],
+        "quotes": [
+          "Prosperity endures where wisdom, fair law, and harmony guide the throne."
+        ]
+      },
+      "ne": {
+        "name": "अंशुवर्मा",
+        "tagline": "लिच्छविकालीन स्वर्णयुगका महान् शासक, कैलाशकूट भवनका निर्माता तथा राष्ट्रिय विभूति",
+        "birthPlace": "काठमाडौं उपत्यका, नेपाल",
+        "summary": "अंशुवर्मा (सन् ५९५–६२१) नेपालको लिच्छविकालीन स्वर्णयुगका अत्यन्त कुशल, विद्वान र प्रजाप्रेमी शासक हुनुहुन्छ। साततले भव्य 'कैलाशकूट भवन' को निर्माण, धार्मिक सहिष्णुता, न्यायपूर्ण कर प्रणाली, तिब्बत र भारतसँगको सुमधुर कूटनीति तथा 'शब्दविद्या' व्याकरणको रचनाका कारण उहाँलाई नेपालको राष्ट्रिय विभूति मानिन्छ।",
+        "quickFacts": [
+          {
+            "label": "काल",
+            "value": "लिच्छविकाल (करिब सन् ५९५–६२१)"
+          },
+          {
+            "label": "प्रसिद्ध निर्माण",
+            "value": "साततले कैलाशकूट भवन"
+          },
+          {
+            "label": "उपाधि",
+            "value": "महाराजाधिराज / पशुपतिपादानुगृहीत"
+          },
+          {
+            "label": "सम्मान",
+            "value": "राष्ट्रिय विभूति"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "योग्यताको बलमा शासन र आर्थिक सुधार",
+            "body": "राजा शिवदेव प्रथमको शासनकालमा महासामन्तका रूपमा उदाएका अंशुवर्माले आफ्नै योग्यता र जनप्रियताबाट सर्वोच्च शासन सम्हाल्नुभयो। उहाँले न्यायपूर्ण कर, सिँचाइ, मुद्रा प्रणाली र पारदर्शी व्यापार नियम लागू गर्नुभयो।"
+          },
+          {
+            "heading": "कैलाशकूट भवन र अन्तर्राष्ट्रिय कूटनीति",
+            "body": "चिनियाँ यात्री हुयेन साङलेसमेत वर्णन गरेको साततले कैलाशकूट भवन प्राचीन नेपाली वास्तुकलाको शिखर मानिन्छ। तिब्बत र भारत दुवैसँग सन्तुलित कूटनीतिक सम्बन्ध बनाई उहाँले नेपाललाई समृद्ध बनाउनुभयो।"
+          },
+          {
+            "heading": "विद्वत्ता र धार्मिक सहिष्णुता",
+            "body": "स्वयं 'शब्दविद्या' नामक संस्कृत ग्रन्थका रचयिता अंशुवर्माले शैव, वैष्णव र बौद्ध धर्मलाई समान संरक्षण दिनुभएको थियो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "सन् ५९५ तिर",
+            "event": "लिच्छवि शासनमा महासामन्तका रूपमा उदय।"
+          },
+          {
+            "year": "सन् ६०५ तिर",
+            "event": "सर्वोच्च शासन र कैलाशकूट भवन निर्माण।"
+          },
+          {
+            "year": "सन् ६२१ तिर",
+            "event": "स्वर्णयुगको शासन समाप्त।"
+          }
+        ],
+        "notableWorks": [
+          "कैलाशकूट भवन",
+          "लिच्छविकालीन मुद्रा र कर सुधार",
+          "शब्दविद्या (संस्कृत व्याकरण)"
+        ],
+        "quotes": [
+          "ज्ञान, न्याय र धार्मिक सद्भाव नै समृद्ध राज्यका आधार हुन्।"
+        ]
+      }
+    },
+    {
+      "id": "jay-prithvi-bahadur-singh",
+      "category": "history_reformer",
+      "region": "nepal",
+      "born": "1877-08-21",
+      "died": "1940-10-15",
+      "lifespan": "1877 – 1940",
+      "lifespanNp": "वि.सं. १९३४ – १९९७",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "jay prithvi bahadur singh",
+        "aksharanka shiksha",
+        "bajhang",
+        "humanist nepal",
+        "national hero nepal",
+        "जयपृथ्वीबहादुर सिंह",
+        "अक्षरांक शिक्षा",
+        "बझाङ",
+        "मानवतावादी"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jaya_Prithvi_Bahadur_Singh"
+      ],
+      "en": {
+        "name": "Jay Prithvi Bahadur Singh",
+        "tagline": "Nepal's Pioneer Humanist, Educator & Author of Aksharanka Shiksha",
+        "birthPlace": "Bajhang, Sudurpashchim, Nepal",
+        "summary": "Jay Prithvi Bahadur Singh (1877–1940) was a visionary Nepali prince, educator, journalist, and international humanist philosopher—honored in 2022 as a National Hero (Rashtriya Bibhuti) of Nepal. He authored Aksharanka Shiksha (1901), Nepal's first modern textbook, established schools in Bajhang, served as editor of Gorkhapatra, and traveled across Europe and Asia advocating world peace and 'Humanism' decades before the United Nations existed.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "21 August 1877 (Bajhang, Nepal)"
+          },
+          {
+            "label": "Died",
+            "value": "15 October 1940 (Bangalore, age 63)"
+          },
+          {
+            "label": "First Textbook",
+            "value": "Aksharanka Shiksha (1901)"
+          },
+          {
+            "label": "Philosophy",
+            "value": "Humanism (Manavtaad)"
+          },
+          {
+            "label": "State Honor",
+            "value": "National Hero of Nepal (2022)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Educator and First Editor of Gorkhapatra",
+            "body": "Born into the royal family of Bajhang in far-western Nepal, Jay Prithvi Bahadur Singh studied in Kathmandu and Kolkata. Deeply committed to mass literacy during an era when rulers kept education restricted, he wrote Aksharanka Shiksha (1901)—Nepal's first printed elementary textbook—opened Satyavadi School in Bajhang, and helped shape Gorkhapatra into Nepal's pioneering public newspaper."
+          },
+          {
+            "heading": "Renouncing Power for Global Humanism",
+            "body": "Distressed by the horrors of World War I and the injustices of caste and autocracy, he stepped away from his royal throne and traveled worldwide preaching universal brotherhood—founding the Humanitarian Club in Bangalore and publishing his monumental book Humanism. He even ran an ambulance unit in Ethiopia to aid victims of war."
+          },
+          {
+            "heading": "National Hero Recognition",
+            "body": "Passing away in exile in Bangalore in 1940, Jay Prithvi Bahadur Singh was long overlooked in official histories—until 2022 (2079 BS), when the Government of Nepal proudly honored him as a National Hero (Rashtriya Bibhuti) for bringing education, journalism, and peace philosophy to Nepal and the world."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1877",
+            "event": "Born in Bajhang, Sudurpashchim Province, Nepal."
+          },
+          {
+            "year": "1901",
+            "event": "Published Aksharanka Shiksha, Nepal's first modern Nepali textbook."
+          },
+          {
+            "year": "1928",
+            "event": "Published Humanism and toured Europe and America advocating world peace."
+          },
+          {
+            "year": "1940",
+            "event": "Passed away on 15 October in Bangalore, India."
+          },
+          {
+            "year": "2022",
+            "event": "Declared a National Hero (Rashtriya Bibhuti) of Nepal."
+          }
+        ],
+        "notableWorks": [
+          "Aksharanka Shiksha (1901)",
+          "Humanism (3 volumes)",
+          "Satyavadi School (Bajhang)",
+          "Pioneering editorship of Gorkhapatra"
+        ],
+        "quotes": [
+          "Every human being belongs to one single family—humanity itself."
+        ]
+      },
+      "ne": {
+        "name": "जयपृथ्वीबहादुर सिंह",
+        "tagline": "नेपालका प्रथम पाठ्यपुस्तक लेखक, विश्वशान्ति दूत, मानवतावादी तथा राष्ट्रिय विभूति",
+        "birthPlace": "बझाङ, सुदूरपश्चिम, नेपाल",
+        "summary": "जयपृथ्वीबहादुर सिंह (वि.सं. १९३४–१९९७) नेपालमा शिक्षा, पत्रकारिता र विश्व मानवतावादको ज्योति छर्ने महान् दार्शनिक र राष्ट्रिय विभूति हुनुहुन्छ। बझाङको राजगद्दीसमेत त्यागेर उहाँले नेपालकै पहिलो पाठ्यपुस्तक 'अक्षरांक शिक्षा' लेख्नुभयो, गोरखापत्रको सम्पादन गर्नुभयो र विश्वभर 'मानवतावाद' (Humanism) को सन्देश फैलाउनुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १९३४ भदौ ७ (बझाङ)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. १९९७ असोज (बैंगलोर, ६३ वर्ष)"
+          },
+          {
+            "label": "प्रथम पाठ्यपुस्तक",
+            "value": "अक्षरांक शिक्षा (वि.सं. १९५८)"
+          },
+          {
+            "label": "सम्मान",
+            "value": "राष्ट्रिय विभूति (वि.सं. २०७९)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "नेपाली शिक्षा र पत्रकारिताका अग्रदूत",
+            "body": "राणाकालीन अँध्यारो युगमा आम नागरिकले पढ्न पाउनुहुँदैन भन्ने सोचविरुद्ध उहाँले 'अक्षरांक शिक्षा' प्रकाशित गर्नुभयो, बझाङमा सत्यवादी पाठशाला खोल्नुभयो र गोरखापत्रमार्फत जनचेतना जगाउनुभयो।"
+          },
+          {
+            "heading": "राजगद्दी त्याग र विश्व मानवतावाद",
+            "body": "प्रथम विश्वयुद्धको विनाश देखेर दुःखी भएका उहाँले राजपाठ त्यागी युरोप, अमेरिका र एसियामा विश्वशान्ति र 'मानवतावाद' को प्रचार गर्नुभयो। इथियोपियाको युद्धमा घाइतेको सेवा गर्नसमेत उहाँ पुग्नुभयो।"
+          },
+          {
+            "heading": "राष्ट्रिय विभूति सम्मान",
+            "body": "वि.सं. २०७९ सालमा नेपाल सरकारले उहाँलाई औपचारिक रूपमा नेपालको राष्ट्रिय विभूति घोषणा गर्‍यो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १९३४ (१८७७)",
+            "event": "बझाङमा जन्म।"
+          },
+          {
+            "year": "वि.सं. १९५८ (१९०१)",
+            "event": "नेपालको प्रथम पाठ्यपुस्तक 'अक्षरांक शिक्षा' प्रकाशित।"
+          },
+          {
+            "year": "वि.सं. १९९७ (१९४०)",
+            "event": "बैंगलोरमा निधन।"
+          },
+          {
+            "year": "वि.सं. २०७९ (२०२२)",
+            "event": "नेपाल सरकारद्वारा राष्ट्रिय विभूति घोषणा।"
+          }
+        ],
+        "notableWorks": [
+          "अक्षरांक शिक्षा",
+          "मानवतावाद (Humanism)",
+          "सत्यवादी पाठशाला",
+          "गोरखापत्रको सम्पादन"
+        ],
+        "quotes": [
+          "सारा मानव जाति एउटै परिवार हो—मानवता नै सबैभन्दा ठूलो धर्म हो।"
+        ]
+      }
+    },
+    {
+      "id": "falgunanda",
+      "category": "history_reformer",
+      "region": "nepal",
+      "born": "1885-11-10",
+      "died": "1949-04-04",
+      "lifespan": "1885 – 1949",
+      "lifespanNp": "वि.सं. १९४२ – २००५",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "falgunanda",
+        "mahaguru falgunanda",
+        "satya dharma muchulka",
+        "kirat",
+        "national hero nepal",
+        "फाल्गुनन्द",
+        "महागुरु",
+        "सत्यधर्म मुचुल्का",
+        "राष्ट्रिय विभूति"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falgunanda_Lingden"
+      ],
+      "en": {
+        "name": "Mahaguru Falgunanda Lingden",
+        "tagline": "Spiritual Guide, Anti-Addiction Social Reformer & National Hero of Nepal",
+        "birthPlace": "Ibhhang, Ilam, Nepal",
+        "summary": "Mahaguru Falgunanda Lingden (1885–1949) was a revered spiritual leader and visionary social reformer of eastern Nepal—declared a National Hero (Rashtriya Bibhuti) in 2009. Seeing poverty, alcohol abuse, animal sacrifice, and costly wedding customs draining his community, he launched a historic nonviolent reform movement culminating in the 1931 'Satya Dharma Muchulka'—advocating literacy, equality for daughters, sobriety, and nonviolence.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "10 November 1885 (Ilam, Nepal)"
+          },
+          {
+            "label": "Died",
+            "value": "4 April 1949 (Panchthar, age 63)"
+          },
+          {
+            "label": "Key Charter",
+            "value": "Satya Dharma Muchulka (1931)"
+          },
+          {
+            "label": "State Honor",
+            "value": "National Hero of Nepal (2009)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Spiritual Awakening and Compassion",
+            "body": "Born into a modest Limbu family in Ilam District in 1885, Falgunanda served briefly in the British Indian Army before realizing his calling lay in peace, nonviolence, and spiritual reform. Returning to eastern Nepal, he walked from village to village teaching compassion, vegetarianism, and cleanliness."
+          },
+          {
+            "heading": "Satya Dharma Muchulka (1931)",
+            "body": "Gathering leaders and villagers across Panchthar and Ilam in 1931 (1988 BS), Falgunanda introduced the remarkable ten-point 'Satya Dharma Muchulka'—calling for ending costly dowries and animal sacrifice, giving equal inheritance and education rights to daughters, building local schools, and promoting truthfulness and sobriety."
+          },
+          {
+            "heading": "Enduring Legacy",
+            "body": "Passing away in 1949 in Panchthar, Mahaguru Falgunanda transformed cultural life across the Kirat community and beyond. In 2009 (2066 BS), Nepal declared him its 16th National Hero, honoring his lifelong message of peace, gender fairness, and education."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1885",
+            "event": "Born on Kartik 25 (1942 BS) in Ilam District, eastern Nepal."
+          },
+          {
+            "year": "1931",
+            "event": "Convened the historic Satya Dharma Muchulka social reform charter."
+          },
+          {
+            "year": "1949",
+            "event": "Passed away on Chaitra 22 (2005 BS) in Panchthar."
+          },
+          {
+            "year": "2009",
+            "event": "Declared a National Hero (Rashtriya Bibhuti) of Nepal."
+          }
+        ],
+        "notableWorks": [
+          "Satya Dharma Muchulka (1931 social reform charter)",
+          "Promoting schools, sobriety & women's equality in eastern Nepal",
+          "National Hero of Nepal"
+        ],
+        "quotes": [
+          "Educate your daughters equally, avoid intoxication, and live in truth and nonviolence."
+        ]
+      },
+      "ne": {
+        "name": "महागुरु फाल्गुनन्द लिङ्देन",
+        "tagline": "समाज सुधारक, सत्यधर्म मुचुल्काका प्रणेता तथा नेपालका राष्ट्रिय विभूति",
+        "birthPlace": "इभाङ, इलाम, नेपाल",
+        "summary": "महागुरु फाल्गुनन्द लिङ्देन (वि.सं. १९४२–२००५) पूर्वी नेपालमा शिक्षा, अहिंसा, मद्यपान निषेध र नारी समानताको क्रान्ति ल्याउने आध्यात्मिक नेता र राष्ट्रिय विभूति हुनुहुन्छ। वि.सं. १९८८ मा उहाँले पारित गर्नुभएको ऐतिहासिक 'सत्यधर्म मुचुल्का' आज पनि नेपालको उत्कृष्ट सामाजिक सुधार दस्तावेज मानिन्छ।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १९४२ कात्तिक २५ (इलाम)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. २००५ चैत २२ (पाँचथर, ६३ वर्ष)"
+          },
+          {
+            "label": "ऐतिहासिक दस्तावेज",
+            "value": "सत्यधर्म मुचुल्का (वि.सं. १९८८)"
+          },
+          {
+            "label": "सम्मान",
+            "value": "राष्ट्रिय विभूति (वि.सं. २०६६)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "आध्यात्मिक जागरण र समाज सुधार",
+            "body": "इलाममा जन्मिएका फाल्गुनन्दले जीवनको सुरुवाती समय सेनामा बिताए पनि पछि शान्ति र अहिंसाको मार्ग रोज्नुभयो। गाउँगाउँ हिँडेर उहाँले अन्धविश्वास, हिंसात्मक बलि र जाँडरक्सी त्याग्न प्रेरित गर्नुभयो।"
+          },
+          {
+            "heading": "सत्यधर्म मुचुल्का (वि.सं. १९८८)",
+            "body": "वि.सं. १९८८ मा पूर्वी नेपालका अगुवाहरूलाई भेला गरी उहाँले छोरीलाई छोरासरह शिक्षा र समान अधिकार दिने, पाठशाला खोल्ने, फजुल खर्च रोक्ने र सत्यको मार्ग अपनाउने १० बुँदे सत्यधर्म मुचुल्का जारी गर्नुभयो।"
+          },
+          {
+            "heading": "राष्ट्रिय विभूति सम्मान",
+            "body": "वि.सं. २०६६ सालमा नेपाल सरकारले उहाँलाई नेपालको १६औं राष्ट्रिय विभूति घोषणा गरी सम्मान अर्पण गर्‍यो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १९४२ (१८८५)",
+            "event": "इलामको इभाङमा जन्म।"
+          },
+          {
+            "year": "वि.सं. १९८८ (१९३१)",
+            "event": "ऐतिहासिक 'सत्यधर्म मुचुल्का' जारी।"
+          },
+          {
+            "year": "वि.सं. २००५ (१९४९)",
+            "event": "पाँचथरमा निधन।"
+          },
+          {
+            "year": "वि.सं. २०६६ (२००९)",
+            "event": "राष्ट्रिय विभूति घोषणा।"
+          }
+        ],
+        "notableWorks": [
+          "सत्यधर्म मुचुल्का (वि.सं. १९८८)",
+          "किरात समाजमा शिक्षा, अहिंसा र नारी समानताको अभियान"
+        ],
+        "quotes": [
+          "छोरालाई झैँ छोरीलाई पनि समान शिक्षा देऊ; सत्य र अहिंसाको बाटो हिँड।"
+        ]
+      }
+    },
+    {
+      "id": "madhav-prasad-ghimire",
+      "category": "literature",
+      "region": "nepal",
+      "born": "1919-09-23",
+      "died": "2020-08-18",
+      "lifespan": "1919 – 2020",
+      "lifespanNp": "वि.सं. १९७६ – २०७७",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "madhav prasad ghimire",
+        "rashtrakavi",
+        "gauri",
+        "malati mangale",
+        "nepali thito",
+        "माधवप्रसाद घिमिरे",
+        "राष्ट्रकवि",
+        "गौरी",
+        "मालती मङ्गले"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madhav_Prasad_Ghimire"
+      ],
+      "en": {
+        "name": "Madhav Prasad Ghimire",
+        "tagline": "Rashtrakavi — Nepal's Beloved National Poet Who Lived Over a Century",
+        "birthPlace": "Pustun, Lamjung, Nepal",
+        "summary": "Madhav Prasad Ghimire (1919–2020), honored by the nation as Rashtrakavi (National Poet), bridged nearly a full century of Nepali literary history. Writing exquisite lyric poems, elegies, epics, and patriotic songs that celebrated Nepal's mountains, rivers, and resilience, he became one of the most treasured literary voices in every Nepali household.\n\nHis heartbreaking elegy Gauri (written after the premature death of his wife), his musical drama Malati Mangale, and his immortal song 'Nepali Hami Rahaula Kaha Nepalai Narahe' remain woven deeply into the soul of Nepal.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "23 September 1919 (Lamjung, Nepal)"
+          },
+          {
+            "label": "Died",
+            "value": "18 August 2020 (Kathmandu, age 100)"
+          },
+          {
+            "label": "Honorific",
+            "value": "Rashtrakavi (National Poet, 2003)"
+          },
+          {
+            "label": "Masterpieces",
+            "value": "Gauri, Malati Mangale, Shakuntala (drama)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Childhood in Lamjung and Classical Roots",
+            "body": "Born on Aswin 7, 1976 BS in Pustun village in Lamjung District, Ghimire lost his mother at age three and grew up beneath the majestic Annapurna range. Studying Sanskrit in Kathmandu and Banaras, he mastered rhythmic classical meters while keeping the warmth and sweetness of Nepali folk song."
+          },
+          {
+            "heading": "Gauri, Patriotic Anthems, and Malati Mangale",
+            "body": "When his young wife Gauri died suddenly in 1947, Ghimire poured his grief into the tender elegy Gauri—still one of the most moving books in Nepali literature. Over subsequent decades, his patriotic anthems like 'Gaucha Geet Nepali' and 'Nepali Hami Rahaula Kaha Nepalai Narahe' stirred generations, while Malati Mangale became Nepal's most beloved poetic drama."
+          },
+          {
+            "heading": "A Century of Grace and Final Epic",
+            "body": "Formally honored as Rashtrakavi in 2003, Ghimire remarkably kept writing past his 100th birthday—working on his epic Ritambhara until passing peacefully on 18 August 2020 (Bhadra 2, 2077 BS) at age one hundred. He received full state honors, mourned across Nepal as the gentle singing voice of the nation."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1919",
+            "event": "Born in Pustun, Lamjung District, Nepal."
+          },
+          {
+            "year": "1947",
+            "event": "Wrote the immortal elegy Gauri after his wife's passing."
+          },
+          {
+            "year": "1978",
+            "event": "Published the iconic lyrical drama Malati Mangale."
+          },
+          {
+            "year": "2003",
+            "event": "Conferred the national title Rashtrakavi."
+          },
+          {
+            "year": "2020",
+            "event": "Passed away peacefully on 18 August at age 100."
+          }
+        ],
+        "notableWorks": [
+          "Gauri (Elegy)",
+          "Malati Mangale",
+          "Gaucha Geet Nepali",
+          "Nepali Hami Rahaula Kaha Nepalai Narahe",
+          "Aswatthama",
+          "Ritambhara"
+        ],
+        "quotes": [
+          "Where will we Nepalis remain if Nepal itself does not exist?",
+          "A true poem flows softly like a mountain stream."
+        ]
+      },
+      "ne": {
+        "name": "माधवप्रसाद घिमिरे",
+        "tagline": "राष्ट्रकवि — सय वर्ष बाँचेर नेपालको गौरव गाउने अमर कवि",
+        "birthPlace": "पुस्तुन, लमजुङ, नेपाल",
+        "summary": "राष्ट्रकवि माधवप्रसाद घिमिरे (वि.सं. १९७६–२०७७) नेपाली साहित्यमा एक शताब्दी लामो उज्यालो छर्ने अमर कवि हुनुहुन्छ। उहाँको शोककाव्य 'गौरी', गीतिनाटक 'मालती मङ्गले' तथा 'नेपाली हामी रहौंला कहाँ नेपालै नरहे' जस्ता राष्ट्रभक्तिपूर्ण गीतहरू हरेक नेपालीको हृदयमा सधैं अमिट छन्।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १९७६ असोज ७ (लमजुङ)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. २०७७ भदौ २ (१०० वर्ष)"
+          },
+          {
+            "label": "उपाधि",
+            "value": "राष्ट्रकवि (वि.सं. २०६०)"
+          },
+          {
+            "label": "प्रमुख कृति",
+            "value": "गौरी, मालती मङ्गले, गाउँछ गीत नेपाली"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "लमजुङमा बाल्यकाल र साहित्यिक साधना",
+            "body": "अन्नपूर्ण हिमश्रृंखलाको काखमा हुर्किएका घिमिरेले तीन वर्षकै उमेरमा आमा गुमाउनुभयो। संस्कृत अध्ययन गर्दै उहाँले शास्त्रीय लय र लोकलयको मधुर संगमबाट नेपाली कवितालाई अनुपम मिठास दिनुभयो।"
+          },
+          {
+            "heading": "गौरी, मालती मङ्गले र राष्ट्रगीतहरू",
+            "body": "पत्नीको असामयिक निधनपछि लेखिएको शोककाव्य 'गौरी' ले पाठकका आँखा रसाउँछ। 'नेपाली हामी रहौंला कहाँ नेपालै नरहे' र 'गाउँछ गीत नेपाली' ले राष्ट्रियताको भावनालाई अमर उचाइमा पुर्‍याए।"
+          },
+          {
+            "heading": "शतवार्षिक जीवन र अमर सम्मान",
+            "body": "वि.सं. २०६० मा 'राष्ट्रकवि' उपाधि पाएका उहाँ एक सय वर्ष नाघेपछि पनि महाकाव्य 'ऋतम्भरा' को सिर्जनामा तल्लीन रहनुभयो। वि.सं. २०७७ भदौ २ गते राजकीय सम्मानका साथ उहाँलाई बिदाइ गरियो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १९७६ (१९१९)",
+            "event": "लमजुङको पुस्तुनमा जन्म।"
+          },
+          {
+            "year": "वि.सं. २००४ (१९४७)",
+            "event": "अमर शोककाव्य 'गौरी' को रचना।"
+          },
+          {
+            "year": "वि.सं. २०६० (२००३)",
+            "event": "'राष्ट्रकवि' उपाधिबाट सम्मानित।"
+          },
+          {
+            "year": "वि.सं. २०७७ (२०२०)",
+            "event": "भदौ २ गते १०० वर्षको उमेरमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "गौरी (शोककाव्य)",
+          "मालती मङ्गले (गीतिनाटक)",
+          "नेपाली हामी रहौंला कहाँ",
+          "गाउँछ गीत नेपाली",
+          "अश्वत्थामा",
+          "ऋतम्भरा"
+        ],
+        "quotes": [
+          "नेपाली हामी रहौंला कहाँ नेपालै नरहे!"
+        ]
+      }
+    },
+    {
+      "id": "bhupi-sherchan",
+      "category": "literature",
+      "region": "nepal",
+      "born": "1936-12-25",
+      "died": "1989-05-14",
+      "lifespan": "1936 – 1989",
+      "lifespanNp": "वि.सं. १९९२ – २०४६",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "bhupi sherchan",
+        "ghumne mech mathi andho manchhe",
+        "modern nepali poetry",
+        "sajha puraskar",
+        "भूपी शेरचन",
+        "घुम्ने मेचमाथि अन्धो मान्छे"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bhupi_Sherchan"
+      ],
+      "en": {
+        "name": "Bhupi Sherchan",
+        "tagline": "Fearless Satirist & Most Influential Modern Free-Verse Poet of Nepal",
+        "birthPlace": "Tukuche, Mustang, Nepal",
+        "summary": "Bhupi Sherchan (1936–1989) revolutionized modern Nepali free-verse poetry with razor-sharp satire, vivid imagery, and unforgettable rhythm. His landmark collection Ghumne Mechmathi Andho Manchhe ('Blind Man on a Revolving Chair', 1969) won the prestigious Sajha Puraskar and remains one of the most widely read books in Nepali—fearlessly mocking corruption, stagnation, and social hypocrisy.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "25 December 1936 (Tukuche, Mustang)"
+          },
+          {
+            "label": "Died",
+            "value": "14 May 1989 (Kathmandu, age 52)"
+          },
+          {
+            "label": "Masterpiece",
+            "value": "Ghumne Mechmathi Andho Manchhe (1969)"
+          },
+          {
+            "label": "Major Award",
+            "value": "Sajha Puraskar (1969)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Mustang Roots and Rebellious Voice",
+            "body": "Born into a prominent Thakali family in Tukuche, Mustang, Bhupi studied in Banaras where he embraced progressive politics and modern verse. Moving to Kathmandu, he abandoned rigid traditional meters in favor of conversational, musical free verse accessible to every reader."
+          },
+          {
+            "heading": "Ghumne Mechmathi Andho Manchhe",
+            "body": "Published in 1969, Bhupi's masterwork captured the frustration and resilience of modern Nepal with unforgettable irony—famously calling Nepal 'a country of rumors' and portraying Kathmandu through striking urban metaphors. Almost every Nepali student has memorized lines from his fearless poems."
+          },
+          {
+            "heading": "Legacy in Nepali Culture",
+            "body": "Collaborating closely with singers like Narayan Gopal on classic songs as well, Bhupi passed away on 14 May 1989 (Baisakh 31, 2046 BS). His crisp, witty, deeply humane voice still shapes contemporary Nepali poetry today."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1936",
+            "event": "Born in Tukuche, Mustang District, Nepal."
+          },
+          {
+            "year": "1969",
+            "event": "Published Ghumne Mechmathi Andho Manchhe; won the Sajha Puraskar."
+          },
+          {
+            "year": "1989",
+            "event": "Passed away on 14 May in Kathmandu at age 52."
+          }
+        ],
+        "notableWorks": [
+          "Ghumne Mechmathi Andho Manchhe",
+          "Naya Jhyāure",
+          "Nirjhar",
+          "Hami (Poem)",
+          "Yo Hallai Halla Ko Desh Ho"
+        ],
+        "quotes": [
+          "We live in a land of endless rumors—yet still we rise and dream of dawn."
+        ]
+      },
+      "ne": {
+        "name": "भूपी शेरचन",
+        "tagline": "'घुम्ने मेचमाथि अन्धो मान्छे' का कालजयी व्यङ्ग्यकार तथा आधुनिक कवि",
+        "birthPlace": "तुकुचे, मुस्ताङ, नेपाल",
+        "summary": "भूपी शेरचन (वि.सं. १९९२–२०४६) आधुनिक नेपाली गद्यकविताका सर्वाधिक लोकप्रिय, तीखा र प्रभावशाली कवि हुनुहुन्छ। उहाँको प्रसिद्ध कवितासंग्रह 'घुम्ने मेचमाथि अन्धो मान्छे' (वि.सं. २०२५) ले साझा पुरस्कार प्राप्त गर्‍यो र नेपाली समाजको विसंगति, भ्रष्टाचार तथा ढोङमाथि अद्भुत व्यङ्ग्य प्रहार गर्‍यो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १९९२ पुस १२ (तुकुचे, मुस्ताङ)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. २०४६ वैशाख ३१ (५२ वर्ष)"
+          },
+          {
+            "label": "प्रमुख कृति",
+            "value": "घुम्ने मेचमाथि अन्धो मान्छे"
+          },
+          {
+            "label": "पुरस्कार",
+            "value": "साझा पुरस्कार (वि.सं. २०२५)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "मुस्ताङबाट आधुनिक कविताको क्रान्ति",
+            "body": "मुस्ताङको तुकुचेमा जन्मेका भूपीले बनारसमा अध्ययन गर्दै परम्परागत छन्दको सट्टा सरल, संगीतमय र धारिलो गद्यकविताको शैली रोज्नुभयो।"
+          },
+          {
+            "heading": "घुम्ने मेचमाथि अन्धो मान्छे",
+            "body": "'यो हल्लैहल्लाको देश हो', 'हामी' र 'मैनबत्तीको शिखा' जस्ता उहाँका कविताहरू आज पनि हरेक नेपाली विद्यार्थी र पाठकको जिब्रोमा झुन्डिएका छन्।"
+          },
+          {
+            "heading": "गीत लेखन र अमर स्थान",
+            "body": "नारायण गोपालजस्ता गायकहरूका लागि मार्मिक गीतसमेत रचेका भूपीको वि.सं. २०४६ वैशाख ३१ गते निधन भयो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १९९२ (१९३६)",
+            "event": "मुस्ताङको तुकुचेमा जन्म।"
+          },
+          {
+            "year": "वि.सं. २०२५ (१९६९)",
+            "event": "'घुम्ने मेचमाथि अन्धो मान्छे' प्रकाशित; साझा पुरस्कार।"
+          },
+          {
+            "year": "वि.सं. २०४६ (१९८९)",
+            "event": "वैशाख ३१ गते काठमाडौंमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "घुम्ने मेचमाथि अन्धो मान्छे",
+          "यो हल्लैहल्लाको देश हो",
+          "हामी",
+          "निर्झर",
+          "नयाँ झ्याउरे"
+        ],
+        "quotes": [
+          "यो हल्लैहल्लाको देश हो।"
+        ]
+      }
+    },
+    {
+      "id": "jhamak-ghimire",
+      "category": "literature",
+      "region": "nepal",
+      "born": "1980-07-10",
+      "died": null,
+      "lifespan": "1980 – Present",
+      "lifespanNp": "वि.सं. २०३७ – वर्तमान",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "jhamak ghimire",
+        "jiwan kada ki phool",
+        "madan puraskar",
+        "cerebral palsy writer",
+        "झमक घिमिरे",
+        "जीवन काँडा कि फूल",
+        "मदन पुरस्कार"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jhamak_Ghimire"
+      ],
+      "en": {
+        "name": "Jhamak Ghimire",
+        "tagline": "Madan Puraskar Laureate Who Writes Masterpieces with Her Left Foot",
+        "birthPlace": "Kachide, Dhankuta, Nepal",
+        "summary": "Jhamak Kumari Ghimire (born 1980) is one of Nepal's most inspiring writers, poets, and columnists. Born with severe cerebral palsy—unable to speak, walk, or move her hands—she secretly taught herself to read and write using her left foot with pebbles on mud floors. Her candid autobiography Jiwan Kada Ki Phool ('Is Life a Thorn or a Flower?') won Nepal's highest literary honor, the Madan Puraskar (2010), making her only the second woman ever to receive it.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "10 July 1980 (Dhankuta, Nepal)"
+          },
+          {
+            "label": "Nationality",
+            "value": "Nepali"
+          },
+          {
+            "label": "Masterpiece",
+            "value": "Jiwan Kada Ki Phool (2010)"
+          },
+          {
+            "label": "Major Award",
+            "value": "Madan Puraskar (2010 BS 2067)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Unbreakable Will Against Impossible Odds",
+            "body": "Born into a poor farming family in Dhankuta District in 1980, Jhamak faced cruel prejudice because of her disability and was never allowed to attend school. Watching her siblings study, she traced Nepali letters secretly in dust and on rocks with the toes of her left foot until she mastered the entire alphabet."
+          },
+          {
+            "heading": "Jiwan Kada Ki Phool and Madan Puraskar",
+            "body": "Published in 2010 (2067 BS), her raw, luminous memoir Jiwan Kada Ki Phool chronicles both the thorns of poverty and discrimination and the flowers of love, curiosity, and survival—sweeping Nepal's prestigious Madan Puraskar and inspiring millions across the globe, later adapted into an acclaimed feature film."
+          },
+          {
+            "heading": "Voice for Dignity and Inclusion",
+            "body": "Writing regular newspaper columns for Kantipur and authoring poetry collections with her left foot, Jhamak Ghimire stands as a triumphant living symbol that disability never defines human genius or worth."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1980",
+            "event": "Born with cerebral palsy in Kachide, Dhankuta District, Nepal."
+          },
+          {
+            "year": "1990s",
+            "event": "Self-taught reading and writing using her left foot."
+          },
+          {
+            "year": "2010",
+            "event": "Won the Madan Puraskar for Jiwan Kada Ki Phool (2nd woman winner)."
+          }
+        ],
+        "notableWorks": [
+          "Jiwan Kada Ki Phool (Autobiography)",
+          "Sankalpa (Poetry)",
+          "Afnai Chita Agni Shikhatira",
+          "Regular columns in Kantipur"
+        ],
+        "quotes": [
+          "Life has both thorns and flowers; it is our courage that makes it bloom."
+        ]
+      },
+      "ne": {
+        "name": "झमक घिमिरे",
+        "tagline": "बायाँ खुट्टाले लेखेर मदन पुरस्कार जित्ने अदम्य साहित्यकार",
+        "birthPlace": "कचिडे, धनकुटा, नेपाल",
+        "summary": "झमककुमारी घिमिरे (जन्म वि.सं. २०३७) शारीरिक अशक्ततालाई आत्मबलले जितेर विश्वसामु प्रेरणा बनेकी नेपाली साहित्यकार हुनुहुन्छ। जन्मजात मस्तिष्क पक्षाघातका कारण बोल्न, हिँड्न र हात चलाउन नसक्ने उहाँले बायाँ खुट्टाले माटो र ढुंगामा अक्षर कोर्दै लेखपढ सिक्नुभयो। उहाँको आत्मकथा 'जीवन काँडा कि फूल' ले वि.सं. २०६७ को मदन पुरस्कार जितेर इतिहास रच्यो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. २०३७ असार २६ (धनकुटा)"
+          },
+          {
+            "label": "राष्ट्रियता",
+            "value": "नेपाली"
+          },
+          {
+            "label": "प्रसिद्ध कृति",
+            "value": "जीवन काँडा कि फूल"
+          },
+          {
+            "label": "सर्वोच्च सम्मान",
+            "value": "मदन पुरस्कार (वि.सं. २०६७)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "कठोर संघर्ष र अक्षरसँगको प्रेम",
+            "body": "गरिबी र सामाजिक हेलाबीच विद्यालय जान नपाएकी झमकले भाइबहिनीको पढाइ हेरेर बायाँ खुट्टाको औंलाले अक्षर कोर्दै आफैंले शिक्षा आर्जन गर्नुभयो।"
+          },
+          {
+            "heading": "जीवन काँडा कि फूल र मदन पुरस्कार",
+            "body": "वि.सं. २०६७ मा उहाँको मर्मस्पर्शी आत्मकथा 'जीवन काँडा कि फूल' ले प्रतिष्ठित मदन पुरस्कार प्राप्त गर्‍यो—यो पुरस्कार पाउने उहाँ पारिजातपछिकी दोस्रो महिला बन्नुभयो।"
+          },
+          {
+            "heading": "करोडौंका लागि जीवन्त प्रेरणा",
+            "body": "नियमित स्तम्भ लेखन र काव्य साधनामार्फत झमक घिमिरेले शारीरिक अपाङ्गता कहिल्यै प्रतिभाको बाधक हुन सक्दैन भन्ने अमर सन्देश दिनुभएको छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. २०३७ (१९८०)",
+            "event": "धनकुटाको कचिडेमा जन्म।"
+          },
+          {
+            "year": "वि.सं. २०५० को दशक",
+            "event": "बायाँ खुट्टाले अक्षर कोर्दै स्वअध्ययन र लेखन सुरु।"
+          },
+          {
+            "year": "वि.सं. २०६७ (२०१०)",
+            "event": "'जीवन काँडा कि फूल' का लागि मदन पुरस्कार।"
+          }
+        ],
+        "notableWorks": [
+          "जीवन काँडा कि फूल (आत्मकथा)",
+          "संकल्प",
+          "आफ्नै चिता अग्निशिखातिर"
+        ],
+        "quotes": [
+          "जीवन काँडामात्र होइन, साहस भए फूल बनेर फुल्छ।"
+        ]
+      }
+    },
+    {
+      "id": "ambar-gurung",
+      "category": "arts_sports",
+      "region": "nepal",
+      "born": "1938-02-26",
+      "died": "2016-06-07",
+      "lifespan": "1938 – 2016",
+      "lifespanNp": "वि.सं. १९९४ – २०७३",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "ambar gurung",
+        "national anthem composer nepal",
+        "sayaun thunga phoolka",
+        "nau lakha tara",
+        "अम्बर गुरुङ",
+        "राष्ट्रिय गान",
+        "नौ लाख तारा"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ambar_Gurung"
+      ],
+      "en": {
+        "name": "Ambar Gurung",
+        "tagline": "Composer of Nepal's National Anthem & Father of Modern Nepali Music",
+        "birthPlace": "Darjeeling, India (later settled in Kathmandu, Nepal)",
+        "summary": "Ambar Gurung (1938–2016) was the legendary composer, lyricist, and singer who revolutionized modern Nepali music and composed Nepal's current national anthem, 'Sayaun Thunga Phoolka' (adopted 2007). Blending Nepali folk melodies, classical ragas, and Western orchestral harmony, he gave Nepali music unprecedented richness and dignity—creating immortal classics including 'Nau Lakha Tara' and scoring timeless songs for Narayan Gopal and Tara Devi.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "26 February 1938 (Darjeeling)"
+          },
+          {
+            "label": "Died",
+            "value": "7 June 2016 (Kathmandu, age 78)"
+          },
+          {
+            "label": "Historic Work",
+            "value": "Composer, National Anthem of Nepal"
+          },
+          {
+            "label": "Role",
+            "value": "Founding Chancellor, Nepal Academy of Music & Drama"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Darjeeling Roots and 'Nau Lakha Tara'",
+            "body": "Born into a Nepali family in Darjeeling, Ambar Gurung studied music passionately and composed the iconic patriotic ballad 'Nau Lakha Tara' (1961), uniting Nepali-speaking communities everywhere with pride and nostalgia."
+          },
+          {
+            "heading": "Modernizing Nepali Music in Kathmandu",
+            "body": "Invited to Kathmandu in 1969 by King Mahendra to strengthen the Royal Nepal Academy, Gurung introduced Western notation, choir arrangements, and symphonic depth to Nepali songs—elevating Nepali Adhunik Geet into fine art."
+          },
+          {
+            "heading": "Nepal's National Anthem and Legacy",
+            "body": "In 2007, his uplifting melody set to Byakul Maila's lyrics became Nepal's official national anthem, 'Sayaun Thunga Phoolka.' Serving as founding Chancellor of the Nepal Academy of Music and Drama, Ambar Gurung passed away on 7 June 2016, remembered as a towering pillar of Nepali culture."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1938",
+            "event": "Born on 26 February in Darjeeling."
+          },
+          {
+            "year": "1961",
+            "event": "Composed the immortal song 'Nau Lakha Tara.'"
+          },
+          {
+            "year": "2007",
+            "event": "His composition 'Sayaun Thunga Phoolka' adopted as Nepal's national anthem."
+          },
+          {
+            "year": "2016",
+            "event": "Passed away on 7 June in Kathmandu."
+          }
+        ],
+        "notableWorks": [
+          "'Sayaun Thunga Phoolka' (National Anthem of Nepal)",
+          "Nau Lakha Tara",
+          "Scores for Malati Mangale & Narayan Gopal classics"
+        ],
+        "quotes": [
+          "A nation remembers its soul through the songs that unite its people."
+        ]
+      },
+      "ne": {
+        "name": "अम्बर गुरुङ",
+        "tagline": "नेपालको राष्ट्रिय गानका संगीतकार तथा आधुनिक नेपाली संगीतका आधारस्तम्भ",
+        "birthPlace": "दार्जिलिङ (कर्मथलो: काठमाडौं, नेपाल)",
+        "summary": "अम्बर गुरुङ (वि.सं. १९९४–२०७३) नेपालको वर्तमान राष्ट्रिय गान 'सयौं थुँगा फूलका हामी' का अमर संगीतकार तथा आधुनिक नेपाली संगीतका युगप्रवर्तक हुनुहुन्छ। नेपाली लोकभाका, शास्त्रीय राग र पश्चिमी आर्केस्ट्राको अनुपम संगम गरी उहाँले 'नौ लाख तारा' जस्ता कालजयी सिर्जना दिनुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. १९९४ फागुन १४ (दार्जिलिङ)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. २०७३ जेठ २५ (काठमाडौं, ७८ वर्ष)"
+          },
+          {
+            "label": "ऐतिहासिक कृति",
+            "value": "नेपालको राष्ट्रिय गानका संगीतकार"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "नौ लाख तारा र नेपाली संगीतको पुनर्जागरण",
+            "body": "सन् १९६१ मा 'नौ लाख तारा' गीतबाट विश्वभरका नेपालीलाई जोड्नुभएका उहाँले वि.सं. २०२६ मा काठमाडौं आएर नेपाल प्रज्ञा प्रतिष्ठानमार्फत संगीतमा आधुनिक संयोजन भित्र्याउनुभयो।"
+          },
+          {
+            "heading": "राष्ट्रिय गान र नेपाल संगीत नाट्य प्रतिष्ठान",
+            "body": "ब्याकुल माइलाको शब्दमा उहाँले दिनुभएको संगीत वि.सं. २०६४ मा नेपालको राष्ट्रिय गान घोषित भयो। उहाँ नेपाल संगीत तथा नाट्य प्रज्ञा प्रतिष्ठानका प्रथम कुलपतिसमेत हुनुहुन्थ्यो।"
+          },
+          {
+            "heading": "अमर योगदान",
+            "body": "वि.सं. २०७३ जेठ २५ गते उहाँको निधन भए पनि हरेक बिहान विद्यालय र राष्ट्रिय समारोहमा गुञ्जिने राष्ट्रिय गानमा उहाँ सधैं अमर रहनुहुनेछ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. १९९४ (१९३८)",
+            "event": "दार्जिलिङमा जन्म।"
+          },
+          {
+            "year": "वि.सं. २०१८ (१९६१)",
+            "event": "'नौ लाख तारा' को अमर सिर्जना।"
+          },
+          {
+            "year": "वि.सं. २०६४ (२००७)",
+            "event": "'सयौं थुँगा फूलका हामी' राष्ट्रिय गानमा संगीत।"
+          },
+          {
+            "year": "वि.सं. २०७३ (२०१६)",
+            "event": "जेठ २५ गते काठमाडौंमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "सयौं थुँगा फूलका हामी (नेपालको राष्ट्रिय गान)",
+          "नौ लाख तारा",
+          "मालती मङ्गलेको संगीत संयोजन"
+        ],
+        "quotes": [
+          "संगीतले नै राष्ट्रको आत्मा र एकतालाई जीवित राख्दछ।"
+        ]
+      }
+    },
+    {
+      "id": "tara-devi",
+      "category": "arts_sports",
+      "region": "nepal",
+      "born": "1946-01-15",
+      "died": "2006-01-23",
+      "lifespan": "1946 – 2006",
+      "lifespanNp": "वि.सं. २००२ – २०६२",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "tara devi",
+        "swar kinnari",
+        "nightingale of nepal",
+        "ukali oraliharu ma",
+        "तारा देवी",
+        "स्वर किन्नरी",
+        "उकाली ओरालीहरूमा"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tara_Devi_(singer)"
+      ],
+      "en": {
+        "name": "Tara Devi",
+        "tagline": "Swar Kinnari — The 'Nightingale of Nepal' Who Recorded Over 4,000 Songs",
+        "birthPlace": "Indrachok, Kathmandu, Nepal",
+        "summary": "Tara Devi (1946–2006), lovingly celebrated as Swar Kinnari (Nightingale of Nepal), is the most prolific and cherished female singer in Nepali history. Starting at Radio Nepal at just seven years old, she recorded over 4,000 timeless songs across folk, modern, devotional, and patriotic genres—giving voice to classics like 'Ukali Oraliharu Ma,' 'Phoolko Thunga,' and 'Aama Bhayera Herana.'",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "15 January 1946 (Kathmandu, Nepal)"
+          },
+          {
+            "label": "Died",
+            "value": "23 January 2006 (age 60)"
+          },
+          {
+            "label": "Honorific",
+            "value": "Swar Kinnari (Nightingale of Nepal)"
+          },
+          {
+            "label": "Output",
+            "value": "4,000+ recorded Nepali songs"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Child Prodigy at Radio Nepal",
+            "body": "Born in Indrachok, Kathmandu, Tara Devi began singing live at Radio Nepal as a seven-year-old child. Over four decades of devotion, her crystalline, effortlessly pure voice became the soundtrack of Nepali childhood, festivals, and love."
+          },
+          {
+            "heading": "Iconic Classics Across Every Genre",
+            "body": "From 'Ukali Oraliharu Ma' and 'Phoolko Thunga' to heartfelt bhajans and patriotic anthems honoring Nepal's unity, she effortlessly mastered every mood of Nepali music—receiving the prestigious Chhinnalata Award and Indra Rajya Laxmi Award."
+          },
+          {
+            "heading": "Enduring Voice of Nepal",
+            "body": "Passing away peacefully on 23 January 2006 (Magh 9, 2062 BS) at age sixty, Tara Devi left behind an unrivaled musical treasure of more than four thousand songs that continue to echo through valleys and hills across Nepal."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1946",
+            "event": "Born in Indrachok, Kathmandu, Nepal."
+          },
+          {
+            "year": "1953",
+            "event": "Began singing at Radio Nepal at age seven."
+          },
+          {
+            "year": "1960s–1990s",
+            "event": "Recorded over 4,000 beloved Nepali songs."
+          },
+          {
+            "year": "2006",
+            "event": "Passed away on 23 January in Kathmandu."
+          }
+        ],
+        "notableWorks": [
+          "Ukali Oraliharu Ma",
+          "Phoolko Thunga",
+          "Nirbhaera Bachna Sika",
+          "4,000+ Nepali classic songs"
+        ],
+        "quotes": [
+          "When a song comes from the heart, it never grows old."
+        ]
+      },
+      "ne": {
+        "name": "तारा देवी",
+        "tagline": "स्वर किन्नरी — ४,००० भन्दा बढी गीत गाउने नेपालकी अमर गायिका",
+        "birthPlace": "इन्द्रचोक, काठमाडौं, नेपाल",
+        "summary": "स्वर किन्नरी तारा देवी (वि.सं. २००२–२०६२) नेपाली संगीत इतिहासकी सर्वाधिक लोकप्रिय र आदरणीय महिला गायिका हुनुहुन्छ। सात वर्षकै उमेरदेखि रेडियो नेपालमा गाउन थाल्नुभएकी उहाँले ४,००० भन्दा बढी लोक, आधुनिक, भजन र राष्ट्रिय गीत गाएर नेपाली संगीतलाई स्वर्णिम उचाइमा पुर्‍याउनुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. २००२ माघ २ (इन्द्रचोक, काठमाडौं)"
+          },
+          {
+            "label": "निधन",
+            "value": "वि.सं. २०६२ माघ ९ (६० वर्ष)"
+          },
+          {
+            "label": "उपाधि",
+            "value": "स्वर किन्नरी"
+          },
+          {
+            "label": "गीत संख्या",
+            "value": "४,०००+ रेकर्ड गरिएका गीत"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "बाल्यकालमै रेडियो नेपालबाट सुरुवात",
+            "body": "सात वर्षकै कलिलो उमेरमा रेडियो नेपालमा प्रवेश गरेकी तारा देवीको कोमल, स्पष्ट र भावपूर्ण स्वरले चार दशकसम्म नेपालका हरेक घर र चाडपर्वलाई संगीतमय बनायो।"
+          },
+          {
+            "heading": "अमर गीत र सम्मान",
+            "body": "'उकाली ओरालीहरूमा', 'फूलको थुङ्गा', 'काली पारि दाइ कति राम्रो' जस्ता कालजयी गीत गाउनुभएकी उहाँले छिन्नलता पुरस्कार, इन्द्रराज्यलक्ष्मी पुरस्कार र गोरखा दक्षिण बाहु प्राप्त गर्नुभयो।"
+          },
+          {
+            "heading": "सदाबहार विरासत",
+            "body": "वि.सं. २०६२ माघ ९ गते निधन भए पनि उहाँका ४,००० भन्दा बढी गीतहरू नेपाली संगीतका अमूल्य धरोहरका रूपमा सधैं गुञ्जिरहनेछन्।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. २००२ (१९४६)",
+            "event": "इन्द्रचोक, काठमाडौंमा जन्म।"
+          },
+          {
+            "year": "वि.सं. २००९ (१९५३)",
+            "event": "रेडियो नेपालमा बालगायिकाका रूपमा यात्रा सुरु।"
+          },
+          {
+            "year": "वि.सं. २०६२ (२००६)",
+            "event": "माघ ९ गते काठमाडौंमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "उकाली ओरालीहरूमा",
+          "फूलको थुङ्गा",
+          "४,०००+ अमर नेपाली गीतहरू"
+        ],
+        "quotes": [
+          "हृदयबाट निस्किएको गीत कहिल्यै पुरानो हुँदैन।"
+        ]
+      }
+    },
+    {
+      "id": "kami-rita-sherpa",
+      "category": "arts_sports",
+      "region": "nepal",
+      "born": "1970-01-17",
+      "died": null,
+      "lifespan": "1970 – Present",
+      "lifespanNp": "वि.सं. २०२६ – वर्तमान",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "kami rita sherpa",
+        "everest record",
+        "most summits everest",
+        "mountaineer nepal",
+        "कामी रिता शेर्पा",
+        "सगरमाथा कीर्तिमान"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kami_Rita"
+      ],
+      "en": {
+        "name": "Kami Rita Sherpa",
+        "tagline": "World Record Mountaineer with the Most Summits of Mount Everest (30+)",
+        "birthPlace": "Thame, Solukhumbu, Nepal",
+        "summary": "Kami Rita Sherpa (born 1970) is a legendary Nepali Sherpa mountain guide who holds the world record for the most successful ascents of Mount Everest—surpassing 30 summits. Born in the famed climbing village of Thame in Solukhumbu, he first climbed Everest in 1994 and has safely guided climbers from around the world up the planet's highest peaks for over three decades.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "17 January 1970 (Thame, Solukhumbu)"
+          },
+          {
+            "label": "Nationality",
+            "value": "Nepali"
+          },
+          {
+            "label": "World Record",
+            "value": "30+ summits of Mount Everest"
+          },
+          {
+            "label": "Other 8,000m Peaks",
+            "value": "K2, Cho Oyu, Lhotse, Manaslu"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Roots in Thame, the Village of Champions",
+            "body": "Growing up in Thame—the same Khumbu valley village that nurtured Tenzing Norgay and Apa Sherpa—Kami Rita began working as a high-altitude porter in his teens before joining his first Everest expedition in 1992 and reaching the summit in 1994."
+          },
+          {
+            "heading": "Breaking the Everest World Record Repeatedly",
+            "body": "Working quietly and humbly as a senior guide fixing ropes and safeguarding clients, Kami Rita surpassed 21 summits in 2017, reached 25 in 2021, and broke past 30 summits by 2024—a feat of endurance unmatched in human mountaineering history."
+          },
+          {
+            "heading": "Advocate for Sherpa Safety and Mountains",
+            "body": "Beyond chasing records, Kami Rita speaks passionately for safer climbing standards, better recognition of Sherpa guides, and protecting the melting glaciers of the Himalayas from climate change."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1970",
+            "event": "Born in Thame, Solukhumbu District, Nepal."
+          },
+          {
+            "year": "1994",
+            "event": "First successful ascent of Mount Everest."
+          },
+          {
+            "year": "2018",
+            "event": "Broke the world record with his 22nd Everest summit."
+          },
+          {
+            "year": "2024",
+            "event": "Extended his own world record to 30 summits of Mount Everest."
+          }
+        ],
+        "notableWorks": [
+          "30+ summits of Mount Everest (Guinness World Record)",
+          "Ascents of K2, Cho Oyu, Lhotse & Manaslu",
+          "Over three decades guiding international climbers"
+        ],
+        "quotes": [
+          "Every step on Everest teaches humility; the mountain always decides."
+        ]
+      },
+      "ne": {
+        "name": "कामी रिता शेर्पा",
+        "tagline": "सर्वाधिक पटक (३०+) सगरमाथा आरोहण गर्ने विश्व कीर्तिमानी नेपाली आरोही",
+        "birthPlace": "थामे, सोलुखुम्बु, नेपाल",
+        "summary": "कामी रिता शेर्पा (जन्म वि.सं. २०२६) ३० पटकभन्दा बढी विश्वको सर्वोच्च शिखर सगरमाथाको सफल आरोहण गरी विश्व कीर्तिमान कायम गर्ने महान् नेपाली पर्वतारोही र गाइड हुनुहुन्छ। सोलुखुम्बुको थामेमा जन्मनुभएका उहाँले सन् १९९४ मा पहिलो पटक सगरमाथा चुमेयता तीन दशकदेखि विश्वभरका आरोहीलाई सुरक्षित नेतृत्व प्रदान गरिरहनुभएको छ।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. २०२६ माघ (थामे, सोलुखुम्बु)"
+          },
+          {
+            "label": "विश्व कीर्तिमान",
+            "value": "३०+ पटक सगरमाथा आरोहण"
+          },
+          {
+            "label": "अन्य ८,००० मि. हिमाल",
+            "value": "के-टू, चो ओयु, ल्होत्से, मनास्लु"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "थामेको बाल्यकाल र आरोहण यात्रा",
+            "body": "तेन्जिङ नोर्गे र आपा शेर्पाजस्ता दिग्गज जन्मेको थामे गाउँमा हुर्केका कामी रिताले सन् १९९२ देखि सगरमाथा अभियानमा काम थाली सन् १९९४ मा पहिलो पटक शिखर चुम्नुभयो।"
+          },
+          {
+            "heading": "अतुलनीय विश्व कीर्तिमान",
+            "body": "आरोहणका क्रममा डोरी टाँग्ने र विदेशी आरोहीको सुरक्षा गर्ने जिम्मेवारी निभाउँदै सन् २०१८ मा २२औं र सन् २०२४ सम्ममा ३०औं पटक सगरमाथा आरोहण गरी आफ्नै विश्व कीर्तिमान तोड्दै जानुभयो।"
+          },
+          {
+            "heading": "हिमाल र शेर्पा सुरक्षाका पक्षधर",
+            "body": "उहाँ सधैं जलवायु परिवर्तनबाट हिमनदी जोगाउन र शेर्पा गाइडहरूको उचित सम्मान तथा सुरक्षाका लागि आवाज उठाउनुहुन्छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. २०२६ (१९७०)",
+            "event": "सोलुखुम्बुको थामेमा जन्म।"
+          },
+          {
+            "year": "वि.सं. २०५१ (१९९४)",
+            "event": "पहिलो पटक सगरमाथाको सफल आरोहण।"
+          },
+          {
+            "year": "वि.सं. २०७५ (२०१८)",
+            "event": "२२औं पटक सगरमाथा चढी विश्व कीर्तिमान।"
+          },
+          {
+            "year": "वि.सं. २०८१ (२०२४)",
+            "event": "३०औं सगरमाथा आरोहणको ऐतिहासिक उपलब्धि।"
+          }
+        ],
+        "notableWorks": [
+          "३०+ पटक सगरमाथा आरोहण विश्व कीर्तिमान",
+          "के-टू, चो ओयु, ल्होत्से र मनास्लुको सफल आरोहण"
+        ],
+        "quotes": [
+          "सगरमाथाको हरेक पाइलाले हामीलाई विनम्रता सिकाउँछ।"
+        ]
+      }
+    },
+    {
+      "id": "mira-rai",
+      "category": "arts_sports",
+      "region": "nepal",
+      "born": "1988-12-31",
+      "died": null,
+      "lifespan": "1988 – Present",
+      "lifespanNp": "वि.सं. २०४५ – वर्तमान",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "mira rai",
+        "trail runner nepal",
+        "national geographic adventurer",
+        "ultra marathon",
+        "मीरा राई",
+        "अल्ट्रा म्याराथन"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mira_Rai"
+      ],
+      "en": {
+        "name": "Mira Rai",
+        "tagline": "World-Champion Trail Runner & National Geographic Adventurer of the Year",
+        "birthPlace": "Sanodumma, Bhojpur, Nepal",
+        "summary": "Mira Rai (born 1988) is an internationally acclaimed Nepali ultra-trail runner who rose from carrying heavy sacks along steep mountain trails in rural Bhojpur to conquering the world's toughest mountain races. Winning major international ultra-marathons—including the 2015 Mont Blanc 80 km—she was crowned National Geographic Adventurer of the Year (2017) and founded the Mira Rai Initiative to empower young Nepali female athletes.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "31 December 1988 (Bhojpur, Nepal)"
+          },
+          {
+            "label": "Sport",
+            "value": "Ultra-Trail Running"
+          },
+          {
+            "label": "Major Title",
+            "value": "Mont Blanc 80 km Champion (2015)"
+          },
+          {
+            "label": "Global Honor",
+            "value": "NatGeo Adventurer of the Year (2017)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Hardships in Rural Bhojpur",
+            "body": "Born into a poor farming family in Bhojpur District in 1988, Mira left school at twelve to fetch water, cut firewood, and haul heavy bags of rice across steep Himalayan footpaths—unknowingly building extraordinary endurance and mountain speed."
+          },
+          {
+            "heading": "Accidental First Race to World Champion",
+            "body": "Moving to Kathmandu searching for work, Mira stumbled upon her first 50 km mountain race in 2014 wearing worn-out running shoes—and won the women's title effortlessly. Months later, she dominated international races in Hong Kong, Italy, and France, winning the grueling 80 km Mont Blanc Marathon in 2015."
+          },
+          {
+            "heading": "Mira Rai Initiative and Empowering Girls",
+            "body": "Voted National Geographic Adventurer of the Year in 2017, Mira launched the Mira Rai Initiative to train, mentor, and fund promising young rural girls across Nepal in trail running and education—turning her own breakthrough into a pathway for hundreds."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1988",
+            "event": "Born in Sanodumma, Bhojpur District, Nepal."
+          },
+          {
+            "year": "2014",
+            "event": "Won her first 50 km Kathmandu trail race and launched her pro career."
+          },
+          {
+            "year": "2015",
+            "event": "Won the prestigious 80 km Mont Blanc Ultra-Trail in France."
+          },
+          {
+            "year": "2017",
+            "event": "Named National Geographic Adventurer of the Year."
+          }
+        ],
+        "notableWorks": [
+          "Mont Blanc 80 km Champion (2015)",
+          "National Geographic Adventurer of the Year (2017)",
+          "Mira Rai Initiative (supporting young women athletes)"
+        ],
+        "quotes": [
+          "Dream big—even on the steepest mountain trails, girls can fly."
+        ]
+      },
+      "ne": {
+        "name": "मीरा राई",
+        "tagline": "विश्वप्रसिद्ध अल्ट्रा-ट्रेल धाविका तथा नेसनल जियोग्राफिक एडभेन्चरर अफ द इयर (२०१७)",
+        "birthPlace": "सानोदुम्मा, भोजपुर, नेपाल",
+        "summary": "मीरा राई (जन्म वि.सं. २०४५) भोजपुरको विकट पहाडी गाउँमा भारी बोकेर हुर्कँदै विश्वका कठिनतम पर्वतीय म्याराथन जित्ने साहसी नेपाली धाविका हुनुहुन्छ। सन् २०१५ को मोन्ट ब्ल्याङ्क ८० कि.मि. दौड जितेकी उहाँ सन् २०१७ मा 'नेसनल जियोग्राफिक एडभेन्चरर अफ द इयर' घोषित हुनुभयो र 'मीरा राई इनिसिएटिभ' मार्फत ग्रामीण किशोरीहरूलाई खेलकुदमा अघि बढाइरहनुभएको छ।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "वि.सं. २०४५ पुस (भोजपुर)"
+          },
+          {
+            "label": "खेल",
+            "value": "अल्ट्रा-ट्रेल दौड"
+          },
+          {
+            "label": "विश्व उपाधि",
+            "value": "मोन्ट ब्ल्याङ्क ८० कि.मि. च्याम्पियन (२०१५)"
+          },
+          {
+            "label": "सम्मान",
+            "value": "नेसनल जियोग्राफिक एडभेन्चरर अफ द इयर (२०१७)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "भोजपुरको कठिन संघर्ष",
+            "body": "गरिबीका कारण १२ वर्षकै उमेरमा विद्यालय छाडेर उकालो-ओरालो भारी बोक्न बाध्य भएकी मीराको त्यही मेहनतले अद्भुत सहनशक्ति र गति निर्माण गरिदियो।"
+          },
+          {
+            "heading": "पहिलो दौडमै जित र विश्व कीर्तिमान",
+            "body": "सन् २०१४ मा साधारण जुत्तामै पहिलो ५० कि.मि. दौड जितेकी उहाँले लगत्तै हङकङ, इटाली र फ्रान्समा विश्वस्तरीय अल्ट्रा म्याराथन जित्दै नेपालको झन्डा फहराउनुभयो।"
+          },
+          {
+            "heading": "मीरा राई इनिसिएटिभ",
+            "body": "सन् २०१७ को नेसनल जियोग्राफिक सम्मानपछि उहाँले नेपालका ग्रामीण किशोरीहरूलाई खेलकुद र शिक्षामा अघि बढाउने अभियान चलाइरहनुभएको छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "वि.सं. २०४५ (१९८८)",
+            "event": "भोजपुरको सानोदुम्मामा जन्म।"
+          },
+          {
+            "year": "वि.सं. २०७० (२०१४)",
+            "event": "पहिलो ५० कि.मि. ट्रेल दौडमै शानदार जित।"
+          },
+          {
+            "year": "वि.सं. २०७२ (२०१५)",
+            "event": "फ्रान्सको मोन्ट ब्ल्याङ्क ८० कि.मि. दौडमा प्रथम स्थान।"
+          },
+          {
+            "year": "वि.सं. २०७४ (२०१७)",
+            "event": "नेसनल जियोग्राफिक एडभेन्चरर अफ द इयर।"
+          }
+        ],
+        "notableWorks": [
+          "मोन्ट ब्ल्याङ्क ८० कि.मि. उपाधि",
+          "नेसनल जियोग्राफिक एडभेन्चरर अफ द इयर (२०१७)",
+          "मीरा राई इनिसिएटिभ"
+        ],
+        "quotes": [
+          "कठिन पहाडी बाटोमा पनि ठूला सपना देख्यौं भने सफलता टाढा हुँदैन।"
+        ]
+      }
+    },
+    {
+      "id": "galileo-galilei",
+      "category": "scientist",
+      "region": "world",
+      "born": "1564-02-15",
+      "died": "1642-01-08",
+      "lifespan": "1564 – 1642",
+      "lifespanNp": "सन् १५६४ – १६४२",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "galileo galilei",
+        "telescope",
+        "jupiter moons",
+        "heliocentrism",
+        "modern science",
+        "ग्यालिलियो ग्यालिली",
+        "टेलिस्कोप"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galileo_Galilei"
+      ],
+      "en": {
+        "name": "Galileo Galilei",
+        "tagline": "Father of Modern Observational Astronomy & Experimental Physics",
+        "birthPlace": "Pisa, Italy",
+        "summary": "Galileo Galilei (1564–1642) was an Italian astronomer, physicist, and engineer hailed as the 'Father of Modern Science.' Improving the telescope to observe the night sky, he discovered the four largest moons of Jupiter, craters on the Moon, and the phases of Venus—providing powerful proof that Earth revolves around the Sun. Facing trial and house arrest for defending truth, he permanently transformed how humanity investigates nature.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "15 February 1564 (Pisa, Italy)"
+          },
+          {
+            "label": "Died",
+            "value": "8 January 1642 (age 77)"
+          },
+          {
+            "label": "Key Discoveries",
+            "value": "4 moons of Jupiter, lunar craters, Venus phases"
+          },
+          {
+            "label": "Title",
+            "value": "Father of Modern Science"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Experiments and Pendulum Motion",
+            "body": "Born in Pisa in 1564, Galileo challenged ancient assumptions by testing ideas with real experiments—studying swinging pendulums and demonstrating that objects of different weights accelerate downward at the same rate regardless of mass."
+          },
+          {
+            "heading": "Turning the Telescope to the Heavens",
+            "body": "In 1609, Galileo crafted powerful telescopes and turned them skyward, discovering Jupiter's four Galilean moons, mountains on the Moon, sunspots, and countless stars in the Milky Way—proving the heavens were dynamic and imperfect, not fixed around Earth."
+          },
+          {
+            "heading": "Trial, House Arrest, and Immortal Truth",
+            "body": "Defending Copernicus's sun-centered model brought Galileo before the Roman Inquisition in 1633. Forced to recant and sentenced to lifelong house arrest, he still wrote his landmark book on motion, Two New Sciences. According to tradition, he murmured defiantly, 'And yet it moves.'"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1564",
+            "event": "Born on 15 February in Pisa, Italy."
+          },
+          {
+            "year": "1609–1610",
+            "event": "Improved the telescope; discovered Jupiter's four largest moons."
+          },
+          {
+            "year": "1633",
+            "event": "Tried for supporting heliocentrism; placed under house arrest."
+          },
+          {
+            "year": "1642",
+            "event": "Passed away on 8 January near Florence."
+          }
+        ],
+        "notableWorks": [
+          "Astronomical Telescope improvements",
+          "Discovery of Jupiter's 4 largest moons",
+          "Starry Messenger (1610)",
+          "Two New Sciences (1638)"
+        ],
+        "quotes": [
+          "You cannot teach a man anything; you can only help him find it within himself.",
+          "And yet it moves."
+        ]
+      },
+      "ne": {
+        "name": "ग्यालिलियो ग्यालिली",
+        "tagline": "आधुनिक विज्ञान तथा खगोलशास्त्रका पिता र टेलिस्कोपका अग्रदूत",
+        "birthPlace": "पिसा, इटाली",
+        "summary": "ग्यालिलियो ग्यालिली (सन् १५६४–१६४२) इटालीका महान् वैज्ञानिक, गणितज्ञ र खगोलशास्त्री हुनुहुन्छ। टेलिस्कोपलाई परिष्कृत गरी आकाशको अध्ययन गर्दा उहाँले बृहस्पतिका चार ठूला उपग्रह, चन्द्रमाका खाल्डाखुल्डी र पृथ्वी सूर्यको वरिपरि घुम्ने प्रमाण प्रस्तुत गर्नुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "१५ फेब्रुअरी १५६४ (पिसा, इटाली)"
+          },
+          {
+            "label": "निधन",
+            "value": "८ जनवरी १६४२ (७७ वर्ष)"
+          },
+          {
+            "label": "मुख्य खोज",
+            "value": "बृहस्पतिका ४ उपग्रह, टेलिस्कोप सुधार"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "प्रयोगात्मक विज्ञानको सुरुवात",
+            "body": "उहाँले पुराना मान्यतामाथि अन्धाधुन्ध विश्वास नगरी प्रयोग र गणितको सहायताले पेन्डुलम र खस्ने वस्तुको गतिबारे ऐतिहासिक तथ्य पत्ता लगाउनुभयो।"
+          },
+          {
+            "heading": "टेलिस्कोप र आकाशका चमत्कार",
+            "body": "सन् १६०९ मा उच्च क्षमताको टेलिस्कोप बनाएर उहाँले बृहस्पतिका उपग्रह र शुक्र ग्रहका कलाहरू देख्दै सौर्यमण्डलको केन्द्र सूर्य हो भन्ने सिद्धान्तलाई मजबुत बनाउनुभयो।"
+          },
+          {
+            "heading": "सत्यप्रतिको अडिगता",
+            "body": "धार्मिक अदालतले घरमै नजरबन्द राख्दासमेत उहाँले अनुसन्धान रोक्नुभएन र गतिसम्बन्धी महान् पुस्तक लेख्नुभयो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१५६४",
+            "event": "१५ फेब्रुअरीमा इटालीको पिसामा जन्म।"
+          },
+          {
+            "year": "१६०९–१६१०",
+            "event": "टेलिस्कोप सुधार गरी बृहस्पतिका ४ उपग्रहको खोज।"
+          },
+          {
+            "year": "१६३३",
+            "event": "सूर्यकेन्द्रित सिद्धान्त समर्थन गरेकाले नजरबन्द।"
+          },
+          {
+            "year": "१६४२",
+            "event": "८ जनवरीमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "टेलिस्कोप सुधार",
+          "बृहस्पतिका ४ उपग्रहको खोज",
+          "द स्टारी मेसेन्जर"
+        ],
+        "quotes": [
+          "अनि तैपनि पृथ्वी घुमिरहेकै छ।"
+        ]
+      }
+    },
+    {
+      "id": "stephen-hawking",
+      "category": "scientist",
+      "region": "world",
+      "born": "1942-01-08",
+      "died": "2018-03-14",
+      "lifespan": "1942 – 2018",
+      "lifespanNp": "सन् १९४२ – २०१८",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "stephen hawking",
+        "black holes",
+        "hawking radiation",
+        "brief history of time",
+        "स्टिफन हकिङ",
+        "ब्ल्याक होल"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stephen_Hawking"
+      ],
+      "en": {
+        "name": "Stephen Hawking",
+        "tagline": "Cosmologist Who Unlocked Black Holes & Wrote A Brief History of Time",
+        "birthPlace": "Oxford, England",
+        "summary": "Stephen Hawking (1942–2018) was a brilliant British theoretical physicist and cosmologist whose discoveries transformed our understanding of black holes and the origins of the universe. Diagnosed at age twenty-one with motor neuron disease (ALS) and given only two years to live, he defied every medical prediction—working for more than fifty years from a wheelchair using a speech synthesizer and authoring the global bestseller A Brief History of Time.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "8 January 1942 (Oxford, England)"
+          },
+          {
+            "label": "Died",
+            "value": "14 March 2018 (Cambridge, age 76)"
+          },
+          {
+            "label": "Key Discovery",
+            "value": "Hawking Radiation (black holes)"
+          },
+          {
+            "label": "Bestseller",
+            "value": "A Brief History of Time (1988)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Defying ALS at Age Twenty-One",
+            "body": "Born on the 300th anniversary of Galileo's death, Hawking studied at Oxford and Cambridge. When doctors diagnosed him with ALS in 1963, giving him only two years, his response was extraordinary focus—immersing himself in general relativity and quantum theory."
+          },
+          {
+            "heading": "Black Holes and Hawking Radiation",
+            "body": "Working with Roger Penrose, Hawking showed the universe likely began from a singularity (the Big Bang). In 1974, he stunned physics by proving that black holes are not completely black—they slowly emit radiation ('Hawking radiation') and eventually evaporate."
+          },
+          {
+            "heading": "A Brief History of Time and Inspiration",
+            "body": "His 1988 book A Brief History of Time sold over 25 million copies worldwide, turning complex cosmology into wonder for everyday readers. Passing away on Albert Einstein's birthday (14 March 2018), he remains an immortal icon of human mind triumphing over physical limits."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1942",
+            "event": "Born on 8 January in Oxford, England."
+          },
+          {
+            "year": "1963",
+            "event": "Diagnosed with ALS at age 21."
+          },
+          {
+            "year": "1974",
+            "event": "Proposed Hawking radiation emitted by black holes."
+          },
+          {
+            "year": "1988",
+            "event": "Published global bestseller A Brief History of Time."
+          },
+          {
+            "year": "2018",
+            "event": "Passed away on 14 March in Cambridge."
+          }
+        ],
+        "notableWorks": [
+          "A Brief History of Time",
+          "Hawking Radiation theory",
+          "Singularity theorems (with Roger Penrose)"
+        ],
+        "quotes": [
+          "Look up at the stars and not down at your feet.",
+          "Intelligence is the ability to adapt to change."
+        ]
+      },
+      "ne": {
+        "name": "स्टिफन हकिङ",
+        "tagline": "ब्ल्याक होलका रहस्य खोल्ने विश्वप्रसिद्ध वैज्ञानिक तथा 'अ ब्रिफ हिस्ट्री अफ टाइम' का लेखक",
+        "birthPlace": "अक्सफोर्ड, इङ्गल्याण्ड",
+        "summary": "स्टिफन हकिङ (सन् १९४२–२०१८) ब्ल्याक होल र ब्रह्माण्डको उत्पत्तिबारे क्रान्तिकारी खोज गर्ने बेलायती भौतिकशास्त्री हुनुहुन्थ्यो। २१ वर्षकै उमेरमा स्नायु रोग (ALS) लागेर मात्र दुई वर्ष बाँच्ने भनिएका उहाँ ५० वर्षभन्दा बढी ह्विलचेयरबाटै कम्प्युटरको मद्दतले विश्वविज्ञानलाई नयाँ उचाइमा पुर्‍याउनुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "८ जनवरी १९४२ (अक्सफोर्ड, बेलायत)"
+          },
+          {
+            "label": "निधन",
+            "value": "१४ मार्च २०१८ (७६ वर्ष)"
+          },
+          {
+            "label": "प्रमुख खोज",
+            "value": "हकिङ रेडिएसन (ब्ल्याक होल)"
+          },
+          {
+            "label": "प्रसिद्ध पुस्तक",
+            "value": "अ ब्रिफ हिस्ट्री अफ टाइम (१९८८)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "२१ वर्षको उमेरमा गम्भीर रोगलाई चुनौती",
+            "body": "शरीर लगभग पूर्ण रूपमा नचल्ने अवस्थामा पनि उहाँको अद्भुत मस्तिष्कले अन्तरिक्ष र समयका गहिरा समीकरणहरू हल गरिरह्यो।"
+          },
+          {
+            "heading": "ब्ल्याक होल र हकिङ रेडिएसन",
+            "body": "सन् १९७४ मा उहाँले ब्ल्याक होल पूर्णतः कालो हुँदैन, त्यहाँबाट सूक्ष्म विकिरण निस्कन्छ ('हकिङ रेडिएसन') भनी प्रमाणित गर्नुभयो।"
+          },
+          {
+            "heading": "अ ब्रिफ हिस्ट्री अफ टाइम",
+            "body": "सन् १९८८ मा प्रकाशित उहाँको पुस्तक २ करोड ५० लाखभन्दा बढी प्रति बिक्री भयो। १४ मार्च २०१८ (आइन्स्टाइनको जन्मदिन) मा उहाँको निधन भयो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१९४२",
+            "event": "८ जनवरीमा अक्सफोर्डमा जन्म।"
+          },
+          {
+            "year": "१९७४",
+            "event": "ब्ल्याक होलसम्बन्धी 'हकिङ रेडिएसन' सिद्धान्त।"
+          },
+          {
+            "year": "१९८८",
+            "event": "'अ ब्रिफ हिस्ट्री अफ टाइम' प्रकाशित।"
+          },
+          {
+            "year": "२०१८",
+            "event": "१४ मार्चमा क्याम्ब्रिजमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "अ ब्रिफ हिस्ट्री अफ टाइम",
+          "हकिङ रेडिएसन सिद्धान्त",
+          "द ग्रान्ड डिजाइन"
+        ],
+        "quotes": [
+          "सधैं खुट्टामुनि होइन, माथि ताराहरूतिर हेर।",
+          "परिवर्तनसँग अनुकूलन हुन सक्ने क्षमता नै बुद्धिमत्ता हो।"
+        ]
+      }
+    },
+    {
+      "id": "thomas-edison",
+      "category": "scientist",
+      "region": "world",
+      "born": "1847-02-11",
+      "died": "1931-10-18",
+      "lifespan": "1847 – 1931",
+      "lifespanNp": "सन् १८४७ – १९३१",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "thomas edison",
+        "light bulb",
+        "phonograph",
+        "inventor",
+        "थोमस एडिसन",
+        "बिजुलीको चिम"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Edison"
+      ],
+      "en": {
+        "name": "Thomas Alva Edison",
+        "tagline": "Prolific Inventor of the Practical Light Bulb, Phonograph & Motion Pictures",
+        "birthPlace": "Milan, Ohio, United States",
+        "summary": "Thomas Alva Edison (1847–1931) was one of history's greatest inventors, holding 1,093 U.S. patents. Largely homeschooled by his mother after teachers dismissed him as slow, he established the world's first industrial research laboratory at Menlo Park—giving humanity the practical incandescent light bulb, the phonograph, and early motion-picture cameras.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "11 February 1847 (Ohio, USA)"
+          },
+          {
+            "label": "Died",
+            "value": "18 October 1931 (age 84)"
+          },
+          {
+            "label": "Patents",
+            "value": "1,093 U.S. patents"
+          },
+          {
+            "label": "Top Inventions",
+            "value": "Light bulb, Phonograph, Motion-picture camera"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Homeschooled Genius and Endless Curiosity",
+            "body": "Despite hearing loss from childhood and only months of formal schooling, Edison devoured science books and built a chemical lab in his basement—selling newspapers on trains as a boy to fund experiments."
+          },
+          {
+            "heading": "The Wizard of Menlo Park",
+            "body": "In 1876, Edison opened his Menlo Park invention factory. Within years he astonished the world with the phonograph (recording human voice for the first time in 1877), the practical electric light bulb (1879), and urban electric lighting systems."
+          },
+          {
+            "heading": "Relentless Persistence",
+            "body": "Testing thousands of filament materials before perfecting the light bulb, Edison taught the world that failure is simply research. He passed away on 18 October 1931, leaving modern night-time civilization illuminated by his work."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1847",
+            "event": "Born on 11 February in Milan, Ohio, USA."
+          },
+          {
+            "year": "1877",
+            "event": "Invented the phonograph to record and play sound."
+          },
+          {
+            "year": "1879",
+            "event": "Demonstrated the practical incandescent electric light bulb."
+          },
+          {
+            "year": "1931",
+            "event": "Passed away on 18 October at age 84."
+          }
+        ],
+        "notableWorks": [
+          "Practical electric light bulb",
+          "Phonograph",
+          "Kinetoscope (early cinema)",
+          "Menlo Park industrial research lab"
+        ],
+        "quotes": [
+          "Genius is one percent inspiration and ninety-nine percent perspiration.",
+          "I have not failed. I've just found 10,000 ways that won't work."
+        ]
+      },
+      "ne": {
+        "name": "थोमस अल्भा एडिसन",
+        "tagline": "बिजुलीको चिम र फोनोग्राफका आविष्कारक — १,०९३ पेटेन्टका धनी वैज्ञानिक",
+        "birthPlace": "मिलान, ओहायो, अमेरिका",
+        "summary": "थोमस एडिसन (सन् १८४७–१९३१) इतिहासकै सर्वाधिक उत्पादक आविष्कारकमध्ये एक हुनुहुन्छ। १,०९३ अमेरिकी पेटेन्टका धनी उहाँले बिजुलीको व्यावहारिक चिम, आवाज रेकर्ड गर्ने फोनोग्राफ र चलचित्र क्यामेराको विकास गरी आधुनिक संसारलाई उज्यालो बनाउनुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "११ फेब्रुअरी १८४७ (अमेरिका)"
+          },
+          {
+            "label": "निधन",
+            "value": "१८ अक्टोबर १९३१ (८४ वर्ष)"
+          },
+          {
+            "label": "पेटेन्ट संख्या",
+            "value": "१,०९३"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "आमाको शिक्षा र प्रयोगशाला प्रेम",
+            "body": "विद्यालयले कमजोर भनेर घर पठाएपछि आमाले नै उहाँलाई घरमा पढाउनुभयो। बाल्यकालमै रेलमा पत्रिका बेचेर उहाँले प्रयोगशालाको खर्च जुटाउनुभयो।"
+          },
+          {
+            "heading": "फोनोग्राफ र बिजुलीको चिम",
+            "body": "सन् १८७७ मा फोनोग्राफ र १८७९ मा हजारौं परीक्षणपछि बिजुलीको टिकाउ चिम आविष्कार गरी उहाँले रातलाई दिनजस्तै उज्यालो बनाइदिनुभयो।"
+          },
+          {
+            "heading": "अथक परिश्रमको सन्देश",
+            "body": "असफलतालाई हार नभई सिकाइको खुट्किलो मान्ने एडिसन आज पनि हरेक आविष्कारक र विद्यार्थीका प्रेरणा हुनुहुन्छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१८४७",
+            "event": "११ फेब्रुअरीमा अमेरिकामा जन्म।"
+          },
+          {
+            "year": "१८७७",
+            "event": "फोनोग्राफको आविष्कार।"
+          },
+          {
+            "year": "१८७९",
+            "event": "व्यावहारिक बिजुलीको चिमको सफल परीक्षण।"
+          },
+          {
+            "year": "१९३१",
+            "event": "१८ अक्टोबरमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "बिजुलीको चिम",
+          "फोनोग्राफ",
+          "चलचित्र क्यामेरा (काइनेटोस्कोप)"
+        ],
+        "quotes": [
+          "प्रतिभा भनेको १ प्रतिशत प्रेरणा र ९९ प्रतिशत परिश्रम हो।",
+          "म असफल भएको होइन; मैले काम नगर्ने १०,००० तरिकाहरू पत्ता लगाएको हुँ।"
+        ]
+      }
+    },
+    {
+      "id": "ada-lovelace",
+      "category": "scientist",
+      "region": "world",
+      "born": "1815-12-10",
+      "died": "1852-11-27",
+      "lifespan": "1815 – 1852",
+      "lifespanNp": "सन् १८१५ – १८५२",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "ada lovelace",
+        "first computer programmer",
+        "charles babbage",
+        "analytical engine",
+        "algorithm",
+        "एडा लभलेस",
+        "कम्प्युटर प्रोग्रामर"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ada_Lovelace"
+      ],
+      "en": {
+        "name": "Ada Lovelace",
+        "tagline": "The World's First Computer Programmer & Visionary Mathematician",
+        "birthPlace": "London, England",
+        "summary": "Augusta Ada King, Countess of Lovelace (1815–1852), was an English mathematician widely celebrated as the world's first computer programmer. Working with inventor Charles Babbage on his mechanical 'Analytical Engine,' she published the first algorithm intended to be run by a machine in 1843—and foresaw that future computers would go far beyond arithmetic to compose music, create graphics, and manipulate symbols.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "10 December 1815 (London, England)"
+          },
+          {
+            "label": "Died",
+            "value": "27 November 1852 (age 36)"
+          },
+          {
+            "label": "Historic First",
+            "value": "First computer programmer (1843)"
+          },
+          {
+            "label": "Legacy",
+            "value": "Ada programming language & Ada Lovelace Day"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Daughter of a Poet, Raised in Mathematics",
+            "body": "Daughter of the famous Romantic poet Lord Byron, Ada was steered strictly toward mathematics and logic by her mother—combining 'poetical science' with dazzling analytical brilliance."
+          },
+          {
+            "heading": "The First Algorithm (1843)",
+            "body": "Translating an article on Charles Babbage's Analytical Engine, Ada added extensive original 'Notes' three times longer than the article itself—including Note G, a step-by-step algorithm to compute Bernoulli numbers, widely recognized as the first computer program in history."
+          },
+          {
+            "heading": "Foreseeing the Digital Age",
+            "body": "A full century before electronic computers existed, Ada envisioned machines processing music, text, and art. Honored by the Ada programming language and annual Ada Lovelace Day, she inspires women in computing worldwide."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1815",
+            "event": "Born on 10 December in London, England."
+          },
+          {
+            "year": "1833",
+            "event": "Met Charles Babbage and studied his mechanical computing engines."
+          },
+          {
+            "year": "1843",
+            "event": "Published Note G—the world's first computer algorithm."
+          },
+          {
+            "year": "1852",
+            "event": "Passed away on 27 November at age 36."
+          }
+        ],
+        "notableWorks": [
+          "Note G (First Computer Algorithm, 1843)",
+          "Vision of general-purpose symbolic computing"
+        ],
+        "quotes": [
+          "That brain of mine is something more than merely mortal; as time will show."
+        ]
+      },
+      "ne": {
+        "name": "एडा लभलेस",
+        "tagline": "विश्वकी प्रथम कम्प्युटर प्रोग्रामर तथा दूरदर्शी गणितज्ञ",
+        "birthPlace": "लन्डन, इङ्गल्याण्ड",
+        "summary": "एडा लभलेस (सन् १८१५–१८५२) लाई विश्वकै प्रथम कम्प्युटर प्रोग्रामरका रूपमा सम्मान गरिन्छ। चार्ल्स ब्याबेजको 'एनालिटिकल इन्जिन' का लागि सन् १८४३ मा उहाँले मेसिनले चलाउन सक्ने संसारको पहिलो एल्गोरिदम लेख्नुभयो र कम्प्युटरले गणनामात्र होइन संगीत र कलासमेत सिर्जना गर्न सक्ने भविष्यवाणी गर्नुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "१० डिसेम्बर १८१५ (लन्डन)"
+          },
+          {
+            "label": "निधन",
+            "value": "२७ नोभेम्बर १८५२ (३६ वर्ष)"
+          },
+          {
+            "label": "कीर्तिमान",
+            "value": "विश्वकी प्रथम कम्प्युटर प्रोग्रामर (१८४३)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "गणित र कविताको संगम",
+            "body": "प्रसिद्ध कवि लर्ड बायरनकी छोरी भए पनि आमाले उहाँलाई गणित र विज्ञानमा दक्ष बनाउनुभयो, जसले गर्दा उहाँले आफूलाई 'काव्यिक वैज्ञानिक' भन्नुहुन्थ्यो।"
+          },
+          {
+            "heading": "संसारको पहिलो कम्प्युटर प्रोग्राम",
+            "body": "सन् १८४३ मा ब्याबेजको मेसिनका लागि लेखेको 'नोट जी' (बर्नौली संख्या निकाल्ने एल्गोरिदम) इतिहासकै प्रथम कम्प्युटर प्रोग्राम मानिन्छ।"
+          },
+          {
+            "heading": "डिजिटल युगको दूरदृष्टि",
+            "body": "इलेक्ट्रोनिक कम्प्युटर बन्नुभन्दा एक शताब्दीअघि नै उहाँले आधुनिक सफ्टवेयर युगको कल्पना गर्नुभएको थियो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१८१५",
+            "event": "१० डिसेम्बरमा लन्डनमा जन्म।"
+          },
+          {
+            "year": "१८४३",
+            "event": "संसारको पहिलो कम्प्युटर एल्गोरिदम प्रकाशित।"
+          },
+          {
+            "year": "१८५२",
+            "event": "२७ नोभेम्बरमा ३६ वर्षको उमेरमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "विश्वको प्रथम कम्प्युटर एल्गोरिदम (१८४३)",
+          "सामान्य प्रयोजनको कम्प्युटिङ अवधारणा"
+        ],
+        "quotes": [
+          "कम्प्युटरले संख्यामात्र होइन, नियमअनुसार संगीत र चित्रसमेत सिर्जना गर्न सक्नेछ।"
+        ]
+      }
+    },
+    {
+      "id": "alan-turing",
+      "category": "scientist",
+      "region": "world",
+      "born": "1912-06-23",
+      "died": "1954-06-07",
+      "lifespan": "1912 – 1954",
+      "lifespanNp": "सन् १९१२ – १९५४",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "alan turing",
+        "computer science",
+        "enigma",
+        "artificial intelligence",
+        "turing test",
+        "एलन ट्युरिङ",
+        "कृत्रिम बुद्धिमत्ता"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alan_Turing"
+      ],
+      "en": {
+        "name": "Alan Turing",
+        "tagline": "Father of Modern Computer Science & Artificial Intelligence",
+        "birthPlace": "London, England",
+        "summary": "Alan Turing (1912–1954) was a brilliant British mathematician and logician widely recognized as the Father of Computer Science and Artificial Intelligence. In 1936, he invented the theoretical 'Turing machine'—the blueprint for every modern computer. During World War II, his codebreaking work at Bletchley Park cracked the Nazi Enigma cipher, helping shorten the war by years and saving millions of lives.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "23 June 1912 (London, England)"
+          },
+          {
+            "label": "Died",
+            "value": "7 June 1954 (age 41)"
+          },
+          {
+            "label": "Known As",
+            "value": "Father of Computer Science & AI"
+          },
+          {
+            "label": "Highest CS Award",
+            "value": "ACM Turing Award (named in his honor)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "The Universal Turing Machine (1936)",
+            "body": "At just twenty-four, Turing published a landmark paper introducing an abstract machine capable of running any logical algorithm stored in memory—laying the exact mathematical foundation for smartphones, laptops, and the internet."
+          },
+          {
+            "heading": "Cracking Enigma at Bletchley Park",
+            "body": "During World War II, Turing led Britain's secret codebreaking team, designing the electromechanical Bombe machine to decipher Nazi Germany's supposedly unbreakable Enigma messages—drastically speeding Allied victory."
+          },
+          {
+            "heading": "Can Machines Think? & Enduring Honor",
+            "body": "In 1950, Turing asked 'Can machines think?' and proposed the famous Turing Test, launching the field of artificial intelligence. Tragic persecution cut his life short in 1954, yet today he is honored with a royal pardon, features on the UK £50 banknote, and lends his name to computing's 'Nobel Prize'—the Turing Award."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1912",
+            "event": "Born on 23 June in London, England."
+          },
+          {
+            "year": "1936",
+            "event": "Introduced the Universal Turing Machine blueprint."
+          },
+          {
+            "year": "1940–1943",
+            "event": "Cracked the Nazi Enigma code at Bletchley Park."
+          },
+          {
+            "year": "1950",
+            "event": "Published 'Computing Machinery and Intelligence' proposing the Turing Test."
+          },
+          {
+            "year": "1954",
+            "event": "Passed away on 7 June at age 41."
+          }
+        ],
+        "notableWorks": [
+          "Universal Turing Machine (1936)",
+          "Cracking Enigma (WWII Bombe machine)",
+          "The Turing Test (AI foundation)"
+        ],
+        "quotes": [
+          "Sometimes it is the people no one imagines anything of who do the things that no one can imagine."
+        ]
+      },
+      "ne": {
+        "name": "एलन ट्युरिङ",
+        "tagline": "आधुनिक कम्प्युटर विज्ञान तथा कृत्रिम बुद्धिमत्ता (AI) का पिता",
+        "birthPlace": "लन्डन, इङ्गल्याण्ड",
+        "summary": "एलन ट्युरिङ (सन् १९१२–१९५४) आधुनिक कम्प्युटर विज्ञान र कृत्रिम बुद्धिमत्ता (AI) का पिता मानिनुहुन्छ। सन् १९३६ मा उहाँले आधुनिक कम्प्युटरको आधार 'ट्युरिङ मेसिन' को अवधारणा दिनुभयो। दोस्रो विश्वयुद्धमा नाजी जर्मनीको गोप्य 'एनिग्मा' कोड तोडेर उहाँले लाखौं जीवन जोगाउनुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "२३ जुन १९१२ (लन्डन)"
+          },
+          {
+            "label": "निधन",
+            "value": "७ जुन १९५४ (४१ वर्ष)"
+          },
+          {
+            "label": "कम्प्युटरको नोबेल",
+            "value": "ट्युरिङ अवार्ड (उहाँकै सम्मानमा)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "ट्युरिङ मेसिन (सन् १९३६)",
+            "body": "उहाँले मेमोरीमा राखिएका निर्देशनअनुसार जुनसुकै गणना गर्न सक्ने 'युनिभर्सल ट्युरिङ मेसिन' को गणितीय खाका दिनुभयो, जुन आजका हरेक स्मार्टफोन र कम्प्युटरको आधार हो।"
+          },
+          {
+            "heading": "एनिग्मा कोड ब्रेक",
+            "body": "दोस्रो विश्वयुद्धमा ब्लेच्ली पार्कमा रहेर उहाँको टोलीले जर्मनीको गोप्य कोड तोडी युद्धलाई वर्षौं छिटो अन्त्य गर्न निर्णायक भूमिका खेल्यो।"
+          },
+          {
+            "heading": "कृत्रिम बुद्धिमत्ता र सम्मान",
+            "body": "सन् १९५० मा 'के मेसिनले सोच्न सक्छ?' भन्दै उहाँले 'ट्युरिङ टेस्ट' अघि सार्नुभयो। आज कम्प्युटर विज्ञानको सर्वोच्च पुरस्कार 'ट्युरिङ अवार्ड' उहाँकै नाममा प्रदान गरिन्छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१९१२",
+            "event": "२३ जुनमा लन्डनमा जन्म।"
+          },
+          {
+            "year": "१९३६",
+            "event": "युनिभर्सल ट्युरिङ मेसिन अवधारणा।"
+          },
+          {
+            "year": "१९४०–१९४३",
+            "event": "एनिग्मा गोप्य कोड तोड्न सफल।"
+          },
+          {
+            "year": "१९५०",
+            "event": "एआईको आधार 'ट्युरिङ टेस्ट' प्रस्ताव।"
+          },
+          {
+            "year": "१९५४",
+            "event": "७ जुनमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "ट्युरिङ मेसिन",
+          "एनिग्मा कोड डिकोडिङ",
+          "ट्युरिङ टेस्ट (AI)"
+        ],
+        "quotes": [
+          "कहिलेकाहीँ कसैले कल्पना नगरेको व्यक्तिले नै कसैले कल्पना गर्न नसक्ने काम गरेर देखाउँछ।"
+        ]
+      }
+    },
+    {
+      "id": "br-ambedkar",
+      "category": "politician",
+      "region": "world",
+      "born": "1891-04-14",
+      "died": "1956-12-06",
+      "lifespan": "1891 – 1956",
+      "lifespanNp": "सन् १८९१ – १९५६",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "br ambedkar",
+        "babasaheb",
+        "indian constitution",
+        "social justice",
+        "dalit rights",
+        "अम्बेडकर",
+        "भारतीय संविधान"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/B._R._Ambedkar"
+      ],
+      "en": {
+        "name": "Dr. B. R. Ambedkar",
+        "tagline": "Chief Architect of India's Constitution & Champion of Social Equality",
+        "birthPlace": "Mhow, Madhya Pradesh, India",
+        "summary": "Dr. Bhimrao Ramji Ambedkar (1891–1956), revered as Babasaheb, was an Indian jurist, economist, scholar, and social reformer who fought relentlessly against caste discrimination and untouchability. Overcoming severe prejudice to earn doctorates from Columbia University and the London School of Economics, he chaired the Drafting Committee of the Constitution of India and became independent India's first Law Minister.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "14 April 1891 (Mhow, India)"
+          },
+          {
+            "label": "Died",
+            "value": "6 December 1956 (age 65)"
+          },
+          {
+            "label": "Historic Role",
+            "value": "Chairman, Constitution Drafting Committee"
+          },
+          {
+            "label": "Civilian Honor",
+            "value": "Bharat Ratna (posthumous, 1990)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Fighting Prejudice Through Education",
+            "body": "Born into a Dalit family where he was once forced to sit apart from classmates, Ambedkar vowed to turn education into liberation—earning advanced degrees in economics and law from Elphinstone College, Columbia University, and the London School of Economics."
+          },
+          {
+            "heading": "Architect of the Constitution of India",
+            "body": "As Chairman of the Drafting Committee, Ambedkar anchored independent India's Constitution in fundamental rights, equality before the law, universal adult suffrage, abolition of untouchability, and protections for minorities and women."
+          },
+          {
+            "heading": "Enduring Voice for Human Rights",
+            "body": "Posthumously awarded the Bharat Ratna in 1990, Babasaheb's timeless motto—'Educate, Agitate, Organize'—continues to inspire equality and constitutional democracy across South Asia, including Nepal."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1891",
+            "event": "Born on 14 April in Mhow, India."
+          },
+          {
+            "year": "1923–1927",
+            "event": "Completed PhD (Columbia) and DSc (London School of Economics)."
+          },
+          {
+            "year": "1947–1950",
+            "event": "Chaired drafting of the Constitution of India."
+          },
+          {
+            "year": "1956",
+            "event": "Passed away on 6 December in New Delhi."
+          },
+          {
+            "year": "1990",
+            "event": "Posthumously awarded the Bharat Ratna."
+          }
+        ],
+        "notableWorks": [
+          "Constitution of India (Chief Architect)",
+          "Annihilation of Caste",
+          "The Problem of the Rupee",
+          "Waiting for a Visa"
+        ],
+        "quotes": [
+          "Cultivation of mind should be the ultimate aim of human existence.",
+          "Educate, Agitate, Organize."
+        ]
+      },
+      "ne": {
+        "name": "डा. बी.आर. अम्बेडकर",
+        "tagline": "भारतीय संविधानका प्रमुख शिल्पकार तथा सामाजिक समानताका महानायक",
+        "birthPlace": "महू, मध्य प्रदेश, भारत",
+        "summary": "डा. भीमराव रामजी अम्बेडकर (सन् १८९१–१९५६) भारतका प्रख्यात कानूनविद्, अर्थशास्त्री र सामाजिक न्यायका योद्धा हुनुहुन्थ्यो। जातीय विभेदविरुद्ध आजीवन संघर्ष गरी कोलम्बिया विश्वविद्यालय र लन्डन स्कूल अफ इकोनोमिक्सबाट विद्यावारिधि गर्नुभएका उहाँ स्वतन्त्र भारतको संविधान मस्यौदा समितिका अध्यक्ष र प्रथम कानूनमन्त्री हुनुहुन्थ्यो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "१४ अप्रिल १८९१ (भारत)"
+          },
+          {
+            "label": "निधन",
+            "value": "६ डिसेम्बर १९५६ (६५ वर्ष)"
+          },
+          {
+            "label": "सम्मान",
+            "value": "भारत रत्न (मरणोपरान्त, १९९०)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "शिक्षामार्फत विभेदविरुद्ध क्रान्ति",
+            "body": "बाल्यकालमा छुवाछुतको पीडा भोगे पनि उहाँले उच्च शिक्षा हासिल गरी ज्ञान नै स्वतन्त्रताको सबसे ठूलो हतियार हो भन्ने प्रमाणित गर्नुभयो।"
+          },
+          {
+            "heading": "संविधान निर्माण र मौलिक अधिकार",
+            "body": "भारतको संविधानमा समानता, मताधिकार, छुवाछुत उन्मूलन र नारी अधिकार सुनिश्चित गर्न उहाँले निर्णायक भूमिका खेल्नुभयो।"
+          },
+          {
+            "heading": "अमर सन्देश",
+            "body": "'शिक्षित बन, संगठित होउ र संघर्ष गर' भन्ने उहाँको सन्देश नेपालसहित सम्पूर्ण दक्षिण एसियामा सामाजिक न्यायको मार्गदर्शक बनेको छ।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१८९१",
+            "event": "१४ अप्रिलमा भारतमा जन्म।"
+          },
+          {
+            "year": "१९४७–१९५०",
+            "event": "भारतीय संविधान मस्यौदा समितिको अध्यक्ष।"
+          },
+          {
+            "year": "१९५६",
+            "event": "६ डिसेम्बरमा निधन।"
+          },
+          {
+            "year": "१९९०",
+            "event": "मरणोपरान्त भारत रत्न सम्मान।"
+          }
+        ],
+        "notableWorks": [
+          "भारतको संविधान निर्माण",
+          "एनाहिलेसन अफ कास्ट"
+        ],
+        "quotes": [
+          "शिक्षित बन, संगठित होउ र संघर्ष गर।"
+        ]
+      }
+    },
+    {
+      "id": "edmund-hillary",
+      "category": "arts_sports",
+      "region": "world",
+      "born": "1919-07-20",
+      "died": "2008-01-11",
+      "lifespan": "1919 – 2008",
+      "lifespanNp": "सन् १९१९ – २००८",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a Public Domain Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "edmund hillary",
+        "everest 1953",
+        "tenzing norgay",
+        "himalayan trust",
+        "khumjung",
+        "एडमण्ड हिलारी",
+        "सगरमाथा"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edmund_Hillary"
+      ],
+      "en": {
+        "name": "Sir Edmund Hillary",
+        "tagline": "First Everest Summiteer (with Tenzing Norgay) & Lifelong Friend of Nepal",
+        "birthPlace": "Auckland, New Zealand",
+        "summary": "Sir Edmund Hillary (1919–2008) was a New Zealand mountaineer, explorer, and humanitarian who—together with Tenzing Norgay Sherpa—became the first confirmed human to stand atop Mount Everest on 29 May 1953. Equally beloved in Nepal for his philanthropy after the climb, he founded the Himalayan Trust, building dozens of schools, clinics, hospitals, bridges, and airstrips across the Khumbu region and earning honorary Nepali citizenship.",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "20 July 1919 (Auckland, New Zealand)"
+          },
+          {
+            "label": "Died",
+            "value": "11 January 2008 (age 88)"
+          },
+          {
+            "label": "Historic Feat",
+            "value": "First Everest summit (29 May 1953)"
+          },
+          {
+            "label": "Nepal Legacy",
+            "value": "Himalayan Trust & Honorary Nepali Citizenship"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Beekeeper to Everest Legend",
+            "body": "Working as a modest beekeeper in New Zealand, Hillary climbed snowy peaks for joy before joining the 1953 British Everest expedition—forming an unbreakable partnership with Tenzing Norgay to reach the 8,848-meter summit."
+          },
+          {
+            "heading": "Building Schools and Hospitals in Khumbu",
+            "body": "When Sherpa friends told him their greatest dream was a school for their children, Hillary launched the Himalayan Trust—constructing over two dozen schools, Kunde Hospital, bridges, clean water systems, and Lukla Airport across Solukhumbu."
+          },
+          {
+            "heading": "Beloved Friend of Nepal",
+            "body": "Granted honorary Nepali citizenship in 2003 on the 50th anniversary of the summit, Hillary famously said he valued his humanitarian work in Nepal even more than climbing Everest itself. He passed away on 11 January 2008, mourned deeply in both New Zealand and Nepal."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1919",
+            "event": "Born on 20 July in Auckland, New Zealand."
+          },
+          {
+            "year": "1953",
+            "event": "First confirmed summit of Mount Everest with Tenzing Norgay (29 May)."
+          },
+          {
+            "year": "1960s",
+            "event": "Founded the Himalayan Trust building schools and Kunde Hospital in Nepal."
+          },
+          {
+            "year": "2003",
+            "event": "Awarded honorary citizenship of Nepal."
+          },
+          {
+            "year": "2008",
+            "event": "Passed away on 11 January in Auckland."
+          }
+        ],
+        "notableWorks": [
+          "First summit of Mount Everest (1953)",
+          "Himalayan Trust (schools & clinics in Nepal)",
+          "Kunde Hospital & Lukla airstrip initiative"
+        ],
+        "quotes": [
+          "It is not the mountain we conquer, but ourselves."
+        ]
+      },
+      "ne": {
+        "name": "सर एडमण्ड हिलारी",
+        "tagline": "प्रथम सगरमाथा आरोही तथा नेपाल र खुम्बु क्षेत्रका सच्चा मित्र",
+        "birthPlace": "अकल्याण्ड, न्युजिल्याण्ड",
+        "summary": "सर एडमण्ड हिलारी (सन् १९१९–२००८) तेन्जिङ नोर्गे शेर्पासँगै सन् १९५३ मे २९ मा प्रथम पटक सगरमाथा आरोहण गर्ने न्युजिल्याण्डका प्रसिद्ध आरोही र मानवतावादी हुनुहुन्छ। हिमालयन ट्रस्टमार्फत सोलुखुम्बुमा दर्जनौं विद्यालय, अस्पताल, पुल र लुक्ला विमानस्थल निर्माणमा पुर्‍याउनुभएको योगदानका कारण उहाँलाई नेपालले मानार्थ नागरिकता प्रदान गरेको थियो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "२० जुलाई १९१९ (न्युजिल्याण्ड)"
+          },
+          {
+            "label": "निधन",
+            "value": "११ जनवरी २००८ (८८ वर्ष)"
+          },
+          {
+            "label": "नेपाल सम्मान",
+            "value": "नेपालको मानार्थ नागरिकता (२००३)"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "सगरमाथा विजय (१९५३)",
+            "body": "मौरीपालक पृष्ठभूमिबाट उदाएका हिलारीले सन् १९५३ मा तेन्जिङ नोर्गेसँग मिलेर सगरमाथाको ऐतिहासिक आरोहण गर्नुभयो।"
+          },
+          {
+            "heading": "हिमालयन ट्रस्ट र नेपाल सेवा",
+            "body": "उहाँले खुम्बुका बालबालिकाका लागि विद्यालय, कुन्दे अस्पताल, खानेपानी र लुक्ला विमानस्थल निर्माण गरी नेपालको पर्यटन र शिक्षामा अमूल्य गुण लगाउनुभयो।"
+          },
+          {
+            "heading": "नेपालको मानार्थ नागरिकता",
+            "body": "सन् २००३ मा नेपाल सरकारले उहाँलाई मानार्थ नेपाली नागरिकताबाट सम्मान गर्‍यो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१९१९",
+            "event": "२० जुलाईमा न्युजिल्याण्डमा जन्म।"
+          },
+          {
+            "year": "१९५३",
+            "event": "२९ मेमा तेन्जिङ नोर्गेसँगै प्रथम सगरमाथा आरोहण।"
+          },
+          {
+            "year": "२००३",
+            "event": "नेपालको मानार्थ नागरिकता प्राप्त।"
+          },
+          {
+            "year": "२००८",
+            "event": "११ जनवरीमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "प्रथम सगरमाथा आरोहण (१९५३)",
+          "हिमालयन ट्रस्ट र खुम्बु विद्यालय/अस्पताल"
+        ],
+        "quotes": [
+          "हामी हिमाल होइन, आफैंलाई जित्छौं।"
+        ]
+      }
+    },
+    {
+      "id": "pele",
+      "category": "arts_sports",
+      "region": "world",
+      "born": "1940-10-23",
+      "died": "2022-12-29",
+      "lifespan": "1940 – 2022",
+      "lifespanNp": "सन् १९४० – २०२२",
+      "imageUrl": null,
+      "imageCredit": "Monogram fallback (add a CC-licensed Wikimedia Commons URL if desired)",
+      "searchTerms": [
+        "pele",
+        "brazil football",
+        "three world cups",
+        "o rei",
+        "soccer",
+        "पेले",
+        "फुटबल सम्राट"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pel%C3%A9"
+      ],
+      "en": {
+        "name": "Pelé (Edson Arantes do Nascimento)",
+        "tagline": "'The King of Football' — Only Player to Win Three FIFA World Cups",
+        "birthPlace": "Três Corações, Brazil",
+        "summary": "Pelé (1940–2022), born Edson Arantes do Nascimento, was a Brazilian football legend widely revered as 'O Rei' (The King) of the beautiful game. Growing up playing barefoot with a sock stuffed with newspapers, he dazzled the world at seventeen by winning the 1958 World Cup—and remains the only footballer in history to win three FIFA World Cups (1958, 1962, and 1970).",
+        "quickFacts": [
+          {
+            "label": "Born",
+            "value": "23 October 1940 (Brazil)"
+          },
+          {
+            "label": "Died",
+            "value": "29 December 2022 (age 82)"
+          },
+          {
+            "label": "Sport",
+            "value": "Football (Soccer)"
+          },
+          {
+            "label": "Historic Record",
+            "value": "Only player with 3 FIFA World Cups"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Barefoot Boy to 1958 Teenage Legend",
+            "body": "Born into poverty in Brazil, young Pelé practiced juggling grapefruits and stuffed socks because his family could not afford a real football. Signed by Santos FC at fifteen, he stunned the entire planet at the 1958 World Cup in Sweden, scoring six goals as a seventeen-year-old."
+          },
+          {
+            "heading": "Three World Cups and 'The Beautiful Game'",
+            "body": "With joyful creativity, breathtaking speed, and over 1,000 career goals, Pelé lifted the World Cup trophy three times (1958, 1962, 1970)—making football truly global and earning FIFA's Player of the Century honor."
+          },
+          {
+            "heading": "Global Ambassador and Farewell",
+            "body": "Serving later as Brazil's Minister of Sports and a UNESCO goodwill ambassador for youth, Pelé passed away on 29 December 2022 at age eighty-two, celebrated forever as football's eternal king."
+          }
+        ],
+        "timeline": [
+          {
+            "year": "1940",
+            "event": "Born on 23 October in Três Corações, Brazil."
+          },
+          {
+            "year": "1958",
+            "event": "Won his first FIFA World Cup at age 17."
+          },
+          {
+            "year": "1962",
+            "event": "Won his second FIFA World Cup with Brazil."
+          },
+          {
+            "year": "1970",
+            "event": "Became the only player to win three FIFA World Cups."
+          },
+          {
+            "year": "2022",
+            "event": "Passed away on 29 December in São Paulo."
+          }
+        ],
+        "notableWorks": [
+          "3 FIFA World Cup titles (1958, 1962, 1970)",
+          "FIFA Player of the Century",
+          "1,000+ career goals"
+        ],
+        "quotes": [
+          "Success is no accident. It is hard work, perseverance, learning, and love of what you are doing."
+        ]
+      },
+      "ne": {
+        "name": "पेले (एड्सन अरान्तेस डो नासिमेन्टो)",
+        "tagline": "'फुटबलका राजा' — तीनपटक फिफा विश्वकप जित्ने एकमात्र फुटबलर",
+        "birthPlace": "ब्राजिल",
+        "summary": "पेले (सन् १९४०–२०२२) विश्व फुटबल इतिहासका सर्वकालीन महान् खेलाडी र 'फुटबलका सम्राट' मानिनुहुन्छ। गरिबीमा मोजामा कागज कोचेर बल खेल्दै हुर्केका उहाँ १७ वर्षकै उमेरमा सन् १९५८ को विश्वकप विजेता बन्नुभयो र तीनवटा फिफा विश्वकप (१९५८, १९६२, १९७०) जित्ने इतिहासकै एकमात्र खेलाडी बन्नुभयो।",
+        "quickFacts": [
+          {
+            "label": "जन्म",
+            "value": "२३ अक्टोबर १९४० (ब्राजिल)"
+          },
+          {
+            "label": "निधन",
+            "value": "२९ डिसेम्बर २०२२ (८२ वर्ष)"
+          },
+          {
+            "label": "विश्व कीर्तिमान",
+            "value": "३ पटक फिफा विश्वकप विजेता"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "गरिबीबाट विश्व च्याम्पियन",
+            "body": "फुटबल किन्ने पैसा नभए पनि अभ्यास र अद्भुत प्रतिभाले १५ वर्षमै सान्तोस क्लबमा प्रवेश गरी १७ वर्षको उमेरमा विश्वकप उचाल्नुभयो।"
+          },
+          {
+            "heading": "तीन विश्वकप र शताब्दीका खेलाडी",
+            "body": "आफ्नो करियरमा १,००० भन्दा बढी गोल गर्दै उहाँले फुटबललाई 'द ब्युटिफुल गेम' का रूपमा विश्वभर लोकप्रिय बनाउनुभयो।"
+          },
+          {
+            "heading": "विश्व खेलदूत र बिदाइ",
+            "body": "ब्राजिलका खेलकुदमन्त्रीसमेत बनेका पेलेको २९ डिसेम्बर २०२२ मा ८२ वर्षको उमेरमा निधन भयो।"
+          }
+        ],
+        "timeline": [
+          {
+            "year": "१९४०",
+            "event": "२३ अक्टोबरमा ब्राजिलमा जन्म।"
+          },
+          {
+            "year": "१९५८",
+            "event": "१७ वर्षको उमेरमा पहिलो विश्वकप जित।"
+          },
+          {
+            "year": "१९६२",
+            "event": "दोस्रो विश्वकप जित।"
+          },
+          {
+            "year": "१९७०",
+            "event": "तेस्रो विश्वकप जित्दै अमर विश्व कीर्तिमान।"
+          },
+          {
+            "year": "२०२२",
+            "event": "२९ डिसेम्बरमा निधन।"
+          }
+        ],
+        "notableWorks": [
+          "३ फिफा विश्वकप उपाधि (१९५८, १९६२, १९७०)",
+          "फिफा शताब्दीका सर्वश्रेष्ठ खेलाडी"
+        ],
+        "quotes": [
+          "सफलता संयोग होइन; यो परिश्रम, लगन र आफ्नो कामप्रतिको प्रेमको परिणाम हो।"
         ]
       }
     }
